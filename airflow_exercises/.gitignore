@@ -1,0 +1,33 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Local env (students copy from .env.example)
+.env
+
+# Airflow runtime (created by Docker / host experiments)
+logs/
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+webserver_pid
+webserver_config.py
+standalone_admin_password.txt
+
+# Pipeline outputs (keep only data/source/ samples)
+data/incoming/*
+!data/incoming/.gitkeep
+data/processed/
+data/reports/
+data/quarantine/
