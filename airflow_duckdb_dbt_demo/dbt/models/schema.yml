@@ -1,0 +1,62 @@
+version: 2
+
+models:
+  - name: stg_orders
+    description: Cleaned and typed ShopNova orders from Bronze.
+    columns:
+      - name: order_id
+        description: Unique order identifier
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        tests:
+          - not_null
+      - name: product_name
+        tests:
+          - not_null
+      - name: quantity
+        tests:
+          - not_null
+      - name: status
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["placed", "paid", "cancelled"]
+      - name: revenue
+        tests:
+          - not_null
+
+  - name: dim_products
+    description: Product dimension derived from staging orders.
+    columns:
+      - name: product_sk
+        tests:
+          - unique
+          - not_null
+      - name: product_name
+        tests:
+          - not_null
+
+  - name: dim_customers
+    description: Customer dimension derived from staging orders.
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+
+  - name: fct_daily_sales
+    description: Daily aggregated sales metrics.
+    columns:
+      - name: order_date
+        tests:
+          - unique
+          - not_null
+      - name: total_orders
+        tests:
+          - not_null
+      - name: total_revenue
+        tests:
+          - not_null

@@ -1,0 +1,2006 @@
+order_id,customer_id,product,category,quantity,unit_price,status,order_date
+10001,C022,USB-C Hub,Accessories,1,32.86,paid,2026-06-07
+10002,C020,Laptop Stand,Furniture,1,45.41,paid,2026-06-15
+10003,C066,HDMI Cable,Cables,3,9.05,paid,2026-06-27
+10004,C029,Webcam HD,Accessories,1,59.69,paid,2026-07-15
+10005,C084,USB Flash Drive 64GB,Storage,1,12.3,paid,2026-06-07
+10006,C065,Desk Mat,Furniture,1,23.71,paid,2026-06-17
+10007,C074,Noise Cancelling Headphones,Audio,2,131.96,placed,2026-07-06
+10008,C080,Laptop Sleeve,Accessories,2,22.72,paid,2026-06-13
+10009,C082,Monitor Arm,Furniture,1,75.41,placed,2026-06-15
+10010,C094,Laptop Sleeve,Accessories,2,21.74,paid,2026-06-24
+10011,C001,Desk Lamp,Furniture,1,37.87,cancelled,2026-06-05
+10012,C114,Desk Lamp,Furniture,1,39.13,paid,2026-06-18
+10013,C021,Bluetooth Speaker,Audio,4,50.91,placed,2026-06-15
+10014,C103,Bluetooth Speaker,Audio,2,51.51,paid,2026-07-07
+10015,C027,Gaming Mouse Pad XL,Accessories,2,28.17,paid,2026-06-10
+10016,C027,Webcam Ring Light,Accessories,3,32.77,paid,2026-07-08
+10017,C014,Wireless Mouse,Accessories,1,20.79,paid,2026-07-03
+10018,C014,USB-C Hub,Accessories,1,33.09,paid,2026-07-11
+10019,C018,Wireless Mouse,Accessories,2,20.57,paid,2026-06-25
+10020,C021,HDMI Cable,Cables,6,9.02,cancelled,2026-06-08
+10021,C046,HDMI Cable,Cables,1,9.23,paid,2026-06-11
+10022,C081,Webcam HD,Accessories,3,57.01,paid,2026-07-03
+10023,C082,Mechanical Keyboard,Accessories,1,89.07,paid,2026-07-11
+10024,C083,Webcam HD,Accessories,3,57.91,paid,2026-06-01
+10025,C079,Noise Cancelling Headphones,Audio,1,128.85,paid,2026-06-16
+10026,C068,Desk Mat,Furniture,2,23.38,placed,2026-07-02
+10027,C078,Noise Cancelling Headphones,Audio,2,135.17,paid,2026-07-13
+10028,C110,Ethernet Cable,Cables,1,6.79,paid,2026-06-28
+10029,C008,Laptop Sleeve,Accessories,3,22.94,paid,2026-06-20
+10030,C119,Desk Lamp,Furniture,2,40.93,paid,2026-06-29
+10031,C099,Ethernet Cable,Cables,1,6.34,paid,2026-07-06
+10032,C030,Desk Lamp,Furniture,1,39.34,cancelled,2026-06-04
+10033,C013,Bluetooth Speaker,Audio,1,47.83,placed,2026-07-03
+10034,C033,4K Monitor 27in,Displays,2,272.82,paid,2026-07-07
+10035,C032,Webcam Ring Light,Accessories,2,33.13,paid,2026-06-07
+10036,C039,USB-C Charger 65W,Power,1,40.13,paid,2026-06-04
+10037,C026,Gaming Mouse Pad XL,Accessories,3,27.73,paid,2026-06-13
+10038,C038,NAS 4-Bay,Storage,1,450.63,paid,2026-06-30
+10039,C069,Wireless Mouse,Accessories,1,20.74,placed,2026-06-04
+10040,C056,Wireless Mouse,Accessories,5,20.93,paid,2026-06-27
+10041,C051,Mechanical Keyboard,Accessories,4,88.83,paid,2026-06-25
+10042,C105,Laptop Stand,Furniture,1,47.18,paid,2026-06-19
+10043,C112,Desk Mat,Furniture,3,24.47,paid,2026-07-13
+10044,C072,Noise Cancelling Headphones,Audio,1,124.55,paid,2026-07-05
+10045,C113,Webcam HD,Accessories,1,61.48,paid,2026-07-03
+10046,C094,Noise Cancelling Headphones,Audio,2,123.28,placed,2026-07-09
+10047,C097,Noise Cancelling Headphones,Audio,1,131.26,paid,2026-06-16
+10048,C014,USB Flash Drive 64GB,Storage,2,12.65,paid,2026-07-04
+10049,C029,Ethernet Cable,Cables,1,6.78,paid,2026-06-16
+10050,C010,Portable SSD 1TB,Storage,3,107.86,paid,2026-06-21
+10051,C034,Ethernet Cable,Cables,2,6.18,placed,2026-06-05
+10052,C027,Desk Lamp,Furniture,1,39.02,placed,2026-06-16
+10053,C046,4K Monitor 27in,Displays,2,273.0,cancelled,2026-06-20
+10054,C061,Bluetooth Speaker,Audio,2,50.83,placed,2026-06-09
+10055,C061,Gaming Mouse Pad XL,Accessories,1,27.88,paid,2026-06-18
+10056,C046,Webcam Ring Light,Accessories,3,34.36,cancelled,2026-07-11
+10057,C043,NAS 4-Bay,Storage,1,449.24,placed,2026-07-11
+10058,C068,USB-C Hub,Accessories,1,35.64,paid,2026-07-11
+10059,C099,USB-C Hub,Accessories,2,33.33,paid,2026-07-06
+10060,C105,Wireless Mouse,Accessories,5,19.21,paid,2026-07-05
+10061,C077,USB-C Hub,Accessories,2,35.65,paid,2026-06-09
+10062,C005,Laptop Stand,Furniture,4,44.14,placed,2026-06-23
+10063,C104,Mechanical Keyboard,Accessories,3,90.62,paid,2026-06-27
+10064,C099,Webcam HD,Accessories,1,62.54,paid,2026-06-27
+10065,C026,Webcam HD,Accessories,5,58.07,paid,2026-07-13
+10066,C109,Noise Cancelling Headphones,Audio,3,125.99,paid,2026-06-03
+10067,C019,Laptop Sleeve,Accessories,4,21.39,paid,2026-06-20
+10068,C022,Monitor Arm,Furniture,3,76.81,paid,2026-06-18
+10069,C045,Monitor Arm,Furniture,1,82.69,paid,2026-06-26
+10070,C027,Portable SSD 1TB,Storage,1,113.79,paid,2026-07-08
+10071,C040,Desk Lamp,Furniture,2,37.2,cancelled,2026-06-21
+10072,C049,4K Monitor 27in,Displays,2,281.96,paid,2026-06-13
+10073,C065,4K Monitor 27in,Displays,2,266.29,paid,2026-07-14
+10074,C081,4K Monitor 27in,Displays,1,275.21,paid,2026-07-10
+10075,C065,Gaming Mouse Pad XL,Accessories,1,29.47,paid,2026-06-20
+10076,C088,NAS 4-Bay,Storage,3,441.2,paid,2026-06-13
+10077,C107,Wireless Mouse,Accessories,1,20.32,paid,2026-07-10
+10078,C086,Wireless Mouse,Accessories,4,19.8,paid,2026-06-14
+10079,C094,Laptop Stand,Furniture,2,46.29,paid,2026-06-29
+10080,C011,HDMI Cable,Cables,2,9.15,cancelled,2026-06-11
+10081,C007,USB-C Hub,Accessories,3,33.75,paid,2026-06-06
+10082,C107,HDMI Cable,Cables,1,9.15,paid,2026-06-02
+10083,C031,HDMI Cable,Cables,2,8.76,placed,2026-06-30
+10084,C034,Noise Cancelling Headphones,Audio,2,133.98,cancelled,2026-06-25
+10085,C040,USB Flash Drive 64GB,Storage,1,12.37,placed,2026-06-07
+10086,C047,Monitor Arm,Furniture,4,76.78,paid,2026-06-30
+10087,C017,Noise Cancelling Headphones,Audio,5,129.74,paid,2026-06-09
+10088,C055,Ethernet Cable,Cables,6,6.61,paid,2026-06-29
+10089,C034,Portable SSD 1TB,Storage,2,112.6,cancelled,2026-07-01
+10090,C071,Desk Lamp,Furniture,1,38.06,paid,2026-07-04
+10091,C042,Bluetooth Speaker,Audio,1,50.62,cancelled,2026-06-19
+10092,C079,Desk Lamp,Furniture,1,38.11,placed,2026-06-09
+10093,C097,Bluetooth Speaker,Audio,3,48.65,paid,2026-06-05
+10094,C085,Gaming Mouse Pad XL,Accessories,2,28.73,placed,2026-06-14
+10095,C110,Webcam Ring Light,Accessories,3,33.62,placed,2026-07-07
+10096,C092,NAS 4-Bay,Storage,5,447.97,paid,2026-06-27
+10097,C111,Webcam Ring Light,Accessories,1,33.96,placed,2026-06-25
+10098,C013,Wireless Mouse,Accessories,3,20.33,paid,2026-06-30
+10099,C119,Wireless Mouse,Accessories,2,20.95,paid,2026-07-07
+10100,C010,Wireless Mouse,Accessories,2,19.16,paid,2026-06-04
+10101,C008,HDMI Cable,Cables,1,8.88,paid,2026-06-25
+10102,C011,Mechanical Keyboard,Accessories,4,91.24,placed,2026-07-01
+10103,C024,HDMI Cable,Cables,1,9.21,paid,2026-07-12
+10104,C057,Mechanical Keyboard,Accessories,3,91.5,placed,2026-06-16
+10105,C031,Desk Mat,Furniture,2,24.81,paid,2026-07-01
+10106,C067,Desk Mat,Furniture,1,24.15,paid,2026-06-24
+10107,C075,USB Flash Drive 64GB,Storage,5,12.63,placed,2026-06-11
+10108,C056,Laptop Sleeve,Accessories,1,21.14,paid,2026-07-14
+10109,C048,Portable SSD 1TB,Storage,3,107.87,paid,2026-07-15
+10110,C094,Ethernet Cable,Cables,3,6.24,paid,2026-06-08
+10111,C081,Ethernet Cable,Cables,2,6.4,placed,2026-07-03
+10112,C096,Bluetooth Speaker,Audio,2,47.55,placed,2026-06-28
+10113,C117,4K Monitor 27in,Displays,4,282.78,paid,2026-06-28
+10114,C096,4K Monitor 27in,Displays,5,285.52,paid,2026-07-05
+10115,C003,Webcam Ring Light,Accessories,4,33.88,paid,2026-06-21
+10116,C001,Gaming Mouse Pad XL,Accessories,1,29.96,paid,2026-06-30
+10117,C120,Wireless Mouse,Accessories,2,19.66,paid,2026-07-02
+10118,C004,NAS 4-Bay,Storage,1,442.48,paid,2026-07-15
+10119,C006,USB-C Hub,Accessories,2,34.69,placed,2026-06-16
+10120,C045,HDMI Cable,Cables,3,8.98,paid,2026-07-12
+10121,C026,Mechanical Keyboard,Accessories,1,88.54,paid,2026-06-26
+10122,C045,HDMI Cable,Cables,2,8.82,paid,2026-07-04
+10123,C043,Webcam HD,Accessories,3,59.54,paid,2026-07-15
+10124,C036,Noise Cancelling Headphones,Audio,1,126.04,cancelled,2026-06-13
+10125,C084,Noise Cancelling Headphones,Audio,2,124.09,cancelled,2026-06-12
+10126,C089,Noise Cancelling Headphones,Audio,2,125.34,paid,2026-07-04
+10127,C068,Monitor Arm,Furniture,4,82.8,paid,2026-06-24
+10128,C065,Monitor Arm,Furniture,3,77.44,paid,2026-06-03
+10129,C072,Monitor Arm,Furniture,3,79.42,cancelled,2026-07-02
+10130,C101,Laptop Sleeve,Accessories,2,22.82,paid,2026-06-29
+10131,C108,Desk Lamp,Furniture,1,37.77,placed,2026-06-05
+10132,C008,4K Monitor 27in,Displays,2,278.77,placed,2026-06-10
+10133,C097,Bluetooth Speaker,Audio,5,51.55,paid,2026-06-08
+10134,C113,Gaming Mouse Pad XL,Accessories,3,29.31,paid,2026-06-25
+10135,C023,Webcam Ring Light,Accessories,1,35.39,paid,2026-06-20
+10136,C041,USB-C Charger 65W,Power,3,39.93,paid,2026-07-11
+10137,C015,Webcam Ring Light,Accessories,1,33.2,paid,2026-07-06
+10138,C051,Webcam Ring Light,Accessories,2,32.83,paid,2026-07-01
+10139,C032,USB-C Hub,Accessories,1,32.89,cancelled,2026-06-30
+10140,C071,Wireless Mouse,Accessories,5,20.36,cancelled,2026-07-08
+10141,C069,Laptop Stand,Furniture,2,44.66,paid,2026-06-18
+10142,C054,HDMI Cable,Cables,1,8.6,paid,2026-07-07
+10143,C061,Webcam HD,Accessories,2,59.62,cancelled,2026-06-26
+10144,C054,Desk Mat,Furniture,2,24.0,paid,2026-06-03
+10145,C057,USB Flash Drive 64GB,Storage,2,12.79,placed,2026-06-15
+10146,C080,Desk Mat,Furniture,3,25.2,paid,2026-06-03
+10147,C087,USB Flash Drive 64GB,Storage,3,12.46,paid,2026-07-08
+10148,C082,Ethernet Cable,Cables,2,6.59,paid,2026-06-23
+10149,C094,Portable SSD 1TB,Storage,3,107.18,paid,2026-06-27
+10150,C019,Desk Lamp,Furniture,5,38.17,paid,2026-06-03
+10151,C105,Bluetooth Speaker,Audio,1,47.93,paid,2026-07-03
+10152,C011,Portable SSD 1TB,Storage,2,110.72,placed,2026-06-13
+10153,C020,4K Monitor 27in,Displays,2,282.42,placed,2026-06-14
+10154,C027,USB-C Charger 65W,Power,5,39.69,cancelled,2026-07-02
+10155,C021,4K Monitor 27in,Displays,2,265.86,cancelled,2026-06-11
+10156,C018,Webcam Ring Light,Accessories,2,34.17,paid,2026-06-08
+10157,C029,Wireless Mouse,Accessories,2,20.88,paid,2026-06-19
+10158,C057,Wireless Mouse,Accessories,2,19.82,paid,2026-06-30
+10159,C066,Wireless Mouse,Accessories,5,19.76,cancelled,2026-06-09
+10160,C067,Wireless Mouse,Accessories,3,19.54,paid,2026-07-03
+10161,C067,HDMI Cable,Cables,1,9.28,paid,2026-07-08
+10162,C085,Webcam HD,Accessories,2,62.18,paid,2026-06-22
+10163,C074,Desk Mat,Furniture,1,23.89,cancelled,2026-06-16
+10164,C071,Noise Cancelling Headphones,Audio,3,125.56,paid,2026-07-01
+10165,C117,USB Flash Drive 64GB,Storage,3,12.36,paid,2026-07-02
+10166,C104,Desk Mat,Furniture,5,23.1,placed,2026-06-29
+10167,C016,Noise Cancelling Headphones,Audio,2,129.33,paid,2026-06-27
+10168,C113,Monitor Arm,Furniture,3,75.64,paid,2026-07-10
+10169,C027,Portable SSD 1TB,Storage,4,110.63,paid,2026-06-25
+10170,C022,Portable SSD 1TB,Storage,4,110.38,paid,2026-06-03
+10171,C016,Ethernet Cable,Cables,3,6.33,paid,2026-06-06
+10172,C050,4K Monitor 27in,Displays,3,292.35,placed,2026-06-29
+10173,C014,Bluetooth Speaker,Audio,5,50.96,paid,2026-06-04
+10174,C034,USB-C Charger 65W,Power,2,38.94,paid,2026-06-27
+10175,C050,USB-C Charger 65W,Power,1,38.2,paid,2026-07-14
+10176,C047,Gaming Mouse Pad XL,Accessories,2,28.99,paid,2026-07-11
+10177,C069,NAS 4-Bay,Storage,3,447.18,paid,2026-07-14
+10178,C084,NAS 4-Bay,Storage,5,429.87,paid,2026-07-11
+10179,C073,Laptop Stand,Furniture,2,45.86,paid,2026-06-25
+10180,C083,HDMI Cable,Cables,1,8.64,paid,2026-06-19
+10181,C093,HDMI Cable,Cables,4,8.56,paid,2026-06-01
+10182,C093,Laptop Stand,Furniture,3,46.85,paid,2026-07-09
+10183,C098,Webcam HD,Accessories,1,58.3,cancelled,2026-07-13
+10184,C010,Webcam HD,Accessories,5,60.76,placed,2026-06-20
+10185,C104,USB Flash Drive 64GB,Storage,1,11.92,placed,2026-06-19
+10186,C111,USB Flash Drive 64GB,Storage,1,12.81,paid,2026-06-24
+10187,C020,Monitor Arm,Furniture,1,81.61,paid,2026-06-22
+10188,C045,USB Flash Drive 64GB,Storage,1,12.46,paid,2026-07-14
+10189,C027,Portable SSD 1TB,Storage,4,114.09,placed,2026-06-26
+10190,C034,Laptop Sleeve,Accessories,1,21.48,cancelled,2026-07-14
+10191,C041,Desk Lamp,Furniture,4,39.33,placed,2026-07-14
+10192,C060,Desk Lamp,Furniture,2,38.89,paid,2026-07-10
+10193,C061,Bluetooth Speaker,Audio,2,50.73,cancelled,2026-06-20
+10194,C041,Gaming Mouse Pad XL,Accessories,1,27.89,paid,2026-07-02
+10195,C054,4K Monitor 27in,Displays,4,267.76,paid,2026-06-30
+10196,C087,Webcam Ring Light,Accessories,3,34.58,paid,2026-07-08
+10197,C091,Webcam Ring Light,Accessories,3,35.31,paid,2026-06-27
+10198,C095,Wireless Mouse,Accessories,1,19.06,paid,2026-06-16
+10199,C108,USB-C Hub,Accessories,3,33.12,cancelled,2026-06-23
+10200,C088,Wireless Mouse,Accessories,1,19.79,paid,2026-06-06
+10201,C089,Laptop Stand,Furniture,2,45.64,placed,2026-06-22
+10202,C108,HDMI Cable,Cables,3,9.43,placed,2026-07-06
+10203,C116,Mechanical Keyboard,Accessories,4,89.77,paid,2026-06-10
+10204,C117,Mechanical Keyboard,Accessories,6,87.02,paid,2026-06-17
+10205,C004,Desk Mat,Furniture,4,23.06,placed,2026-06-23
+10206,C019,Noise Cancelling Headphones,Audio,1,130.15,placed,2026-06-09
+10207,C040,Laptop Sleeve,Accessories,3,22.06,paid,2026-06-24
+10208,C056,USB Flash Drive 64GB,Storage,1,12.44,placed,2026-07-13
+10209,C027,Ethernet Cable,Cables,5,6.47,paid,2026-06-26
+10210,C059,Desk Lamp,Furniture,2,39.73,placed,2026-06-06
+10211,C055,Desk Lamp,Furniture,1,39.42,paid,2026-07-11
+10212,C063,Bluetooth Speaker,Audio,2,49.39,paid,2026-07-03
+10213,C093,USB-C Charger 65W,Power,3,37.92,cancelled,2026-07-06
+10214,C085,4K Monitor 27in,Displays,4,277.05,paid,2026-06-30
+10215,C093,Webcam Ring Light,Accessories,1,33.71,paid,2026-07-13
+10216,C103,Webcam Ring Light,Accessories,1,33.57,placed,2026-06-06
+10217,C007,Gaming Mouse Pad XL,Accessories,1,27.82,paid,2026-06-09
+10218,C108,Webcam Ring Light,Accessories,2,34.29,cancelled,2026-06-08
+10219,C022,Laptop Stand,Furniture,3,44.34,paid,2026-06-04
+10220,C017,Laptop Stand,Furniture,1,45.45,paid,2026-06-14
+10221,C114,Laptop Stand,Furniture,1,45.71,paid,2026-07-06
+10222,C009,Mechanical Keyboard,Accessories,1,85.57,paid,2026-07-06
+10223,C046,HDMI Cable,Cables,3,9.09,paid,2026-06-02
+10224,C030,Webcam HD,Accessories,3,58.63,paid,2026-06-01
+10225,C041,Desk Mat,Furniture,2,24.89,placed,2026-06-10
+10226,C047,Desk Mat,Furniture,2,23.02,paid,2026-06-30
+10227,C050,Monitor Arm,Furniture,1,76.29,paid,2026-07-09
+10228,C085,USB Flash Drive 64GB,Storage,1,12.98,paid,2026-06-04
+10229,C075,Monitor Arm,Furniture,3,77.2,paid,2026-06-29
+10230,C058,Desk Lamp,Furniture,3,38.12,paid,2026-06-28
+10231,C089,Ethernet Cable,Cables,3,6.36,paid,2026-07-13
+10232,C103,Bluetooth Speaker,Audio,1,47.72,placed,2026-06-01
+10233,C080,Bluetooth Speaker,Audio,1,49.0,paid,2026-06-19
+10234,C106,USB-C Charger 65W,Power,2,38.0,paid,2026-06-09
+10235,C001,Webcam Ring Light,Accessories,1,34.11,cancelled,2026-06-23
+10236,C120,USB-C Charger 65W,Power,3,39.09,placed,2026-06-30
+10237,C016,Gaming Mouse Pad XL,Accessories,2,30.05,paid,2026-07-11
+10238,C007,USB-C Hub,Accessories,2,33.77,paid,2026-07-10
+10239,C119,Laptop Stand,Furniture,5,46.49,paid,2026-06-07
+10240,C006,USB-C Hub,Accessories,2,34.28,paid,2026-06-20
+10241,C012,HDMI Cable,Cables,3,8.74,paid,2026-07-11
+10242,C064,Laptop Stand,Furniture,1,45.14,paid,2026-06-23
+10243,C034,Mechanical Keyboard,Accessories,1,86.65,paid,2026-07-09
+10244,C040,Webcam HD,Accessories,3,61.55,cancelled,2026-07-02
+10245,C064,USB Flash Drive 64GB,Storage,3,12.82,cancelled,2026-07-07
+10246,C052,USB Flash Drive 64GB,Storage,2,12.96,paid,2026-06-05
+10247,C067,Laptop Sleeve,Accessories,1,21.87,paid,2026-06-04
+10248,C085,Laptop Sleeve,Accessories,1,22.02,placed,2026-06-04
+10249,C069,Ethernet Cable,Cables,1,6.72,paid,2026-07-09
+10250,C001,Desk Lamp,Furniture,2,38.85,cancelled,2026-06-03
+10251,C090,Bluetooth Speaker,Audio,2,52.03,paid,2026-07-09
+10252,C113,4K Monitor 27in,Displays,5,279.04,placed,2026-06-22
+10253,C107,Desk Lamp,Furniture,1,39.02,cancelled,2026-06-29
+10254,C002,Gaming Mouse Pad XL,Accessories,2,29.07,paid,2026-06-19
+10255,C024,Webcam Ring Light,Accessories,1,33.69,placed,2026-07-11
+10256,C036,Webcam Ring Light,Accessories,1,32.52,paid,2026-06-19
+10257,C038,NAS 4-Bay,Storage,3,459.05,paid,2026-06-22
+10258,C029,Webcam Ring Light,Accessories,1,34.28,paid,2026-07-12
+10259,C019,Laptop Stand,Furniture,3,43.33,paid,2026-07-06
+10260,C029,HDMI Cable,Cables,1,9.12,cancelled,2026-07-15
+10261,C051,USB-C Hub,Accessories,2,35.0,placed,2026-06-24
+10262,C084,Mechanical Keyboard,Accessories,1,86.15,paid,2026-06-13
+10263,C060,Mechanical Keyboard,Accessories,1,93.45,placed,2026-07-03
+10264,C088,Mechanical Keyboard,Accessories,4,90.44,paid,2026-07-09
+10265,C100,USB Flash Drive 64GB,Storage,1,12.07,paid,2026-06-11
+10266,C109,Monitor Arm,Furniture,1,75.4,paid,2026-06-29
+10267,C084,Monitor Arm,Furniture,3,80.99,paid,2026-06-16
+10268,C089,Laptop Sleeve,Accessories,3,23.02,paid,2026-07-14
+10269,C108,Portable SSD 1TB,Storage,1,108.58,paid,2026-07-04
+10270,C009,Desk Lamp,Furniture,4,40.82,paid,2026-06-17
+10271,C013,Ethernet Cable,Cables,4,6.59,placed,2026-07-04
+10272,C002,Portable SSD 1TB,Storage,3,106.66,paid,2026-07-03
+10273,C006,Bluetooth Speaker,Audio,1,51.64,paid,2026-06-23
+10274,C022,Bluetooth Speaker,Audio,1,49.56,paid,2026-06-25
+10275,C012,4K Monitor 27in,Displays,1,275.51,cancelled,2026-07-12
+10276,C031,Webcam Ring Light,Accessories,1,34.99,paid,2026-07-15
+10277,C059,Webcam Ring Light,Accessories,2,34.88,placed,2026-06-06
+10278,C062,Webcam Ring Light,Accessories,4,33.17,cancelled,2026-07-09
+10279,C053,Laptop Stand,Furniture,1,43.25,placed,2026-06-04
+10280,C070,USB-C Hub,Accessories,3,34.22,placed,2026-06-08
+10281,C080,Mechanical Keyboard,Accessories,1,89.86,paid,2026-06-16
+10282,C077,HDMI Cable,Cables,1,8.8,paid,2026-07-07
+10283,C095,Desk Mat,Furniture,3,23.25,paid,2026-06-05
+10284,C109,Mechanical Keyboard,Accessories,2,88.03,paid,2026-06-24
+10285,C080,Noise Cancelling Headphones,Audio,1,132.19,paid,2026-06-16
+10286,C104,Desk Mat,Furniture,3,24.65,paid,2026-06-03
+10287,C101,Monitor Arm,Furniture,4,79.36,cancelled,2026-06-30
+10288,C101,Ethernet Cable,Cables,4,6.59,cancelled,2026-06-30
+10289,C116,Monitor Arm,Furniture,1,77.37,placed,2026-06-21
+10290,C025,Portable SSD 1TB,Storage,6,109.17,paid,2026-06-17
+10291,C020,Ethernet Cable,Cables,1,6.66,placed,2026-07-12
+10292,C032,Bluetooth Speaker,Audio,3,48.86,paid,2026-06-29
+10293,C056,USB-C Charger 65W,Power,1,38.86,paid,2026-06-24
+10294,C024,USB-C Charger 65W,Power,3,40.69,paid,2026-07-09
+10295,C031,USB-C Charger 65W,Power,1,39.68,paid,2026-07-13
+10296,C060,Webcam Ring Light,Accessories,2,33.34,paid,2026-07-15
+10297,C062,Wireless Mouse,Accessories,1,19.69,paid,2026-06-28
+10298,C050,Wireless Mouse,Accessories,3,20.27,placed,2026-07-13
+10299,C097,Laptop Stand,Furniture,4,44.38,paid,2026-06-02
+10300,C089,USB-C Hub,Accessories,3,35.7,placed,2026-06-09
+10301,C091,USB-C Hub,Accessories,2,33.59,paid,2026-07-07
+10302,C098,Laptop Stand,Furniture,3,45.47,paid,2026-06-29
+10303,C107,HDMI Cable,Cables,2,9.06,paid,2026-07-12
+10304,C016,Desk Mat,Furniture,1,23.4,paid,2026-07-02
+10305,C025,USB Flash Drive 64GB,Storage,1,13.02,paid,2026-06-29
+10306,C014,Noise Cancelling Headphones,Audio,1,135.4,paid,2026-06-08
+10307,C035,USB Flash Drive 64GB,Storage,2,12.94,paid,2026-06-06
+10308,C032,Laptop Sleeve,Accessories,3,22.37,paid,2026-06-19
+10309,C048,Ethernet Cable,Cables,3,6.73,cancelled,2026-06-12
+10310,C023,Portable SSD 1TB,Storage,1,109.1,paid,2026-06-16
+10311,C041,Bluetooth Speaker,Audio,2,47.62,paid,2026-07-06
+10312,C044,Desk Lamp,Furniture,1,39.44,paid,2026-07-01
+10313,C036,USB-C Charger 65W,Power,4,40.56,paid,2026-06-21
+10314,C061,Bluetooth Speaker,Audio,3,49.74,paid,2026-07-06
+10315,C078,USB-C Charger 65W,Power,1,40.56,placed,2026-06-08
+10316,C098,Gaming Mouse Pad XL,Accessories,1,28.43,paid,2026-06-23
+10317,C100,NAS 4-Bay,Storage,1,464.53,paid,2026-06-18
+10318,C072,NAS 4-Bay,Storage,2,454.61,paid,2026-07-12
+10319,C084,Wireless Mouse,Accessories,2,20.17,cancelled,2026-07-10
+10320,C082,Laptop Stand,Furniture,2,46.54,placed,2026-06-03
+10321,C114,HDMI Cable,Cables,3,9.13,paid,2026-07-11
+10322,C113,Laptop Stand,Furniture,2,44.99,cancelled,2026-06-20
+10323,C007,Desk Mat,Furniture,4,23.39,paid,2026-06-30
+10324,C015,Mechanical Keyboard,Accessories,1,90.68,paid,2026-06-30
+10325,C041,Desk Mat,Furniture,1,23.62,paid,2026-06-23
+10326,C038,Monitor Arm,Furniture,1,76.08,placed,2026-06-21
+10327,C025,USB Flash Drive 64GB,Storage,1,12.46,paid,2026-06-07
+10328,C056,USB Flash Drive 64GB,Storage,1,12.24,paid,2026-06-16
+10329,C070,Laptop Sleeve,Accessories,5,22.69,paid,2026-06-13
+10330,C062,Ethernet Cable,Cables,2,6.5,paid,2026-07-02
+10331,C067,Ethernet Cable,Cables,1,6.23,paid,2026-06-14
+10332,C083,Bluetooth Speaker,Audio,1,47.73,cancelled,2026-07-14
+10333,C058,USB-C Charger 65W,Power,1,38.65,paid,2026-06-09
+10334,C082,USB-C Charger 65W,Power,3,40.4,placed,2026-06-26
+10335,C101,4K Monitor 27in,Displays,1,280.96,paid,2026-06-05
+10336,C090,NAS 4-Bay,Storage,3,449.19,paid,2026-07-14
+10337,C103,Gaming Mouse Pad XL,Accessories,1,27.92,paid,2026-07-06
+10338,C119,Wireless Mouse,Accessories,1,20.5,paid,2026-07-03
+10339,C115,NAS 4-Bay,Storage,1,428.58,paid,2026-07-04
+10340,C109,HDMI Cable,Cables,4,8.67,paid,2026-07-10
+10341,C035,HDMI Cable,Cables,6,8.69,paid,2026-07-08
+10342,C026,Mechanical Keyboard,Accessories,2,89.07,cancelled,2026-07-07
+10343,C023,Webcam HD,Accessories,1,59.84,cancelled,2026-06-08
+10344,C055,Noise Cancelling Headphones,Audio,3,130.08,cancelled,2026-07-11
+10345,C057,Webcam HD,Accessories,1,60.57,paid,2026-07-07
+10346,C033,Noise Cancelling Headphones,Audio,2,131.86,paid,2026-07-11
+10347,C032,Laptop Sleeve,Accessories,3,21.23,paid,2026-07-15
+10348,C063,USB Flash Drive 64GB,Storage,2,12.11,paid,2026-06-27
+10349,C074,Laptop Sleeve,Accessories,3,21.8,cancelled,2026-06-04
+10350,C093,Ethernet Cable,Cables,2,6.51,paid,2026-07-04
+10351,C092,Bluetooth Speaker,Audio,1,49.06,paid,2026-07-05
+10352,C108,Bluetooth Speaker,Audio,4,50.87,cancelled,2026-07-15
+10353,C087,4K Monitor 27in,Displays,1,282.07,paid,2026-07-06
+10354,C098,USB-C Charger 65W,Power,6,38.41,paid,2026-06-14
+10355,C016,Webcam Ring Light,Accessories,1,33.38,cancelled,2026-06-18
+10356,C117,Webcam Ring Light,Accessories,3,32.71,paid,2026-06-23
+10357,C025,Webcam Ring Light,Accessories,1,33.29,placed,2026-06-23
+10358,C120,USB-C Hub,Accessories,3,35.04,paid,2026-07-05
+10359,C002,USB-C Hub,Accessories,3,35.99,placed,2026-07-10
+10360,C034,USB-C Hub,Accessories,3,33.61,paid,2026-07-11
+10361,C053,Laptop Stand,Furniture,2,42.99,paid,2026-06-07
+10362,C025,HDMI Cable,Cables,2,8.55,paid,2026-07-12
+10363,C040,Desk Mat,Furniture,1,23.95,paid,2026-06-19
+10364,C065,Mechanical Keyboard,Accessories,1,92.63,paid,2026-07-05
+10365,C047,Webcam HD,Accessories,1,62.47,placed,2026-06-26
+10366,C061,Monitor Arm,Furniture,3,76.52,placed,2026-06-01
+10367,C071,Monitor Arm,Furniture,1,79.54,paid,2026-06-30
+10368,C089,Ethernet Cable,Cables,1,6.75,paid,2026-06-18
+10369,C110,Laptop Sleeve,Accessories,1,22.68,paid,2026-07-12
+10370,C092,Portable SSD 1TB,Storage,1,111.38,paid,2026-07-07
+10371,C103,Portable SSD 1TB,Storage,4,105.46,paid,2026-07-03
+10372,C096,Bluetooth Speaker,Audio,3,47.92,paid,2026-07-01
+10373,C116,4K Monitor 27in,Displays,1,291.16,paid,2026-06-29
+10374,C025,USB-C Charger 65W,Power,1,41.29,paid,2026-06-01
+10375,C109,Gaming Mouse Pad XL,Accessories,3,29.45,cancelled,2026-06-08
+10376,C025,NAS 4-Bay,Storage,2,440.33,cancelled,2026-06-20
+10377,C023,Gaming Mouse Pad XL,Accessories,5,29.4,paid,2026-06-15
+10378,C036,NAS 4-Bay,Storage,2,469.54,cancelled,2026-07-09
+10379,C044,USB-C Hub,Accessories,2,34.21,paid,2026-07-13
+10380,C059,USB-C Hub,Accessories,3,35.4,placed,2026-07-04
+10381,C064,Mechanical Keyboard,Accessories,1,89.25,placed,2026-06-04
+10382,C055,HDMI Cable,Cables,1,9.06,paid,2026-06-29
+10383,C073,HDMI Cable,Cables,3,9.15,placed,2026-07-03
+10384,C081,Noise Cancelling Headphones,Audio,2,132.98,paid,2026-06-30
+10385,C075,Webcam HD,Accessories,3,60.34,cancelled,2026-06-02
+10386,C076,Monitor Arm,Furniture,1,77.06,paid,2026-06-05
+10387,C104,Noise Cancelling Headphones,Audio,3,128.02,placed,2026-06-05
+10388,C006,Ethernet Cable,Cables,2,6.2,paid,2026-07-12
+10389,C112,Portable SSD 1TB,Storage,4,107.63,paid,2026-06-25
+10390,C005,Laptop Sleeve,Accessories,3,22.4,paid,2026-07-12
+10391,C003,Desk Lamp,Furniture,6,37.51,paid,2026-06-09
+10392,C004,Desk Lamp,Furniture,3,40.31,paid,2026-07-14
+10393,C007,USB-C Charger 65W,Power,4,39.63,paid,2026-06-23
+10394,C045,4K Monitor 27in,Displays,5,272.74,placed,2026-06-03
+10395,C007,Webcam Ring Light,Accessories,5,34.39,paid,2026-06-14
+10396,C051,USB-C Charger 65W,Power,1,37.92,cancelled,2026-06-04
+10397,C034,Webcam Ring Light,Accessories,2,34.82,paid,2026-06-14
+10398,C041,Webcam Ring Light,Accessories,6,32.78,cancelled,2026-07-07
+10399,C054,USB-C Hub,Accessories,3,34.77,paid,2026-06-20
+10400,C067,USB-C Hub,Accessories,2,36.18,paid,2026-06-18
+10401,C095,USB-C Hub,Accessories,2,34.7,paid,2026-07-11
+10402,C077,Webcam HD,Accessories,1,60.33,cancelled,2026-07-13
+10403,C088,Desk Mat,Furniture,1,24.69,paid,2026-06-10
+10404,C099,Desk Mat,Furniture,3,23.7,paid,2026-06-15
+10405,C105,Noise Cancelling Headphones,Audio,1,133.61,placed,2026-07-06
+10406,C091,Monitor Arm,Furniture,2,82.7,paid,2026-06-16
+10407,C118,Monitor Arm,Furniture,2,76.66,paid,2026-06-06
+10408,C015,Monitor Arm,Furniture,1,75.46,paid,2026-06-03
+10409,C030,Monitor Arm,Furniture,3,76.54,cancelled,2026-07-06
+10410,C012,Ethernet Cable,Cables,4,6.49,paid,2026-06-01
+10411,C005,Portable SSD 1TB,Storage,5,113.77,cancelled,2026-07-01
+10412,C030,Desk Lamp,Furniture,3,39.76,paid,2026-07-06
+10413,C046,4K Monitor 27in,Displays,1,286.69,cancelled,2026-06-23
+10414,C050,USB-C Charger 65W,Power,2,38.56,paid,2026-06-07
+10415,C039,Webcam Ring Light,Accessories,1,34.89,paid,2026-06-21
+10416,C080,NAS 4-Bay,Storage,4,428.6,paid,2026-06-02
+10417,C086,NAS 4-Bay,Storage,2,451.39,paid,2026-06-19
+10418,C083,NAS 4-Bay,Storage,1,435.36,paid,2026-07-02
+10419,C100,USB-C Hub,Accessories,4,33.66,cancelled,2026-07-02
+10420,C071,HDMI Cable,Cables,3,8.69,paid,2026-07-05
+10421,C109,Mechanical Keyboard,Accessories,4,86.19,placed,2026-07-04
+10422,C117,Laptop Stand,Furniture,1,46.53,placed,2026-06-01
+10423,C086,Desk Mat,Furniture,2,23.13,cancelled,2026-06-10
+10424,C092,Mechanical Keyboard,Accessories,2,86.5,paid,2026-07-11
+10425,C010,USB Flash Drive 64GB,Storage,1,12.7,paid,2026-06-27
+10426,C017,Desk Mat,Furniture,3,22.84,paid,2026-06-02
+10427,C116,Laptop Sleeve,Accessories,5,22.67,placed,2026-07-04
+10428,C013,Monitor Arm,Furniture,2,76.95,paid,2026-06-18
+10429,C033,Portable SSD 1TB,Storage,5,104.41,paid,2026-06-16
+10430,C016,Ethernet Cable,Cables,4,6.37,cancelled,2026-07-12
+10431,C053,Ethernet Cable,Cables,1,6.24,paid,2026-06-04
+10432,C052,Portable SSD 1TB,Storage,1,111.21,cancelled,2026-06-22
+10433,C046,Desk Lamp,Furniture,5,40.54,paid,2026-07-15
+10434,C082,Gaming Mouse Pad XL,Accessories,5,28.34,paid,2026-07-05
+10435,C047,4K Monitor 27in,Displays,4,270.05,paid,2026-07-08
+10436,C078,Gaming Mouse Pad XL,Accessories,3,29.73,placed,2026-06-20
+10437,C084,Webcam Ring Light,Accessories,2,34.22,cancelled,2026-07-05
+10438,C117,Wireless Mouse,Accessories,3,19.76,cancelled,2026-06-06
+10439,C078,USB-C Hub,Accessories,2,32.96,paid,2026-07-09
+10440,C001,HDMI Cable,Cables,1,9.41,paid,2026-06-29
+10441,C112,Mechanical Keyboard,Accessories,2,86.58,paid,2026-06-12
+10442,C110,Webcam HD,Accessories,2,57.5,cancelled,2026-06-05
+10443,C032,HDMI Cable,Cables,1,8.78,cancelled,2026-06-10
+10444,C109,Noise Cancelling Headphones,Audio,1,126.64,paid,2026-06-29
+10445,C001,Noise Cancelling Headphones,Audio,1,132.37,paid,2026-06-28
+10446,C009,Monitor Arm,Furniture,2,79.45,placed,2026-06-06
+10447,C060,Monitor Arm,Furniture,2,79.43,paid,2026-06-25
+10448,C022,USB Flash Drive 64GB,Storage,1,12.24,cancelled,2026-07-06
+10449,C048,Laptop Sleeve,Accessories,1,22.16,paid,2026-06-09
+10450,C035,Portable SSD 1TB,Storage,2,106.83,paid,2026-06-28
+10451,C042,Desk Lamp,Furniture,2,38.69,paid,2026-06-17
+10452,C084,Desk Lamp,Furniture,2,39.86,paid,2026-06-30
+10453,C077,Desk Lamp,Furniture,1,37.58,paid,2026-07-10
+10454,C080,Gaming Mouse Pad XL,Accessories,1,29.88,paid,2026-07-12
+10455,C110,USB-C Charger 65W,Power,2,38.71,paid,2026-07-01
+10456,C093,Webcam Ring Light,Accessories,1,32.9,paid,2026-07-15
+10457,C100,Wireless Mouse,Accessories,3,20.93,paid,2026-06-18
+10458,C099,USB-C Hub,Accessories,5,34.03,paid,2026-07-05
+10459,C020,Wireless Mouse,Accessories,2,20.35,paid,2026-06-14
+10460,C105,HDMI Cable,Cables,4,9.26,paid,2026-07-14
+10461,C004,Mechanical Keyboard,Accessories,1,85.79,cancelled,2026-06-10
+10462,C033,Webcam HD,Accessories,1,61.72,paid,2026-07-08
+10463,C046,Desk Mat,Furniture,5,24.08,paid,2026-07-05
+10464,C043,Mechanical Keyboard,Accessories,1,91.59,paid,2026-07-11
+10465,C058,Webcam HD,Accessories,1,57.65,paid,2026-06-11
+10466,C064,Desk Mat,Furniture,2,24.15,paid,2026-06-22
+10467,C044,Laptop Sleeve,Accessories,1,21.13,paid,2026-07-04
+10468,C086,Monitor Arm,Furniture,1,78.57,cancelled,2026-07-08
+10469,C050,Laptop Sleeve,Accessories,1,21.66,paid,2026-06-27
+10470,C060,Laptop Sleeve,Accessories,5,21.16,paid,2026-06-20
+10471,C088,Desk Lamp,Furniture,1,38.83,paid,2026-07-01
+10472,C085,Portable SSD 1TB,Storage,3,108.33,placed,2026-06-20
+10473,C093,Desk Lamp,Furniture,1,40.21,cancelled,2026-06-07
+10474,C112,4K Monitor 27in,Displays,3,290.99,paid,2026-07-06
+10475,C115,USB-C Charger 65W,Power,2,38.83,paid,2026-06-26
+10476,C118,Gaming Mouse Pad XL,Accessories,3,28.09,placed,2026-07-10
+10477,C100,Webcam Ring Light,Accessories,2,33.83,cancelled,2026-06-14
+10478,C037,NAS 4-Bay,Storage,3,439.05,placed,2026-07-07
+10479,C017,NAS 4-Bay,Storage,2,462.45,paid,2026-06-13
+10480,C032,HDMI Cable,Cables,3,8.64,paid,2026-07-11
+10481,C045,HDMI Cable,Cables,2,9.08,placed,2026-06-23
+10482,C058,Mechanical Keyboard,Accessories,2,92.08,cancelled,2026-06-20
+10483,C037,HDMI Cable,Cables,1,9.14,paid,2026-06-08
+10484,C053,Webcam HD,Accessories,1,59.23,paid,2026-07-09
+10485,C067,Desk Mat,Furniture,2,24.18,cancelled,2026-07-05
+10486,C051,Noise Cancelling Headphones,Audio,2,129.71,paid,2026-06-21
+10487,C050,Laptop Sleeve,Accessories,4,22.26,paid,2026-06-09
+10488,C089,Monitor Arm,Furniture,5,81.49,cancelled,2026-07-02
+10489,C092,Portable SSD 1TB,Storage,2,111.01,paid,2026-06-11
+10490,C085,Laptop Sleeve,Accessories,3,22.14,paid,2026-06-03
+10491,C007,Desk Lamp,Furniture,1,37.93,paid,2026-07-07
+10492,C092,4K Monitor 27in,Displays,1,280.39,paid,2026-07-05
+10493,C020,4K Monitor 27in,Displays,3,280.17,cancelled,2026-06-29
+10494,C020,4K Monitor 27in,Displays,1,292.66,paid,2026-06-20
+10495,C111,4K Monitor 27in,Displays,1,277.6,paid,2026-06-08
+10496,C037,Gaming Mouse Pad XL,Accessories,3,28.16,paid,2026-07-10
+10497,C013,Wireless Mouse,Accessories,1,19.32,paid,2026-06-04
+10498,C017,Wireless Mouse,Accessories,2,20.05,paid,2026-06-19
+10499,C046,USB-C Hub,Accessories,5,34.75,cancelled,2026-06-07
+10500,C024,USB-C Hub,Accessories,3,36.1,paid,2026-07-12
+10501,C037,Laptop Stand,Furniture,1,45.91,cancelled,2026-06-21
+10502,C066,HDMI Cable,Cables,3,9.23,paid,2026-07-07
+10503,C046,Webcam HD,Accessories,1,60.76,cancelled,2026-06-06
+10504,C072,Noise Cancelling Headphones,Audio,1,129.2,paid,2026-07-02
+10505,C102,Noise Cancelling Headphones,Audio,4,130.06,placed,2026-06-30
+10506,C088,USB Flash Drive 64GB,Storage,3,12.94,paid,2026-06-28
+10507,C088,USB Flash Drive 64GB,Storage,1,12.49,paid,2026-07-06
+10508,C098,Monitor Arm,Furniture,2,79.52,cancelled,2026-06-04
+10509,C113,Monitor Arm,Furniture,3,75.84,placed,2026-06-08
+10510,C118,Ethernet Cable,Cables,1,6.46,paid,2026-07-15
+10511,C115,Portable SSD 1TB,Storage,1,113.17,placed,2026-07-12
+10512,C026,Bluetooth Speaker,Audio,1,48.74,paid,2026-06-04
+10513,C040,USB-C Charger 65W,Power,3,40.0,paid,2026-06-28
+10514,C029,Bluetooth Speaker,Audio,1,51.01,placed,2026-06-09
+10515,C006,USB-C Charger 65W,Power,2,39.58,cancelled,2026-06-22
+10516,C021,USB-C Charger 65W,Power,2,41.43,paid,2026-06-05
+10517,C026,Webcam Ring Light,Accessories,3,33.6,placed,2026-06-21
+10518,C076,Wireless Mouse,Accessories,1,20.75,paid,2026-07-12
+10519,C073,Wireless Mouse,Accessories,2,19.13,cancelled,2026-06-11
+10520,C088,HDMI Cable,Cables,1,8.86,paid,2026-06-27
+10521,C054,Mechanical Keyboard,Accessories,1,92.2,paid,2026-06-08
+10522,C105,Webcam HD,Accessories,2,59.1,paid,2026-06-16
+10523,C100,Webcam HD,Accessories,1,60.86,paid,2026-07-09
+10524,C111,Desk Mat,Furniture,3,24.67,paid,2026-06-14
+10525,C079,Desk Mat,Furniture,1,24.59,paid,2026-07-02
+10526,C001,Monitor Arm,Furniture,2,75.94,placed,2026-07-04
+10527,C098,Noise Cancelling Headphones,Audio,5,135.28,paid,2026-07-07
+10528,C025,Ethernet Cable,Cables,3,6.41,paid,2026-06-05
+10529,C117,Monitor Arm,Furniture,1,79.69,placed,2026-06-04
+10530,C023,Desk Lamp,Furniture,2,39.03,paid,2026-06-28
+10531,C037,Bluetooth Speaker,Audio,2,47.9,paid,2026-06-18
+10532,C018,Portable SSD 1TB,Storage,2,106.93,paid,2026-07-05
+10533,C053,4K Monitor 27in,Displays,2,275.95,cancelled,2026-07-12
+10534,C034,Bluetooth Speaker,Audio,2,49.04,placed,2026-06-16
+10535,C065,4K Monitor 27in,Displays,1,290.85,paid,2026-06-04
+10536,C044,Webcam Ring Light,Accessories,3,34.56,placed,2026-06-01
+10537,C062,Webcam Ring Light,Accessories,1,34.69,paid,2026-07-04
+10538,C096,Wireless Mouse,Accessories,1,19.32,paid,2026-06-08
+10539,C087,NAS 4-Bay,Storage,2,441.59,placed,2026-06-17
+10540,C064,Wireless Mouse,Accessories,2,19.98,paid,2026-07-07
+10541,C074,Laptop Stand,Furniture,1,44.4,paid,2026-07-14
+10542,C077,Laptop Stand,Furniture,2,43.78,placed,2026-06-16
+10543,C091,HDMI Cable,Cables,1,8.96,paid,2026-06-03
+10544,C015,Noise Cancelling Headphones,Audio,1,125.45,paid,2026-06-18
+10545,C019,Webcam HD,Accessories,1,60.42,placed,2026-06-12
+10546,C008,Noise Cancelling Headphones,Audio,6,132.93,placed,2026-06-30
+10547,C115,Monitor Arm,Furniture,1,81.16,paid,2026-06-30
+10548,C047,USB Flash Drive 64GB,Storage,1,12.34,paid,2026-07-10
+10549,C035,Laptop Sleeve,Accessories,2,21.92,paid,2026-07-05
+10550,C012,Ethernet Cable,Cables,5,6.27,paid,2026-07-05
+10551,C018,Desk Lamp,Furniture,3,39.53,paid,2026-06-01
+10552,C031,4K Monitor 27in,Displays,3,288.74,paid,2026-07-04
+10553,C041,Bluetooth Speaker,Audio,5,49.59,cancelled,2026-06-18
+10554,C072,Bluetooth Speaker,Audio,1,47.71,paid,2026-07-15
+10555,C083,Gaming Mouse Pad XL,Accessories,3,28.88,placed,2026-07-03
+10556,C090,Gaming Mouse Pad XL,Accessories,1,29.4,paid,2026-06-04
+10557,C078,Wireless Mouse,Accessories,1,20.31,paid,2026-06-21
+10558,C087,USB-C Hub,Accessories,3,35.19,paid,2026-06-18
+10559,C003,Wireless Mouse,Accessories,1,19.14,paid,2026-06-07
+10560,C101,USB-C Hub,Accessories,2,33.14,paid,2026-06-08
+10561,C107,HDMI Cable,Cables,1,9.41,paid,2026-06-17
+10562,C114,Laptop Stand,Furniture,4,43.16,cancelled,2026-07-15
+10563,C111,HDMI Cable,Cables,4,8.73,placed,2026-06-16
+10564,C008,Desk Mat,Furniture,1,23.75,paid,2026-06-12
+10565,C031,Webcam HD,Accessories,4,62.7,cancelled,2026-07-06
+10566,C053,Noise Cancelling Headphones,Audio,1,123.77,paid,2026-06-08
+10567,C024,Noise Cancelling Headphones,Audio,3,123.35,paid,2026-06-13
+10568,C058,Ethernet Cable,Cables,2,6.42,placed,2026-07-08
+10569,C028,Ethernet Cable,Cables,1,6.77,paid,2026-07-12
+10570,C052,Desk Lamp,Furniture,1,40.21,placed,2026-06-03
+10571,C065,Bluetooth Speaker,Audio,5,47.74,cancelled,2026-06-26
+10572,C056,4K Monitor 27in,Displays,3,265.87,paid,2026-06-14
+10573,C061,Bluetooth Speaker,Audio,2,48.87,placed,2026-07-10
+10574,C094,4K Monitor 27in,Displays,2,283.11,paid,2026-06-04
+10575,C078,4K Monitor 27in,Displays,1,272.86,cancelled,2026-07-04
+10576,C003,Gaming Mouse Pad XL,Accessories,4,29.38,placed,2026-06-25
+10577,C102,NAS 4-Bay,Storage,3,448.09,paid,2026-07-03
+10578,C107,Wireless Mouse,Accessories,1,19.77,paid,2026-06-15
+10579,C097,NAS 4-Bay,Storage,3,466.77,paid,2026-07-04
+10580,C111,Laptop Stand,Furniture,6,46.2,placed,2026-06-16
+10581,C035,Laptop Stand,Furniture,4,43.95,placed,2026-06-15
+10582,C006,Webcam HD,Accessories,4,59.12,paid,2026-06-16
+10583,C039,Webcam HD,Accessories,3,61.83,placed,2026-07-15
+10584,C045,Desk Mat,Furniture,2,25.07,paid,2026-07-02
+10585,C019,Noise Cancelling Headphones,Audio,1,124.81,paid,2026-07-09
+10586,C044,Noise Cancelling Headphones,Audio,2,122.81,paid,2026-06-13
+10587,C050,USB Flash Drive 64GB,Storage,1,12.3,placed,2026-06-02
+10588,C086,Monitor Arm,Furniture,5,79.68,placed,2026-07-04
+10589,C086,Ethernet Cable,Cables,1,6.8,paid,2026-07-08
+10590,C061,Laptop Sleeve,Accessories,1,21.64,cancelled,2026-06-28
+10591,C093,Bluetooth Speaker,Audio,1,50.74,cancelled,2026-07-10
+10592,C076,Bluetooth Speaker,Audio,2,48.61,paid,2026-06-20
+10593,C116,4K Monitor 27in,Displays,3,268.6,paid,2026-06-26
+10594,C118,Bluetooth Speaker,Audio,1,48.4,paid,2026-07-11
+30001,C998,Zero Qty Item,Cables,0,5.0,paid,2026-07-02
+10595,C013,4K Monitor 27in,Displays,1,291.18,placed,2026-06-16
+10596,C098,Webcam Ring Light,Accessories,1,35.64,cancelled,2026-07-13
+10597,C115,NAS 4-Bay,Storage,1,446.6,cancelled,2026-06-05
+10598,C107,Wireless Mouse,Accessories,1,19.5,placed,2026-06-25
+10599,C020,Laptop Stand,Furniture,5,46.05,paid,2026-06-25
+10600,C031,Laptop Stand,Furniture,1,45.21,paid,2026-07-12
+10601,C010,Laptop Stand,Furniture,1,43.48,paid,2026-06-02
+10602,C036,Mechanical Keyboard,Accessories,1,86.87,paid,2026-06-25
+10603,C027,Mechanical Keyboard,Accessories,2,91.06,paid,2026-07-09
+10604,C070,Noise Cancelling Headphones,Audio,2,131.64,paid,2026-07-09
+10605,C049,USB Flash Drive 64GB,Storage,1,12.07,paid,2026-06-27
+10606,C049,USB Flash Drive 64GB,Storage,1,12.7,placed,2026-06-26
+10607,C077,Laptop Sleeve,Accessories,1,21.24,placed,2026-06-19
+10608,C067,Ethernet Cable,Cables,1,6.3,cancelled,2026-06-19
+10609,C114,Monitor Arm,Furniture,1,78.79,paid,2026-07-01
+10610,C112,Desk Lamp,Furniture,1,40.54,paid,2026-06-25
+10611,C089,Portable SSD 1TB,Storage,1,107.59,paid,2026-06-03
+10612,C102,Bluetooth Speaker,Audio,1,49.69,paid,2026-06-04
+10613,C097,Bluetooth Speaker,Audio,3,51.25,cancelled,2026-06-23
+10614,C014,Gaming Mouse Pad XL,Accessories,2,30.37,placed,2026-06-25
+10615,C016,Webcam Ring Light,Accessories,3,35.58,paid,2026-06-16
+10616,C038,NAS 4-Bay,Storage,1,439.97,placed,2026-07-03
+10617,C011,Webcam Ring Light,Accessories,3,32.71,paid,2026-06-14
+10618,C050,NAS 4-Bay,Storage,2,432.22,paid,2026-06-13
+10619,C060,Wireless Mouse,Accessories,1,20.66,placed,2026-06-06
+10620,C038,HDMI Cable,Cables,2,9.04,paid,2026-06-30
+10621,C061,USB-C Hub,Accessories,2,35.49,paid,2026-06-08
+10622,C072,Webcam HD,Accessories,2,57.89,placed,2026-06-07
+10623,C064,HDMI Cable,Cables,4,9.25,paid,2026-06-17
+10624,C079,Noise Cancelling Headphones,Audio,2,131.0,placed,2026-06-12
+10625,C099,Noise Cancelling Headphones,Audio,2,127.75,cancelled,2026-06-26
+10626,C107,Desk Mat,Furniture,4,23.75,paid,2026-06-04
+10627,C071,Laptop Sleeve,Accessories,4,22.93,paid,2026-06-20
+10628,C001,Laptop Sleeve,Accessories,2,21.52,cancelled,2026-06-07
+10629,C112,Laptop Sleeve,Accessories,6,21.2,paid,2026-06-18
+10630,C119,Desk Lamp,Furniture,1,39.41,paid,2026-06-27
+10631,C101,Bluetooth Speaker,Audio,4,51.29,paid,2026-06-11
+10632,C113,Portable SSD 1TB,Storage,2,106.94,paid,2026-07-07
+10633,C004,Desk Lamp,Furniture,4,37.73,placed,2026-06-16
+10634,C044,Bluetooth Speaker,Audio,5,49.77,paid,2026-06-18
+10635,C046,Gaming Mouse Pad XL,Accessories,2,29.94,placed,2026-07-14
+10636,C041,USB-C Charger 65W,Power,2,38.48,paid,2026-07-01
+10637,C036,NAS 4-Bay,Storage,4,442.01,cancelled,2026-07-15
+10638,C037,Webcam Ring Light,Accessories,1,33.27,paid,2026-06-14
+10639,C051,Wireless Mouse,Accessories,3,20.28,cancelled,2026-06-27
+10640,C084,Wireless Mouse,Accessories,5,20.72,placed,2026-07-01
+10641,C048,Laptop Stand,Furniture,2,45.66,paid,2026-06-17
+10642,C072,Mechanical Keyboard,Accessories,3,90.89,paid,2026-06-25
+10643,C081,Webcam HD,Accessories,1,59.74,cancelled,2026-07-04
+10644,C111,Noise Cancelling Headphones,Audio,1,130.09,paid,2026-07-06
+10645,C080,Noise Cancelling Headphones,Audio,1,126.4,paid,2026-06-18
+10646,C008,USB Flash Drive 64GB,Storage,1,12.95,cancelled,2026-06-20
+10647,C093,USB Flash Drive 64GB,Storage,3,12.06,paid,2026-06-26
+10648,C018,Laptop Sleeve,Accessories,3,22.4,paid,2026-06-19
+10649,C031,Ethernet Cable,Cables,2,6.76,placed,2026-07-08
+10650,C034,Ethernet Cable,Cables,3,6.4,paid,2026-07-11
+10651,C030,Bluetooth Speaker,Audio,3,52.02,paid,2026-06-11
+10652,C052,Desk Lamp,Furniture,2,38.2,paid,2026-07-06
+10653,C053,Bluetooth Speaker,Audio,4,52.22,placed,2026-06-15
+10654,C045,USB-C Charger 65W,Power,4,38.41,paid,2026-06-24
+10655,C033,Gaming Mouse Pad XL,Accessories,2,29.25,paid,2026-06-04
+10656,C040,USB-C Charger 65W,Power,1,39.39,cancelled,2026-06-25
+10657,C049,NAS 4-Bay,Storage,4,445.1,paid,2026-06-13
+10658,C076,Wireless Mouse,Accessories,2,19.81,paid,2026-06-21
+10659,C094,Wireless Mouse,Accessories,2,20.55,paid,2026-06-21
+10660,C109,Wireless Mouse,Accessories,1,19.0,paid,2026-07-07
+10661,C073,Laptop Stand,Furniture,3,44.95,paid,2026-07-10
+10662,C105,Webcam HD,Accessories,2,60.79,paid,2026-06-01
+10663,C082,HDMI Cable,Cables,3,9.02,paid,2026-07-04
+10664,C015,Webcam HD,Accessories,1,57.1,paid,2026-06-15
+10665,C008,Noise Cancelling Headphones,Audio,1,126.58,paid,2026-06-20
+10666,C001,Noise Cancelling Headphones,Audio,1,123.39,paid,2026-07-04
+10667,C118,Monitor Arm,Furniture,3,78.48,paid,2026-07-02
+10668,C022,Laptop Sleeve,Accessories,1,22.55,placed,2026-06-15
+10669,C050,Laptop Sleeve,Accessories,1,22.5,placed,2026-07-08
+10670,C061,Ethernet Cable,Cables,3,6.26,placed,2026-06-25
+10671,C056,Desk Lamp,Furniture,2,40.06,placed,2026-07-13
+10672,C069,Portable SSD 1TB,Storage,1,110.67,placed,2026-06-27
+10673,C062,USB-C Charger 65W,Power,2,39.03,cancelled,2026-06-10
+10674,C058,4K Monitor 27in,Displays,2,284.45,paid,2026-07-13
+10675,C084,4K Monitor 27in,Displays,1,283.53,cancelled,2026-06-09
+10676,C099,NAS 4-Bay,Storage,1,463.85,paid,2026-06-08
+10677,C072,NAS 4-Bay,Storage,1,431.67,paid,2026-06-13
+10678,C089,Wireless Mouse,Accessories,6,20.65,cancelled,2026-06-27
+10679,C087,USB-C Hub,Accessories,2,33.33,cancelled,2026-07-01
+10680,C086,Laptop Stand,Furniture,1,43.81,placed,2026-07-07
+10681,C120,Mechanical Keyboard,Accessories,1,85.88,placed,2026-06-07
+10682,C113,Mechanical Keyboard,Accessories,2,90.28,paid,2026-06-30
+10683,C104,HDMI Cable,Cables,1,8.63,paid,2026-06-24
+10684,C037,Desk Mat,Furniture,1,23.82,placed,2026-06-01
+10685,C018,Desk Mat,Furniture,1,24.39,paid,2026-07-10
+10686,C024,USB Flash Drive 64GB,Storage,1,12.97,paid,2026-06-08
+10687,C034,Laptop Sleeve,Accessories,2,21.78,cancelled,2026-07-01
+10688,C024,Ethernet Cable,Cables,3,6.6,paid,2026-07-15
+10689,C030,Monitor Arm,Furniture,4,82.8,paid,2026-07-08
+10690,C042,Desk Lamp,Furniture,3,40.18,paid,2026-06-25
+10691,C084,Desk Lamp,Furniture,4,39.43,paid,2026-07-01
+10692,C047,4K Monitor 27in,Displays,2,268.2,placed,2026-06-17
+10693,C085,4K Monitor 27in,Displays,4,265.39,cancelled,2026-07-07
+10694,C080,4K Monitor 27in,Displays,3,292.33,paid,2026-07-04
+10695,C096,4K Monitor 27in,Displays,3,277.13,paid,2026-07-13
+10696,C112,NAS 4-Bay,Storage,4,433.22,placed,2026-06-01
+10697,C111,Webcam Ring Light,Accessories,2,34.02,paid,2026-06-05
+10698,C104,USB-C Hub,Accessories,1,33.88,placed,2026-07-03
+10699,C109,Wireless Mouse,Accessories,1,20.09,placed,2026-06-30
+10700,C012,HDMI Cable,Cables,2,9.26,paid,2026-06-21
+10701,C109,USB-C Hub,Accessories,3,36.16,placed,2026-06-26
+10702,C120,Webcam HD,Accessories,2,57.21,paid,2026-07-10
+10703,C043,Webcam HD,Accessories,2,62.33,cancelled,2026-06-30
+10704,C023,Desk Mat,Furniture,1,23.67,paid,2026-06-22
+10705,C044,USB Flash Drive 64GB,Storage,1,12.77,placed,2026-06-07
+10706,C063,Noise Cancelling Headphones,Audio,1,122.58,paid,2026-07-06
+10707,C040,Monitor Arm,Furniture,1,80.6,paid,2026-06-09
+10708,C049,Ethernet Cable,Cables,2,6.24,placed,2026-06-26
+10709,C089,Laptop Sleeve,Accessories,3,21.91,paid,2026-06-07
+10710,C094,Desk Lamp,Furniture,2,37.23,paid,2026-06-08
+10711,C090,Bluetooth Speaker,Audio,2,49.78,paid,2026-07-02
+10712,C092,Portable SSD 1TB,Storage,1,109.33,paid,2026-07-01
+10713,C080,Bluetooth Speaker,Audio,1,50.95,placed,2026-06-25
+10714,C117,USB-C Charger 65W,Power,1,39.52,cancelled,2026-06-16
+10715,C104,Gaming Mouse Pad XL,Accessories,1,28.7,paid,2026-06-09
+10716,C020,Gaming Mouse Pad XL,Accessories,3,28.75,paid,2026-06-20
+10717,C020,NAS 4-Bay,Storage,5,458.51,paid,2026-06-13
+10718,C009,NAS 4-Bay,Storage,1,454.58,cancelled,2026-06-09
+10719,C014,Wireless Mouse,Accessories,3,20.0,cancelled,2026-06-08
+10720,C043,Laptop Stand,Furniture,2,45.28,cancelled,2026-06-27
+10721,C008,HDMI Cable,Cables,2,9.33,paid,2026-06-07
+10722,C018,Laptop Stand,Furniture,1,44.46,paid,2026-06-18
+10723,C031,Mechanical Keyboard,Accessories,3,93.3,placed,2026-07-15
+10724,C051,Desk Mat,Furniture,2,23.29,paid,2026-06-07
+10725,C051,Desk Mat,Furniture,2,24.58,paid,2026-07-15
+10726,C067,USB Flash Drive 64GB,Storage,1,12.74,paid,2026-06-27
+10727,C097,Monitor Arm,Furniture,1,82.68,paid,2026-06-13
+10728,C102,Ethernet Cable,Cables,5,6.71,cancelled,2026-07-12
+10729,C102,Ethernet Cable,Cables,2,6.67,paid,2026-06-13
+10730,C075,Portable SSD 1TB,Storage,6,108.44,paid,2026-06-12
+10731,C113,Ethernet Cable,Cables,2,6.42,paid,2026-06-09
+10732,C106,Desk Lamp,Furniture,1,39.33,paid,2026-06-10
+10733,C095,Desk Lamp,Furniture,1,37.65,cancelled,2026-07-10
+10734,C001,USB-C Charger 65W,Power,2,39.46,placed,2026-06-21
+10735,C036,USB-C Charger 65W,Power,2,41.31,paid,2026-06-11
+10736,C015,NAS 4-Bay,Storage,2,450.93,paid,2026-06-14
+10737,C048,NAS 4-Bay,Storage,1,441.41,paid,2026-07-04
+10738,C048,USB-C Hub,Accessories,4,36.21,placed,2026-06-08
+10739,C053,USB-C Hub,Accessories,5,34.31,paid,2026-06-16
+10740,C071,Wireless Mouse,Accessories,1,20.35,placed,2026-06-25
+10741,C061,HDMI Cable,Cables,1,9.03,paid,2026-07-03
+10742,C076,Webcam HD,Accessories,1,59.91,paid,2026-06-21
+10743,C091,HDMI Cable,Cables,1,9.39,paid,2026-07-05
+10744,C089,Mechanical Keyboard,Accessories,1,90.13,paid,2026-07-14
+10745,C100,USB Flash Drive 64GB,Storage,1,12.92,cancelled,2026-06-28
+10746,C092,Desk Mat,Furniture,1,24.59,cancelled,2026-06-22
+10747,C120,Noise Cancelling Headphones,Audio,1,123.68,paid,2026-07-06
+10748,C093,USB Flash Drive 64GB,Storage,1,12.59,paid,2026-06-25
+10749,C085,Portable SSD 1TB,Storage,2,110.42,paid,2026-07-14
+10750,C010,Laptop Sleeve,Accessories,2,22.08,placed,2026-07-08
+10751,C010,Ethernet Cable,Cables,1,6.63,placed,2026-06-19
+10752,C013,Bluetooth Speaker,Audio,1,50.52,paid,2026-06-26
+10753,C120,Desk Lamp,Furniture,2,38.9,cancelled,2026-06-26
+10754,C042,USB-C Charger 65W,Power,1,41.32,cancelled,2026-07-12
+10755,C041,Gaming Mouse Pad XL,Accessories,1,30.33,paid,2026-06-08
+10756,C047,USB-C Charger 65W,Power,2,37.54,paid,2026-06-06
+10757,C066,NAS 4-Bay,Storage,3,435.98,paid,2026-06-14
+10758,C036,USB-C Hub,Accessories,4,35.9,paid,2026-06-12
+10759,C041,Wireless Mouse,Accessories,1,20.22,paid,2026-07-13
+10760,C076,Wireless Mouse,Accessories,5,20.69,paid,2026-07-12
+10761,C054,USB-C Hub,Accessories,1,33.78,paid,2026-07-08
+10762,C097,Webcam HD,Accessories,1,62.7,cancelled,2026-06-16
+10763,C074,HDMI Cable,Cables,1,8.8,paid,2026-07-02
+10764,C113,Noise Cancelling Headphones,Audio,3,126.79,paid,2026-06-10
+10765,C086,Noise Cancelling Headphones,Audio,5,132.97,placed,2026-06-21
+10766,C004,Noise Cancelling Headphones,Audio,3,132.69,paid,2026-06-18
+10767,C120,Monitor Arm,Furniture,3,76.11,paid,2026-06-29
+10768,C103,Laptop Sleeve,Accessories,2,22.6,paid,2026-07-12
+10769,C112,Monitor Arm,Furniture,4,81.7,paid,2026-06-13
+10770,C037,Portable SSD 1TB,Storage,2,111.55,placed,2026-06-02
+10771,C047,Ethernet Cable,Cables,2,6.7,paid,2026-06-14
+10772,C039,Portable SSD 1TB,Storage,2,109.56,paid,2026-07-12
+10773,C061,Bluetooth Speaker,Audio,1,49.32,paid,2026-06-19
+10774,C044,4K Monitor 27in,Displays,2,278.02,paid,2026-07-03
+10775,C065,4K Monitor 27in,Displays,4,283.54,cancelled,2026-06-11
+10776,C069,Gaming Mouse Pad XL,Accessories,1,28.84,cancelled,2026-06-10
+10777,C088,Wireless Mouse,Accessories,1,20.87,paid,2026-06-15
+10778,C089,Webcam Ring Light,Accessories,1,33.2,paid,2026-07-04
+10779,C056,USB-C Hub,Accessories,5,34.11,placed,2026-07-12
+10780,C101,Laptop Stand,Furniture,5,43.21,paid,2026-06-17
+10781,C105,Laptop Stand,Furniture,1,44.44,cancelled,2026-06-05
+10782,C108,Mechanical Keyboard,Accessories,5,87.9,paid,2026-06-23
+10783,C120,Webcam HD,Accessories,2,59.91,placed,2026-07-03
+10784,C001,Webcam HD,Accessories,1,59.63,cancelled,2026-06-18
+10785,C014,Desk Mat,Furniture,1,23.16,cancelled,2026-06-08
+10786,C110,Noise Cancelling Headphones,Audio,1,127.9,paid,2026-07-14
+10787,C031,Laptop Sleeve,Accessories,2,21.95,paid,2026-06-02
+10788,C007,Monitor Arm,Furniture,2,75.39,paid,2026-07-11
+10789,C014,Monitor Arm,Furniture,1,82.09,paid,2026-06-12
+10790,C012,Desk Lamp,Furniture,2,39.39,cancelled,2026-07-13
+10791,C056,Desk Lamp,Furniture,1,40.74,paid,2026-07-01
+10792,C034,Desk Lamp,Furniture,2,37.91,paid,2026-06-12
+10793,C061,4K Monitor 27in,Displays,3,269.73,paid,2026-07-08
+10794,C045,Bluetooth Speaker,Audio,1,48.64,placed,2026-06-13
+10795,C057,Webcam Ring Light,Accessories,2,35.11,paid,2026-07-10
+10796,C101,USB-C Charger 65W,Power,2,40.99,placed,2026-06-06
+10797,C094,Wireless Mouse,Accessories,5,20.31,placed,2026-07-14
+10798,C069,USB-C Hub,Accessories,1,34.58,cancelled,2026-07-04
+10799,C004,Laptop Stand,Furniture,4,43.78,paid,2026-06-23
+10800,C010,Wireless Mouse,Accessories,1,19.84,paid,2026-06-06
+10801,C104,HDMI Cable,Cables,2,9.08,paid,2026-06-01
+10802,C095,Laptop Stand,Furniture,1,45.35,paid,2026-07-12
+10803,C005,Mechanical Keyboard,Accessories,1,90.67,placed,2026-06-10
+10804,C023,Noise Cancelling Headphones,Audio,1,130.96,paid,2026-07-07
+10805,C021,Noise Cancelling Headphones,Audio,6,130.44,paid,2026-06-27
+10806,C033,Monitor Arm,Furniture,2,76.46,paid,2026-06-20
+10807,C018,Monitor Arm,Furniture,1,81.17,cancelled,2026-06-08
+10808,C027,Monitor Arm,Furniture,3,78.58,placed,2026-06-14
+10809,C063,Portable SSD 1TB,Storage,4,112.12,cancelled,2026-07-14
+10810,C031,Laptop Sleeve,Accessories,5,21.25,placed,2026-06-10
+10811,C042,Bluetooth Speaker,Audio,2,52.12,paid,2026-06-15
+10812,C069,Bluetooth Speaker,Audio,1,47.89,paid,2026-07-10
+10813,C101,4K Monitor 27in,Displays,2,284.9,paid,2026-07-11
+10814,C101,Gaming Mouse Pad XL,Accessories,1,28.82,paid,2026-06-19
+10815,C099,USB-C Charger 65W,Power,2,37.66,cancelled,2026-06-15
+10816,C114,Gaming Mouse Pad XL,Accessories,1,29.5,placed,2026-06-11
+10817,C102,Gaming Mouse Pad XL,Accessories,3,30.44,cancelled,2026-06-26
+10818,C014,USB-C Hub,Accessories,2,34.8,cancelled,2026-06-05
+10819,C009,NAS 4-Bay,Storage,3,451.23,paid,2026-06-23
+10820,C019,Laptop Stand,Furniture,1,47.08,paid,2026-06-30
+10821,C014,Mechanical Keyboard,Accessories,1,89.67,paid,2026-06-07
+10822,C002,Laptop Stand,Furniture,1,45.01,paid,2026-06-17
+10823,C038,Webcam HD,Accessories,5,61.15,paid,2026-06-16
+10824,C038,Desk Mat,Furniture,2,25.11,paid,2026-06-02
+10825,C056,USB Flash Drive 64GB,Storage,1,12.02,paid,2026-07-14
+10826,C045,Noise Cancelling Headphones,Audio,2,132.87,paid,2026-07-05
+10827,C048,Noise Cancelling Headphones,Audio,1,131.59,placed,2026-06-26
+10828,C067,Laptop Sleeve,Accessories,5,21.07,paid,2026-06-23
+10829,C091,Laptop Sleeve,Accessories,1,22.87,cancelled,2026-06-13
+10830,C066,Desk Lamp,Furniture,1,39.92,paid,2026-06-14
+10831,C097,Portable SSD 1TB,Storage,1,105.76,paid,2026-06-10
+10832,C107,Portable SSD 1TB,Storage,1,104.86,paid,2026-07-10
+10833,C074,Desk Lamp,Furniture,2,40.03,paid,2026-06-24
+10834,C115,USB-C Charger 65W,Power,6,39.47,paid,2026-07-02
+10835,C103,USB-C Charger 65W,Power,5,41.41,paid,2026-06-15
+10836,C003,Gaming Mouse Pad XL,Accessories,3,27.71,paid,2026-06-03
+10837,C111,NAS 4-Bay,Storage,3,444.23,paid,2026-06-08
+10838,C030,USB-C Hub,Accessories,1,33.86,paid,2026-06-25
+10839,C010,NAS 4-Bay,Storage,2,441.16,paid,2026-07-06
+10840,C040,Laptop Stand,Furniture,2,43.82,paid,2026-06-24
+10841,C052,Laptop Stand,Furniture,1,44.99,paid,2026-06-24
+10842,C023,Webcam HD,Accessories,1,58.67,paid,2026-07-14
+10843,C037,Mechanical Keyboard,Accessories,3,91.8,paid,2026-06-28
+10844,C076,Noise Cancelling Headphones,Audio,4,125.08,paid,2026-07-01
+10845,C076,Webcam HD,Accessories,2,58.05,paid,2026-07-05
+10846,C078,USB Flash Drive 64GB,Storage,1,12.86,paid,2026-06-04
+10847,C063,Laptop Sleeve,Accessories,1,21.12,paid,2026-07-01
+10848,C080,USB Flash Drive 64GB,Storage,1,12.44,paid,2026-07-06
+10849,C086,Ethernet Cable,Cables,2,6.4,cancelled,2026-07-09
+10850,C105,Ethernet Cable,Cables,2,6.55,paid,2026-06-19
+10851,C007,Desk Lamp,Furniture,2,38.32,cancelled,2026-06-29
+10852,C005,Portable SSD 1TB,Storage,1,107.7,paid,2026-06-11
+10853,C117,4K Monitor 27in,Displays,2,276.82,placed,2026-06-06
+10854,C020,4K Monitor 27in,Displays,1,274.64,paid,2026-06-18
+10855,C009,Webcam Ring Light,Accessories,2,33.22,cancelled,2026-07-08
+10856,C114,NAS 4-Bay,Storage,1,445.14,paid,2026-06-16
+10857,C005,NAS 4-Bay,Storage,3,468.78,paid,2026-06-11
+10858,C037,USB-C Hub,Accessories,1,33.13,paid,2026-06-04
+10859,C019,NAS 4-Bay,Storage,2,461.16,placed,2026-06-17
+10860,C045,USB-C Hub,Accessories,5,33.07,paid,2026-06-15
+10861,C036,Laptop Stand,Furniture,2,46.07,paid,2026-07-04
+10862,C055,HDMI Cable,Cables,3,8.57,paid,2026-06-30
+10863,C086,Webcam HD,Accessories,1,60.28,paid,2026-06-12
+10864,C085,Noise Cancelling Headphones,Audio,2,130.69,paid,2026-07-04
+10865,C070,Noise Cancelling Headphones,Audio,2,134.28,placed,2026-06-29
+10866,C082,USB Flash Drive 64GB,Storage,1,12.33,placed,2026-06-01
+10867,C070,USB Flash Drive 64GB,Storage,2,12.3,cancelled,2026-07-02
+10868,C095,Ethernet Cable,Cables,3,6.37,paid,2026-06-15
+10869,C119,Monitor Arm,Furniture,1,79.38,paid,2026-06-26
+10870,C115,Ethernet Cable,Cables,3,6.28,paid,2026-06-15
+10871,C011,Desk Lamp,Furniture,2,37.36,paid,2026-07-15
+10872,C002,Bluetooth Speaker,Audio,3,48.91,paid,2026-06-13
+10873,C032,Desk Lamp,Furniture,1,37.76,paid,2026-07-10
+10874,C011,Gaming Mouse Pad XL,Accessories,2,28.34,paid,2026-06-02
+10875,C017,USB-C Charger 65W,Power,2,37.72,placed,2026-06-19
+10876,C013,Webcam Ring Light,Accessories,2,32.73,paid,2026-06-06
+10877,C046,Webcam Ring Light,Accessories,1,32.35,paid,2026-07-02
+10878,C048,Wireless Mouse,Accessories,3,19.92,placed,2026-06-10
+10879,C068,NAS 4-Bay,Storage,1,438.52,paid,2026-06-12
+10880,C065,USB-C Hub,Accessories,1,35.87,placed,2026-06-08
+10881,C063,Laptop Stand,Furniture,6,44.48,cancelled,2026-06-03
+10882,C088,HDMI Cable,Cables,3,8.95,cancelled,2026-06-14
+10883,C082,Desk Mat,Furniture,5,23.73,paid,2026-07-11
+10884,C076,Mechanical Keyboard,Accessories,2,91.18,paid,2026-07-01
+10885,C118,Noise Cancelling Headphones,Audio,4,125.11,paid,2026-06-08
+10886,C093,Noise Cancelling Headphones,Audio,1,130.71,paid,2026-07-08
+10887,C092,Noise Cancelling Headphones,Audio,1,127.66,paid,2026-07-15
+10888,C026,Ethernet Cable,Cables,1,6.62,placed,2026-06-16
+10889,C005,Laptop Sleeve,Accessories,3,22.0,cancelled,2026-06-04
+10890,C025,Laptop Sleeve,Accessories,1,21.68,placed,2026-06-09
+10891,C048,Bluetooth Speaker,Audio,6,48.65,cancelled,2026-06-23
+10892,C029,4K Monitor 27in,Displays,1,285.51,paid,2026-06-09
+10893,C040,4K Monitor 27in,Displays,2,290.12,paid,2026-06-19
+10894,C041,Gaming Mouse Pad XL,Accessories,1,28.1,paid,2026-06-30
+10895,C061,Gaming Mouse Pad XL,Accessories,2,30.07,paid,2026-06-05
+10896,C067,Gaming Mouse Pad XL,Accessories,4,28.85,paid,2026-06-30
+10897,C086,Gaming Mouse Pad XL,Accessories,2,29.8,paid,2026-06-02
+10898,C093,Wireless Mouse,Accessories,1,20.54,placed,2026-07-13
+10899,C103,Laptop Stand,Furniture,3,43.6,paid,2026-06-10
+10900,C068,Laptop Stand,Furniture,2,44.2,placed,2026-07-04
+10901,C079,USB-C Hub,Accessories,5,32.93,placed,2026-06-13
+10902,C111,Laptop Stand,Furniture,1,44.93,cancelled,2026-06-25
+10903,C098,Desk Mat,Furniture,3,24.06,placed,2026-06-24
+10904,C102,Webcam HD,Accessories,1,60.63,cancelled,2026-07-02
+10905,C119,Webcam HD,Accessories,2,59.8,paid,2026-06-27
+10906,C022,USB Flash Drive 64GB,Storage,1,12.87,paid,2026-07-04
+10907,C114,Noise Cancelling Headphones,Audio,4,132.02,paid,2026-07-04
+10908,C021,USB Flash Drive 64GB,Storage,1,12.0,paid,2026-06-13
+10909,C039,Laptop Sleeve,Accessories,5,22.15,cancelled,2026-07-06
+10910,C047,Desk Lamp,Furniture,3,39.96,paid,2026-07-14
+10911,C024,Bluetooth Speaker,Audio,2,51.0,paid,2026-06-12
+10912,C059,4K Monitor 27in,Displays,3,279.13,paid,2026-06-29
+10913,C052,4K Monitor 27in,Displays,2,290.23,paid,2026-06-27
+10914,C054,Gaming Mouse Pad XL,Accessories,1,29.95,paid,2026-07-05
+10915,C093,USB-C Charger 65W,Power,2,39.01,paid,2026-06-24
+10916,C099,NAS 4-Bay,Storage,1,446.64,placed,2026-06-19
+10917,C079,Gaming Mouse Pad XL,Accessories,6,29.05,placed,2026-06-20
+10918,C116,NAS 4-Bay,Storage,1,436.2,cancelled,2026-06-18
+10919,C083,Wireless Mouse,Accessories,2,19.18,paid,2026-06-17
+10920,C097,Laptop Stand,Furniture,1,46.75,paid,2026-06-06
+10921,C092,Mechanical Keyboard,Accessories,1,89.61,cancelled,2026-06-21
+10922,C019,Webcam HD,Accessories,4,58.03,cancelled,2026-07-07
+10923,C028,HDMI Cable,Cables,1,9.08,paid,2026-06-25
+10924,C010,Mechanical Keyboard,Accessories,5,91.49,paid,2026-06-28
+10925,C045,USB Flash Drive 64GB,Storage,1,13.04,paid,2026-07-12
+10926,C006,Desk Mat,Furniture,2,24.32,paid,2026-07-04
+10927,C030,Noise Cancelling Headphones,Audio,2,126.67,paid,2026-07-15
+10928,C042,Monitor Arm,Furniture,3,76.26,paid,2026-07-09
+10929,C049,Monitor Arm,Furniture,1,76.8,paid,2026-06-09
+10930,C034,Portable SSD 1TB,Storage,2,104.45,paid,2026-06-26
+10931,C087,Desk Lamp,Furniture,2,37.38,cancelled,2026-06-09
+10932,C070,Desk Lamp,Furniture,1,38.93,cancelled,2026-07-07
+10933,C085,Bluetooth Speaker,Audio,6,50.3,paid,2026-06-16
+10934,C102,Bluetooth Speaker,Audio,2,48.82,paid,2026-06-06
+10935,C088,4K Monitor 27in,Displays,2,283.79,paid,2026-06-21
+10936,C092,Webcam Ring Light,Accessories,1,34.32,paid,2026-06-23
+10937,C094,Wireless Mouse,Accessories,2,20.24,paid,2026-07-14
+10938,C092,Wireless Mouse,Accessories,3,19.3,placed,2026-06-04
+10939,C112,Wireless Mouse,Accessories,5,20.89,placed,2026-06-22
+10940,C002,Wireless Mouse,Accessories,2,19.6,paid,2026-07-05
+10941,C004,Laptop Stand,Furniture,2,43.67,paid,2026-07-01
+10942,C019,HDMI Cable,Cables,3,9.17,paid,2026-07-13
+10943,C014,HDMI Cable,Cables,1,8.77,cancelled,2026-07-10
+10944,C009,Desk Mat,Furniture,3,22.93,placed,2026-06-25
+10945,C039,Noise Cancelling Headphones,Audio,5,131.1,placed,2026-06-02
+10946,C037,USB Flash Drive 64GB,Storage,2,12.96,paid,2026-07-03
+10947,C068,Noise Cancelling Headphones,Audio,2,134.21,paid,2026-06-06
+10948,C072,Monitor Arm,Furniture,5,76.62,cancelled,2026-06-02
+10949,C065,Monitor Arm,Furniture,2,77.0,paid,2026-06-26
+10950,C073,Ethernet Cable,Cables,3,6.19,cancelled,2026-06-20
+10951,C075,Portable SSD 1TB,Storage,6,114.41,placed,2026-07-11
+10952,C066,Bluetooth Speaker,Audio,4,51.88,paid,2026-06-18
+10953,C114,Bluetooth Speaker,Audio,4,48.25,paid,2026-06-06
+10954,C119,Gaming Mouse Pad XL,Accessories,3,29.06,cancelled,2026-06-15
+10955,C105,Webcam Ring Light,Accessories,1,33.12,paid,2026-06-22
+10956,C101,NAS 4-Bay,Storage,1,450.9,paid,2026-07-05
+10957,C025,Webcam Ring Light,Accessories,1,35.23,paid,2026-06-09
+10958,C116,USB-C Hub,Accessories,6,36.21,cancelled,2026-07-07
+10959,C040,Wireless Mouse,Accessories,2,19.63,placed,2026-06-12
+10960,C002,Laptop Stand,Furniture,1,46.53,paid,2026-06-27
+10961,C048,Mechanical Keyboard,Accessories,3,87.25,cancelled,2026-06-18
+10962,C026,HDMI Cable,Cables,1,9.24,placed,2026-07-10
+10963,C060,Webcam HD,Accessories,2,60.62,paid,2026-06-15
+10964,C059,Mechanical Keyboard,Accessories,3,87.75,paid,2026-07-03
+10965,C060,USB Flash Drive 64GB,Storage,1,12.77,paid,2026-07-01
+10966,C069,Noise Cancelling Headphones,Audio,1,124.66,placed,2026-06-18
+10967,C062,Laptop Sleeve,Accessories,3,21.39,paid,2026-06-05
+10968,C096,Monitor Arm,Furniture,6,82.37,paid,2026-07-15
+10969,C091,Ethernet Cable,Cables,4,6.74,paid,2026-06-03
+10970,C118,Desk Lamp,Furniture,1,39.86,paid,2026-07-09
+10971,C080,Ethernet Cable,Cables,2,6.51,paid,2026-07-04
+10972,C109,4K Monitor 27in,Displays,1,292.5,paid,2026-07-11
+10973,C111,Desk Lamp,Furniture,2,37.79,paid,2026-06-30
+10974,C102,4K Monitor 27in,Displays,2,276.84,cancelled,2026-07-04
+10975,C111,USB-C Charger 65W,Power,2,39.36,cancelled,2026-07-03
+10976,C037,USB-C Charger 65W,Power,2,38.24,paid,2026-06-09
+10977,C011,Wireless Mouse,Accessories,2,19.82,paid,2026-07-08
+10978,C027,NAS 4-Bay,Storage,1,466.18,cancelled,2026-07-12
+10979,C021,Wireless Mouse,Accessories,1,20.43,cancelled,2026-06-29
+10980,C067,Laptop Stand,Furniture,3,43.13,paid,2026-07-10
+10981,C077,Laptop Stand,Furniture,1,44.45,paid,2026-06-22
+10982,C084,HDMI Cable,Cables,1,8.69,cancelled,2026-06-04
+10983,C070,Desk Mat,Furniture,3,23.54,paid,2026-07-11
+10984,C061,Webcam HD,Accessories,1,57.7,placed,2026-07-10
+10985,C087,Noise Cancelling Headphones,Audio,2,122.71,paid,2026-06-01
+10986,C093,Monitor Arm,Furniture,2,76.93,paid,2026-06-27
+10987,C085,Laptop Sleeve,Accessories,2,21.07,paid,2026-06-18
+10988,C118,Monitor Arm,Furniture,1,75.44,paid,2026-06-03
+10989,C002,Laptop Sleeve,Accessories,3,22.78,paid,2026-06-22
+10990,C102,Laptop Sleeve,Accessories,2,21.01,paid,2026-07-14
+10991,C016,Desk Lamp,Furniture,3,39.43,paid,2026-07-06
+10992,C008,Desk Lamp,Furniture,3,40.82,placed,2026-06-06
+10993,C116,4K Monitor 27in,Displays,4,274.06,paid,2026-07-06
+10994,C043,Bluetooth Speaker,Audio,1,48.95,paid,2026-06-22
+10995,C045,Webcam Ring Light,Accessories,3,34.08,placed,2026-06-07
+10996,C063,USB-C Charger 65W,Power,3,39.44,cancelled,2026-06-19
+10997,C053,Wireless Mouse,Accessories,1,20.21,paid,2026-07-10
+10998,C058,Wireless Mouse,Accessories,2,20.84,paid,2026-07-11
+10999,C073,Laptop Stand,Furniture,1,44.97,paid,2026-06-19
+11000,C081,USB-C Hub,Accessories,1,32.78,placed,2026-06-14
+11001,C083,Mechanical Keyboard,Accessories,1,88.23,cancelled,2026-06-14
+11002,C071,Laptop Stand,Furniture,3,45.63,placed,2026-06-20
+11003,C062,Webcam HD,Accessories,1,60.03,placed,2026-07-14
+11004,C108,Desk Mat,Furniture,3,23.62,placed,2026-06-12
+11005,C119,Desk Mat,Furniture,1,23.59,paid,2026-07-01
+11006,C003,Desk Mat,Furniture,2,24.35,paid,2026-07-05
+11007,C017,Monitor Arm,Furniture,4,78.7,placed,2026-07-04
+11008,C012,Laptop Sleeve,Accessories,3,22.14,paid,2026-06-02
+11009,C034,Laptop Sleeve,Accessories,1,22.17,paid,2026-06-05
+11010,C015,Ethernet Cable,Cables,1,6.36,cancelled,2026-07-05
+11011,C036,Portable SSD 1TB,Storage,1,109.77,placed,2026-06-20
+11012,C010,Bluetooth Speaker,Audio,1,51.04,paid,2026-06-16
+11013,C025,4K Monitor 27in,Displays,5,277.66,paid,2026-06-20
+11014,C068,4K Monitor 27in,Displays,3,268.18,paid,2026-06-06
+11015,C058,Webcam Ring Light,Accessories,3,34.02,paid,2026-06-13
+11016,C066,Webcam Ring Light,Accessories,3,35.44,paid,2026-06-21
+11017,C073,Webcam Ring Light,Accessories,1,34.92,cancelled,2026-06-09
+11018,C092,NAS 4-Bay,Storage,2,459.08,paid,2026-06-08
+11019,C092,NAS 4-Bay,Storage,1,440.51,placed,2026-06-22
+11020,C110,HDMI Cable,Cables,1,9.34,cancelled,2026-06-20
+11021,C081,USB-C Hub,Accessories,1,34.77,paid,2026-06-13
+11022,C004,HDMI Cable,Cables,2,8.8,paid,2026-07-13
+11023,C089,HDMI Cable,Cables,1,8.79,placed,2026-07-10
+11024,C109,Mechanical Keyboard,Accessories,1,86.39,paid,2026-06-10
+11025,C115,Noise Cancelling Headphones,Audio,1,129.96,paid,2026-06-22
+11026,C026,Monitor Arm,Furniture,1,75.45,placed,2026-06-07
+11027,C001,Laptop Sleeve,Accessories,2,21.02,cancelled,2026-07-09
+11028,C009,Ethernet Cable,Cables,1,6.58,cancelled,2026-07-13
+11029,C033,Monitor Arm,Furniture,3,82.74,paid,2026-06-09
+11030,C040,Laptop Sleeve,Accessories,5,22.69,placed,2026-06-30
+11031,C047,Desk Lamp,Furniture,3,39.72,paid,2026-06-15
+11032,C041,Desk Lamp,Furniture,4,37.61,paid,2026-06-26
+11033,C082,Bluetooth Speaker,Audio,3,50.99,paid,2026-06-30
+11034,C061,Gaming Mouse Pad XL,Accessories,2,27.64,paid,2026-06-30
+11035,C082,USB-C Charger 65W,Power,1,38.64,paid,2026-07-03
+11036,C059,USB-C Charger 65W,Power,3,39.13,paid,2026-07-06
+11037,C085,Gaming Mouse Pad XL,Accessories,2,29.85,paid,2026-06-27
+11038,C097,NAS 4-Bay,Storage,2,454.43,paid,2026-06-05
+11039,C101,USB-C Hub,Accessories,3,33.49,paid,2026-07-07
+11040,C003,Laptop Stand,Furniture,1,45.2,cancelled,2026-06-05
+11041,C108,Mechanical Keyboard,Accessories,2,85.57,paid,2026-06-07
+11042,C099,Webcam HD,Accessories,5,58.05,paid,2026-06-07
+11043,C105,Desk Mat,Furniture,2,23.59,placed,2026-06-14
+11044,C029,Webcam HD,Accessories,5,62.31,placed,2026-06-10
+11045,C035,Desk Mat,Furniture,1,23.89,paid,2026-06-29
+11046,C022,Noise Cancelling Headphones,Audio,4,125.2,paid,2026-07-14
+11047,C055,Monitor Arm,Furniture,5,82.31,paid,2026-06-06
+11048,C025,USB Flash Drive 64GB,Storage,2,12.64,paid,2026-06-04
+11049,C024,Ethernet Cable,Cables,5,6.76,cancelled,2026-07-06
+11050,C032,Portable SSD 1TB,Storage,1,104.75,paid,2026-06-28
+11051,C063,Bluetooth Speaker,Audio,3,50.62,paid,2026-06-28
+11052,C057,Desk Lamp,Furniture,2,39.63,paid,2026-06-25
+11053,C094,4K Monitor 27in,Displays,1,288.48,paid,2026-06-09
+11054,C105,Bluetooth Speaker,Audio,1,47.85,paid,2026-07-13
+11055,C074,Webcam Ring Light,Accessories,1,35.61,cancelled,2026-06-27
+11056,C100,NAS 4-Bay,Storage,3,466.67,paid,2026-06-12
+11057,C108,Wireless Mouse,Accessories,2,20.01,paid,2026-06-23
+11058,C003,NAS 4-Bay,Storage,2,434.89,paid,2026-06-16
+11059,C117,USB-C Hub,Accessories,2,34.19,placed,2026-06-03
+11060,C011,HDMI Cable,Cables,1,9.17,cancelled,2026-06-06
+11061,C036,Laptop Stand,Furniture,2,46.04,paid,2026-06-30
+11062,C010,Laptop Stand,Furniture,2,45.11,paid,2026-07-11
+11063,C039,HDMI Cable,Cables,2,9.16,paid,2026-07-10
+11064,C009,Mechanical Keyboard,Accessories,2,92.59,paid,2026-06-30
+11065,C038,USB Flash Drive 64GB,Storage,1,12.59,paid,2026-06-19
+11066,C070,Noise Cancelling Headphones,Audio,5,123.01,paid,2026-07-07
+11067,C040,Monitor Arm,Furniture,2,75.54,paid,2026-06-04
+11068,C055,Laptop Sleeve,Accessories,2,22.68,paid,2026-06-06
+11069,C061,Laptop Sleeve,Accessories,4,22.01,paid,2026-06-09
+11070,C098,Portable SSD 1TB,Storage,1,106.55,placed,2026-07-09
+11071,C100,Portable SSD 1TB,Storage,3,113.47,paid,2026-06-24
+11072,C096,Desk Lamp,Furniture,3,38.07,paid,2026-07-04
+11073,C081,Desk Lamp,Furniture,1,38.39,paid,2026-06-10
+11074,C103,Gaming Mouse Pad XL,Accessories,2,29.73,paid,2026-07-13
+11075,C002,Webcam Ring Light,Accessories,1,34.77,cancelled,2026-06-23
+11076,C100,USB-C Charger 65W,Power,3,40.06,placed,2026-06-11
+11077,C027,Wireless Mouse,Accessories,1,19.79,paid,2026-06-15
+11078,C003,USB-C Hub,Accessories,1,35.13,paid,2026-07-04
+11079,C022,Laptop Stand,Furniture,5,42.8,paid,2026-07-14
+11080,C003,Laptop Stand,Furniture,3,47.08,placed,2026-07-05
+11081,C049,HDMI Cable,Cables,2,9.4,paid,2026-06-22
+11082,C056,Mechanical Keyboard,Accessories,1,86.93,paid,2026-06-26
+11083,C068,Desk Mat,Furniture,3,24.66,cancelled,2026-07-08
+11084,C040,Webcam HD,Accessories,3,60.11,paid,2026-07-06
+11085,C036,Webcam HD,Accessories,4,61.03,paid,2026-06-07
+11086,C089,Desk Mat,Furniture,1,24.45,paid,2026-06-17
+11087,C053,USB Flash Drive 64GB,Storage,2,11.92,paid,2026-07-13
+11088,C102,Monitor Arm,Furniture,2,82.56,placed,2026-06-06
+11089,C105,Laptop Sleeve,Accessories,3,21.73,paid,2026-06-12
+11090,C100,Laptop Sleeve,Accessories,1,22.43,cancelled,2026-06-05
+11091,C105,Bluetooth Speaker,Audio,1,52.1,cancelled,2026-07-13
+11092,C102,Bluetooth Speaker,Audio,3,48.78,placed,2026-06-25
+11093,C108,USB-C Charger 65W,Power,1,38.84,paid,2026-06-29
+11094,C018,Bluetooth Speaker,Audio,5,49.95,paid,2026-06-12
+11095,C013,Webcam Ring Light,Accessories,2,32.67,paid,2026-07-10
+11096,C119,USB-C Charger 65W,Power,3,41.13,placed,2026-06-05
+11097,C028,Gaming Mouse Pad XL,Accessories,1,29.21,placed,2026-07-02
+11098,C009,NAS 4-Bay,Storage,1,455.86,cancelled,2026-06-25
+11099,C039,USB-C Hub,Accessories,1,33.3,paid,2026-06-01
+11100,C067,HDMI Cable,Cables,2,8.97,placed,2026-07-05
+11101,C077,Laptop Stand,Furniture,5,42.76,paid,2026-06-08
+11102,C038,Mechanical Keyboard,Accessories,1,87.52,cancelled,2026-07-12
+11103,C063,HDMI Cable,Cables,4,8.87,placed,2026-06-30
+11104,C051,Desk Mat,Furniture,1,24.35,paid,2026-07-13
+11105,C062,Desk Mat,Furniture,1,23.52,cancelled,2026-07-15
+11106,C091,USB Flash Drive 64GB,Storage,4,12.48,cancelled,2026-06-13
+11107,C107,USB Flash Drive 64GB,Storage,1,11.92,paid,2026-07-02
+11108,C096,Ethernet Cable,Cables,2,6.22,paid,2026-07-05
+11109,C105,Portable SSD 1TB,Storage,1,114.09,placed,2026-06-22
+11110,C012,Laptop Sleeve,Accessories,1,21.79,cancelled,2026-07-04
+11111,C012,Bluetooth Speaker,Audio,4,52.19,paid,2026-07-08
+11112,C114,Desk Lamp,Furniture,1,40.66,paid,2026-07-12
+11113,C114,Desk Lamp,Furniture,5,38.89,paid,2026-07-15
+11114,C018,4K Monitor 27in,Displays,2,265.45,placed,2026-06-30
+11115,C012,USB-C Charger 65W,Power,1,40.82,placed,2026-07-02
+11116,C034,Gaming Mouse Pad XL,Accessories,1,27.73,cancelled,2026-07-14
+11117,C056,Wireless Mouse,Accessories,6,19.64,paid,2026-06-09
+11118,C075,Wireless Mouse,Accessories,3,20.66,placed,2026-07-08
+11119,C043,Wireless Mouse,Accessories,1,19.66,paid,2026-06-11
+11120,C078,Laptop Stand,Furniture,2,45.24,placed,2026-06-09
+11121,C072,USB-C Hub,Accessories,2,35.5,paid,2026-06-02
+11122,C060,Webcam HD,Accessories,1,57.47,cancelled,2026-07-12
+11123,C111,Webcam HD,Accessories,4,59.49,paid,2026-07-15
+11124,C102,Webcam HD,Accessories,2,58.23,paid,2026-06-27
+11125,C078,Desk Mat,Furniture,2,25.05,paid,2026-06-12
+11126,C013,Monitor Arm,Furniture,1,79.89,paid,2026-06-23
+11127,C097,Laptop Sleeve,Accessories,1,20.91,paid,2026-06-07
+11128,C009,Laptop Sleeve,Accessories,6,22.8,paid,2026-06-30
+11129,C034,Laptop Sleeve,Accessories,1,21.51,paid,2026-07-14
+11130,C113,Desk Lamp,Furniture,1,38.99,placed,2026-07-12
+11131,C019,Desk Lamp,Furniture,2,38.16,paid,2026-06-30
+11132,C039,Portable SSD 1TB,Storage,1,104.69,paid,2026-06-11
+11133,C027,Desk Lamp,Furniture,1,38.94,cancelled,2026-06-29
+11134,C039,USB-C Charger 65W,Power,3,39.18,paid,2026-06-08
+11135,C052,Gaming Mouse Pad XL,Accessories,1,28.21,paid,2026-06-25
+11136,C036,Gaming Mouse Pad XL,Accessories,2,27.76,paid,2026-06-10
+11137,C064,Webcam Ring Light,Accessories,2,35.45,paid,2026-06-09
+11138,C064,USB-C Hub,Accessories,2,35.26,paid,2026-06-22
+11139,C071,Wireless Mouse,Accessories,2,19.05,paid,2026-06-08
+11140,C082,HDMI Cable,Cables,1,8.95,paid,2026-06-19
+11141,C107,Laptop Stand,Furniture,2,46.3,paid,2026-07-07
+11142,C106,HDMI Cable,Cables,4,8.62,paid,2026-07-08
+11143,C008,Desk Mat,Furniture,1,24.81,paid,2026-06-16
+11144,C006,Webcam HD,Accessories,2,58.95,paid,2026-07-07
+11145,C006,Webcam HD,Accessories,1,59.5,cancelled,2026-07-03
+11146,C027,Desk Mat,Furniture,1,23.82,placed,2026-06-29
+11147,C110,Laptop Sleeve,Accessories,2,21.43,cancelled,2026-06-27
+11148,C038,Monitor Arm,Furniture,1,76.1,placed,2026-06-02
+11149,C033,Portable SSD 1TB,Storage,1,110.84,paid,2026-07-08
+11150,C019,Laptop Sleeve,Accessories,2,23.05,cancelled,2026-06-26
+11151,C047,Portable SSD 1TB,Storage,1,112.16,cancelled,2026-07-11
+11152,C069,Portable SSD 1TB,Storage,1,112.93,paid,2026-07-04
+11153,C076,Desk Lamp,Furniture,3,38.21,paid,2026-07-05
+11154,C060,4K Monitor 27in,Displays,1,287.03,cancelled,2026-06-04
+11155,C069,Gaming Mouse Pad XL,Accessories,1,30.13,paid,2026-07-10
+11156,C088,USB-C Charger 65W,Power,1,38.97,cancelled,2026-06-05
+11157,C094,Webcam Ring Light,Accessories,1,32.77,placed,2026-07-12
+11158,C111,USB-C Hub,Accessories,3,35.32,paid,2026-06-15
+11159,C117,USB-C Hub,Accessories,1,33.99,paid,2026-06-18
+30003,C996,Weird Status,Audio,1,20.0,unknown,2026-07-03
+11160,C112,Wireless Mouse,Accessories,1,19.12,paid,2026-07-04
+11161,C002,USB-C Hub,Accessories,2,34.4,paid,2026-06-29
+11162,C099,Mechanical Keyboard,Accessories,5,91.67,paid,2026-06-30
+11163,C120,HDMI Cable,Cables,4,8.61,placed,2026-06-07
+11164,C020,Webcam HD,Accessories,3,58.65,paid,2026-06-14
+11165,C030,Webcam HD,Accessories,5,58.75,paid,2026-07-01
+11166,C004,USB Flash Drive 64GB,Storage,3,12.4,paid,2026-06-13
+11167,C043,Noise Cancelling Headphones,Audio,4,122.83,cancelled,2026-06-22
+11168,C067,Ethernet Cable,Cables,3,6.55,paid,2026-07-02
+11169,C074,Portable SSD 1TB,Storage,2,108.54,paid,2026-06-11
+11170,C049,Portable SSD 1TB,Storage,1,106.02,placed,2026-06-10
+11171,C077,Desk Lamp,Furniture,5,38.16,paid,2026-07-05
+11172,C090,Bluetooth Speaker,Audio,1,48.4,cancelled,2026-07-13
+11173,C072,Bluetooth Speaker,Audio,1,48.3,paid,2026-06-09
+11174,C094,Gaming Mouse Pad XL,Accessories,1,28.31,cancelled,2026-06-03
+11175,C094,Gaming Mouse Pad XL,Accessories,1,30.39,paid,2026-06-11
+11176,C104,Webcam Ring Light,Accessories,1,32.71,paid,2026-06-30
+11177,C114,NAS 4-Bay,Storage,6,433.56,paid,2026-06-22
+11178,C015,Wireless Mouse,Accessories,1,19.94,paid,2026-07-13
+11179,C002,Wireless Mouse,Accessories,3,20.59,paid,2026-07-15
+11180,C109,Wireless Mouse,Accessories,5,20.45,cancelled,2026-07-06
+11181,C002,USB-C Hub,Accessories,2,33.84,paid,2026-06-23
+11182,C007,Laptop Stand,Furniture,2,44.22,paid,2026-07-04
+11183,C014,Mechanical Keyboard,Accessories,3,91.5,placed,2026-06-06
+11184,C041,Noise Cancelling Headphones,Audio,5,131.28,paid,2026-06-13
+11185,C019,USB Flash Drive 64GB,Storage,2,12.27,cancelled,2026-06-24
+11186,C046,Monitor Arm,Furniture,4,76.22,paid,2026-06-24
+11187,C058,Noise Cancelling Headphones,Audio,1,126.22,paid,2026-06-06
+11188,C063,Monitor Arm,Furniture,2,80.8,paid,2026-06-19
+11189,C071,Laptop Sleeve,Accessories,6,22.67,cancelled,2026-06-27
+11190,C060,Ethernet Cable,Cables,2,6.72,paid,2026-06-20
+11191,C079,Bluetooth Speaker,Audio,2,52.43,placed,2026-07-08
+11192,C082,4K Monitor 27in,Displays,2,267.52,paid,2026-06-12
+11193,C080,USB-C Charger 65W,Power,3,40.33,paid,2026-06-12
+11194,C098,Gaming Mouse Pad XL,Accessories,2,28.39,paid,2026-06-20
+11195,C087,Webcam Ring Light,Accessories,2,34.2,placed,2026-06-10
+11196,C013,Webcam Ring Light,Accessories,2,33.32,paid,2026-06-08
+11197,C024,NAS 4-Bay,Storage,2,445.28,cancelled,2026-06-16
+11198,C111,Webcam Ring Light,Accessories,1,32.71,paid,2026-06-24
+11199,C034,Laptop Stand,Furniture,4,45.3,cancelled,2026-07-01
+11200,C002,Wireless Mouse,Accessories,3,19.74,paid,2026-06-11
+11201,C052,USB-C Hub,Accessories,2,33.28,paid,2026-06-23
+11202,C055,HDMI Cable,Cables,1,8.59,paid,2026-06-04
+11203,C026,Webcam HD,Accessories,2,58.74,paid,2026-06-13
+11204,C039,Webcam HD,Accessories,2,61.58,paid,2026-06-21
+11205,C055,Noise Cancelling Headphones,Audio,3,133.22,paid,2026-07-14
+11206,C052,USB Flash Drive 64GB,Storage,2,11.99,placed,2026-06-09
+11207,C071,Monitor Arm,Furniture,2,78.0,paid,2026-06-07
+11208,C069,Monitor Arm,Furniture,1,76.27,paid,2026-07-10
+11209,C071,Monitor Arm,Furniture,5,78.35,paid,2026-06-02
+11210,C079,Desk Lamp,Furniture,3,38.41,paid,2026-07-09
+11211,C005,Desk Lamp,Furniture,1,37.72,placed,2026-06-15
+11212,C099,Desk Lamp,Furniture,1,40.39,paid,2026-06-09
+11213,C016,Bluetooth Speaker,Audio,1,48.14,placed,2026-06-05
+11214,C101,Bluetooth Speaker,Audio,3,51.36,paid,2026-06-07
+11215,C109,4K Monitor 27in,Displays,2,287.18,paid,2026-06-08
+11216,C113,Webcam Ring Light,Accessories,1,32.45,placed,2026-06-08
+11217,C042,Webcam Ring Light,Accessories,1,34.3,paid,2026-06-02
+11218,C024,Webcam Ring Light,Accessories,3,32.79,paid,2026-06-23
+11219,C060,USB-C Hub,Accessories,2,33.33,paid,2026-06-16
+11220,C021,Wireless Mouse,Accessories,2,19.19,paid,2026-06-14
+11221,C076,Laptop Stand,Furniture,1,47.09,paid,2026-06-01
+11222,C080,Laptop Stand,Furniture,5,46.91,paid,2026-06-24
+11223,C053,Mechanical Keyboard,Accessories,5,88.46,paid,2026-06-25
+11224,C056,Noise Cancelling Headphones,Audio,1,125.31,paid,2026-06-08
+11225,C104,USB Flash Drive 64GB,Storage,1,12.01,paid,2026-06-19
+11226,C087,Desk Mat,Furniture,2,23.0,paid,2026-06-30
+11227,C084,Monitor Arm,Furniture,4,80.48,paid,2026-06-27
+11228,C081,Laptop Sleeve,Accessories,2,23.07,paid,2026-07-14
+11229,C115,Ethernet Cable,Cables,6,6.29,cancelled,2026-06-07
+11230,C096,Desk Lamp,Furniture,3,38.76,placed,2026-06-10
+11231,C104,Bluetooth Speaker,Audio,2,49.49,cancelled,2026-06-11
+11232,C117,Portable SSD 1TB,Storage,1,107.51,paid,2026-06-26
+11233,C023,Desk Lamp,Furniture,2,37.96,paid,2026-07-08
+11234,C024,USB-C Charger 65W,Power,4,40.51,paid,2026-07-01
+11235,C015,Webcam Ring Light,Accessories,2,35.66,paid,2026-06-07
+11236,C053,USB-C Charger 65W,Power,2,38.52,paid,2026-06-02
+11237,C051,Gaming Mouse Pad XL,Accessories,4,29.69,cancelled,2026-06-02
+11238,C036,NAS 4-Bay,Storage,3,443.73,paid,2026-07-10
+11239,C067,NAS 4-Bay,Storage,3,460.68,paid,2026-06-30
+11240,C073,USB-C Hub,Accessories,2,33.79,paid,2026-07-05
+11241,C049,HDMI Cable,Cables,2,9.27,placed,2026-06-28
+11242,C079,Laptop Stand,Furniture,1,44.48,paid,2026-06-30
+11243,C111,HDMI Cable,Cables,2,8.57,paid,2026-06-11
+11244,C093,Noise Cancelling Headphones,Audio,1,128.11,paid,2026-06-08
+11245,C112,USB Flash Drive 64GB,Storage,3,12.7,paid,2026-07-01
+11246,C114,Noise Cancelling Headphones,Audio,1,129.09,paid,2026-06-25
+11247,C093,Monitor Arm,Furniture,1,81.11,placed,2026-07-08
+11248,C024,USB Flash Drive 64GB,Storage,1,12.04,paid,2026-06-02
+11249,C006,Ethernet Cable,Cables,2,6.42,paid,2026-06-23
+11250,C032,Laptop Sleeve,Accessories,1,22.35,paid,2026-07-08
+11251,C017,Ethernet Cable,Cables,1,6.77,placed,2026-06-22
+11252,C034,Desk Lamp,Furniture,1,37.13,cancelled,2026-06-28
+11253,C049,USB-C Charger 65W,Power,3,38.58,placed,2026-06-21
+11254,C025,Gaming Mouse Pad XL,Accessories,1,29.2,paid,2026-06-07
+11255,C074,USB-C Charger 65W,Power,2,38.85,cancelled,2026-06-22
+11256,C060,Gaming Mouse Pad XL,Accessories,1,29.33,paid,2026-07-02
+11257,C058,Gaming Mouse Pad XL,Accessories,2,29.99,paid,2026-06-04
+11258,C061,Wireless Mouse,Accessories,2,20.98,paid,2026-06-06
+11259,C090,NAS 4-Bay,Storage,1,453.12,paid,2026-07-01
+11260,C102,HDMI Cable,Cables,3,8.73,paid,2026-07-03
+11261,C080,HDMI Cable,Cables,2,8.93,paid,2026-06-26
+11262,C003,Mechanical Keyboard,Accessories,2,90.11,paid,2026-06-12
+11263,C093,HDMI Cable,Cables,2,9.1,paid,2026-07-02
+11264,C118,Webcam HD,Accessories,4,60.95,paid,2026-07-11
+11265,C099,USB Flash Drive 64GB,Storage,3,13.04,paid,2026-06-13
+11266,C030,USB Flash Drive 64GB,Storage,1,12.45,cancelled,2026-06-20
+11267,C114,Laptop Sleeve,Accessories,4,21.8,cancelled,2026-06-14
+11268,C007,Ethernet Cable,Cables,1,6.35,paid,2026-07-14
+11269,C016,Laptop Sleeve,Accessories,1,21.79,placed,2026-06-16
+11270,C038,Portable SSD 1TB,Storage,2,108.61,paid,2026-07-12
+11271,C019,Ethernet Cable,Cables,1,6.31,paid,2026-06-18
+11272,C071,Desk Lamp,Furniture,1,39.56,paid,2026-06-02
+11273,C070,Desk Lamp,Furniture,1,40.4,paid,2026-06-05
+11274,C044,Gaming Mouse Pad XL,Accessories,3,30.15,paid,2026-06-09
+11275,C053,USB-C Charger 65W,Power,3,37.97,paid,2026-07-13
+11276,C091,Webcam Ring Light,Accessories,1,33.99,placed,2026-06-21
+11277,C107,NAS 4-Bay,Storage,3,463.92,cancelled,2026-06-16
+11278,C080,USB-C Hub,Accessories,1,33.53,paid,2026-06-29
+,C999,Broken Row,Accessories,1,10.0,paid,2026-07-02
+11279,C105,Laptop Stand,Furniture,2,43.89,paid,2026-06-24
+11280,C004,Wireless Mouse,Accessories,2,19.62,paid,2026-06-18
+11281,C107,Laptop Stand,Furniture,3,44.38,placed,2026-07-12
+11282,C098,Laptop Stand,Furniture,3,46.54,cancelled,2026-07-13
+11283,C022,Mechanical Keyboard,Accessories,1,86.8,cancelled,2026-06-24
+11284,C017,Mechanical Keyboard,Accessories,1,89.31,paid,2026-06-01
+11285,C015,USB Flash Drive 64GB,Storage,5,13.03,placed,2026-06-16
+11286,C031,USB Flash Drive 64GB,Storage,4,12.14,cancelled,2026-06-21
+11287,C015,Laptop Sleeve,Accessories,1,22.64,paid,2026-07-01
+11288,C044,Ethernet Cable,Cables,1,6.78,placed,2026-06-11
+11289,C062,Ethernet Cable,Cables,1,6.5,cancelled,2026-07-06
+11290,C034,Portable SSD 1TB,Storage,1,108.49,cancelled,2026-07-12
+11291,C046,Portable SSD 1TB,Storage,3,110.42,placed,2026-06-26
+11292,C050,Desk Lamp,Furniture,1,39.5,placed,2026-06-11
+11293,C093,Bluetooth Speaker,Audio,5,50.07,paid,2026-07-09
+11294,C089,Gaming Mouse Pad XL,Accessories,1,29.85,cancelled,2026-06-09
+11295,C086,Gaming Mouse Pad XL,Accessories,2,28.05,paid,2026-06-13
+11296,C097,USB-C Charger 65W,Power,1,39.16,paid,2026-06-15
+11297,C001,Gaming Mouse Pad XL,Accessories,5,30.3,paid,2026-07-11
+11298,C099,NAS 4-Bay,Storage,6,467.27,paid,2026-07-15
+11299,C012,Wireless Mouse,Accessories,2,19.09,paid,2026-06-10
+11300,C017,Wireless Mouse,Accessories,1,20.91,placed,2026-06-01
+11301,C031,Mechanical Keyboard,Accessories,5,91.43,paid,2026-06-08
+11302,C045,HDMI Cable,Cables,1,9.18,paid,2026-06-19
+11303,C015,Desk Mat,Furniture,2,23.72,paid,2026-06-14
+11304,C020,Desk Mat,Furniture,1,24.54,paid,2026-06-10
+11305,C055,Webcam HD,Accessories,1,58.73,paid,2026-06-16
+11306,C028,USB Flash Drive 64GB,Storage,2,12.6,placed,2026-07-01
+11307,C055,USB Flash Drive 64GB,Storage,6,12.96,cancelled,2026-06-14
+11308,C053,Ethernet Cable,Cables,3,6.64,placed,2026-06-07
+11309,C074,Monitor Arm,Furniture,5,75.46,paid,2026-07-09
+11310,C075,Laptop Sleeve,Accessories,2,20.91,paid,2026-06-26
+11311,C060,Desk Lamp,Furniture,4,37.57,paid,2026-06-12
+11312,C086,Bluetooth Speaker,Audio,2,48.34,paid,2026-06-09
+11313,C081,Desk Lamp,Furniture,2,38.29,paid,2026-06-08
+11314,C096,USB-C Charger 65W,Power,1,37.7,cancelled,2026-06-24
+11315,C005,Webcam Ring Light,Accessories,4,33.26,paid,2026-07-04
+11316,C020,Webcam Ring Light,Accessories,1,33.78,paid,2026-06-10
+11317,C114,Wireless Mouse,Accessories,1,19.1,paid,2026-06-03
+11318,C014,USB-C Hub,Accessories,3,33.67,placed,2026-07-02
+11319,C029,NAS 4-Bay,Storage,6,446.37,paid,2026-06-30
+11320,C010,HDMI Cable,Cables,3,8.64,placed,2026-06-23
+11321,C018,USB-C Hub,Accessories,1,33.48,cancelled,2026-07-03
+11322,C028,Mechanical Keyboard,Accessories,3,89.56,paid,2026-06-01
+11323,C071,Mechanical Keyboard,Accessories,1,88.26,paid,2026-07-14
+11324,C072,Mechanical Keyboard,Accessories,1,92.45,cancelled,2026-06-08
+11325,C042,USB Flash Drive 64GB,Storage,5,12.34,paid,2026-06-10
+11326,C085,Desk Mat,Furniture,4,22.99,paid,2026-06-30
+11327,C052,Monitor Arm,Furniture,1,79.74,cancelled,2026-07-10
+11328,C103,Ethernet Cable,Cables,3,6.39,paid,2026-06-09
+11329,C082,Laptop Sleeve,Accessories,4,22.8,paid,2026-06-04
+11330,C076,Laptop Sleeve,Accessories,2,22.1,paid,2026-06-17
+11331,C103,Portable SSD 1TB,Storage,3,106.17,placed,2026-06-02
+11332,C103,Desk Lamp,Furniture,3,37.69,cancelled,2026-07-12
+11333,C119,Bluetooth Speaker,Audio,2,48.09,cancelled,2026-06-20
+11334,C002,4K Monitor 27in,Displays,1,275.07,paid,2026-06-13
+11335,C003,Webcam Ring Light,Accessories,1,33.81,paid,2026-07-09
+11336,C016,NAS 4-Bay,Storage,2,430.6,paid,2026-06-12
+11337,C032,Wireless Mouse,Accessories,1,20.25,paid,2026-06-30
+11338,C038,NAS 4-Bay,Storage,3,455.63,paid,2026-07-11
+11339,C044,NAS 4-Bay,Storage,2,439.6,paid,2026-06-10
+11340,C036,USB-C Hub,Accessories,1,35.14,paid,2026-06-28
+11341,C030,HDMI Cable,Cables,2,9.05,paid,2026-06-07
+11342,C081,Webcam HD,Accessories,2,59.47,paid,2026-06-17
+11343,C074,Webcam HD,Accessories,1,58.52,placed,2026-06-08
+11344,C074,Noise Cancelling Headphones,Audio,1,124.87,placed,2026-06-06
+11345,C093,USB Flash Drive 64GB,Storage,1,12.97,cancelled,2026-06-30
+11346,C074,Monitor Arm,Furniture,1,79.98,paid,2026-06-12
+11347,C113,Noise Cancelling Headphones,Audio,2,132.19,placed,2026-06-28
+11348,C087,USB Flash Drive 64GB,Storage,1,11.88,cancelled,2026-07-01
+30004,,No Customer,Furniture,1,45.0,placed,2026-07-04
+11349,C011,Portable SSD 1TB,Storage,4,111.09,paid,2026-07-02
+11350,C114,Portable SSD 1TB,Storage,6,110.29,cancelled,2026-07-14
+11351,C106,Bluetooth Speaker,Audio,1,51.51,placed,2026-06-13
+11352,C117,Portable SSD 1TB,Storage,3,112.44,placed,2026-06-14
+11353,C019,USB-C Charger 65W,Power,2,40.09,cancelled,2026-07-05
+11354,C008,4K Monitor 27in,Displays,3,267.45,paid,2026-06-28
+11355,C053,4K Monitor 27in,Displays,5,268.3,cancelled,2026-06-29
+11356,C050,NAS 4-Bay,Storage,4,447.72,paid,2026-06-13
+11357,C023,NAS 4-Bay,Storage,4,452.12,paid,2026-06-01
+11358,C053,Webcam Ring Light,Accessories,3,34.44,paid,2026-07-08
+11359,C066,USB-C Hub,Accessories,1,32.9,paid,2026-07-10
+11360,C042,HDMI Cable,Cables,1,8.75,paid,2026-07-07
+11361,C089,HDMI Cable,Cables,1,9.04,paid,2026-07-01
+11362,C077,Laptop Stand,Furniture,5,44.98,paid,2026-07-15
+11363,C074,Desk Mat,Furniture,1,22.85,paid,2026-06-23
+11364,C112,Noise Cancelling Headphones,Audio,1,125.54,paid,2026-07-09
+11365,C001,USB Flash Drive 64GB,Storage,1,12.04,paid,2026-06-27
+11366,C093,USB Flash Drive 64GB,Storage,3,12.87,paid,2026-06-14
+11367,C120,Monitor Arm,Furniture,1,80.51,paid,2026-06-12
+11368,C027,Monitor Arm,Furniture,2,76.28,paid,2026-07-02
+11369,C105,Ethernet Cable,Cables,2,6.33,paid,2026-06-17
+11370,C023,Portable SSD 1TB,Storage,1,110.93,placed,2026-06-05
+11371,C005,Desk Lamp,Furniture,2,38.73,paid,2026-06-15
+11372,C027,4K Monitor 27in,Displays,1,272.24,placed,2026-07-06
+11373,C044,4K Monitor 27in,Displays,4,290.06,paid,2026-07-13
+11374,C047,Bluetooth Speaker,Audio,5,51.02,paid,2026-06-08
+11375,C032,4K Monitor 27in,Displays,2,286.86,paid,2026-06-03
+11376,C046,USB-C Charger 65W,Power,1,38.18,paid,2026-06-11
+11377,C071,NAS 4-Bay,Storage,3,458.35,cancelled,2026-06-07
+11378,C055,NAS 4-Bay,Storage,1,455.6,placed,2026-06-13
+11379,C054,Laptop Stand,Furniture,3,47.11,paid,2026-07-01
+11380,C078,Laptop Stand,Furniture,1,44.04,paid,2026-06-27
+11381,C116,HDMI Cable,Cables,1,9.11,paid,2026-06-27
+11382,C101,HDMI Cable,Cables,2,8.66,paid,2026-07-04
+11383,C011,Webcam HD,Accessories,2,62.65,placed,2026-07-04
+11384,C018,Mechanical Keyboard,Accessories,1,85.3,paid,2026-06-28
+11385,C017,Webcam HD,Accessories,1,59.35,paid,2026-07-07
+11386,C025,Desk Mat,Furniture,6,25.15,paid,2026-06-19
+11387,C025,Laptop Sleeve,Accessories,3,21.78,paid,2026-06-21
+11388,C030,Laptop Sleeve,Accessories,1,20.92,paid,2026-06-10
+11389,C038,Portable SSD 1TB,Storage,1,108.41,paid,2026-07-10
+11390,C061,Desk Lamp,Furniture,4,39.77,cancelled,2026-06-26
+11391,C052,Portable SSD 1TB,Storage,1,113.15,paid,2026-06-25
+11392,C038,Desk Lamp,Furniture,2,39.08,placed,2026-07-03
+11393,C042,4K Monitor 27in,Displays,3,279.6,placed,2026-06-02
+11394,C085,USB-C Charger 65W,Power,3,38.48,paid,2026-07-03
+11395,C062,4K Monitor 27in,Displays,4,285.47,cancelled,2026-07-03
+11396,C060,Webcam Ring Light,Accessories,3,32.72,paid,2026-06-20
+11397,C107,Gaming Mouse Pad XL,Accessories,6,28.86,paid,2026-07-07
+11398,C117,NAS 4-Bay,Storage,1,442.28,cancelled,2026-07-07
+11399,C089,Wireless Mouse,Accessories,2,20.42,placed,2026-06-21
+11400,C087,USB-C Hub,Accessories,1,35.61,paid,2026-06-28
+11401,C096,Mechanical Keyboard,Accessories,1,85.28,paid,2026-06-14
+11402,C120,Webcam HD,Accessories,3,57.46,paid,2026-07-06
+11403,C022,Desk Mat,Furniture,2,24.89,paid,2026-06-29
+11404,C119,Noise Cancelling Headphones,Audio,2,131.99,paid,2026-07-03
+11405,C041,Desk Mat,Furniture,2,23.96,paid,2026-07-04
+11406,C005,Desk Mat,Furniture,2,24.47,cancelled,2026-06-11
+11407,C036,Monitor Arm,Furniture,1,82.33,placed,2026-06-08
+11408,C026,Laptop Sleeve,Accessories,1,22.16,placed,2026-06-24
+11409,C055,Ethernet Cable,Cables,1,6.82,placed,2026-06-10
+11410,C050,Ethernet Cable,Cables,2,6.68,paid,2026-06-14
+11411,C045,Portable SSD 1TB,Storage,2,112.48,paid,2026-06-23
+11412,C081,Portable SSD 1TB,Storage,2,113.04,paid,2026-07-07
+11413,C082,USB-C Charger 65W,Power,3,41.08,cancelled,2026-07-09
+11414,C088,4K Monitor 27in,Displays,2,286.31,paid,2026-07-13
+11415,C071,Webcam Ring Light,Accessories,3,32.81,paid,2026-07-13
+11416,C094,NAS 4-Bay,Storage,5,443.94,paid,2026-06-03
+11417,C090,Wireless Mouse,Accessories,2,20.46,cancelled,2026-06-02
+11418,C002,Wireless Mouse,Accessories,1,20.11,placed,2026-06-13
+11419,C022,NAS 4-Bay,Storage,2,469.53,paid,2026-07-03
+11420,C112,Wireless Mouse,Accessories,5,19.23,placed,2026-06-18
+11421,C025,Laptop Stand,Furniture,3,43.85,paid,2026-06-06
+11422,C116,Mechanical Keyboard,Accessories,1,88.13,paid,2026-06-28
+11423,C022,Mechanical Keyboard,Accessories,4,88.24,paid,2026-06-17
+11424,C019,Mechanical Keyboard,Accessories,1,85.57,paid,2026-06-10
+11425,C035,Desk Mat,Furniture,1,23.41,paid,2026-07-14
+11426,C034,Noise Cancelling Headphones,Audio,5,123.31,placed,2026-06-04
+11427,C056,Monitor Arm,Furniture,1,78.13,paid,2026-06-17
+11428,C040,Ethernet Cable,Cables,4,6.79,paid,2026-06-16
+11429,C068,Laptop Sleeve,Accessories,3,21.98,placed,2026-06-18
+11430,C055,Laptop Sleeve,Accessories,2,21.6,paid,2026-06-02
+11431,C059,Bluetooth Speaker,Audio,5,50.66,paid,2026-07-06
+11432,C115,Portable SSD 1TB,Storage,2,106.23,paid,2026-06-20
+11433,C104,USB-C Charger 65W,Power,4,39.29,paid,2026-06-10
+11434,C094,USB-C Charger 65W,Power,1,39.66,paid,2026-06-28
+11435,C005,Webcam Ring Light,Accessories,4,32.44,paid,2026-07-12
+11436,C003,Gaming Mouse Pad XL,Accessories,5,27.55,paid,2026-07-09
+11437,C002,NAS 4-Bay,Storage,1,464.24,cancelled,2026-06-14
+11438,C023,Wireless Mouse,Accessories,3,19.08,placed,2026-06-20
+11439,C002,NAS 4-Bay,Storage,1,444.3,cancelled,2026-07-06
+11440,C033,Laptop Stand,Furniture,1,46.7,paid,2026-07-14
+11441,C053,HDMI Cable,Cables,6,9.11,paid,2026-06-18
+11442,C028,HDMI Cable,Cables,1,9.14,paid,2026-07-09
+11443,C063,Webcam HD,Accessories,3,57.09,placed,2026-07-09
+11444,C040,Noise Cancelling Headphones,Audio,1,122.61,paid,2026-07-06
+11445,C086,USB Flash Drive 64GB,Storage,2,12.83,cancelled,2026-07-12
+11446,C085,Desk Mat,Furniture,4,24.09,paid,2026-07-14
+11447,C088,Noise Cancelling Headphones,Audio,4,127.1,paid,2026-06-25
+11448,C057,Monitor Arm,Furniture,4,81.68,placed,2026-06-30
+11449,C078,Ethernet Cable,Cables,2,6.78,cancelled,2026-06-02
+11450,C083,Portable SSD 1TB,Storage,3,110.97,placed,2026-07-10
+11451,C109,Desk Lamp,Furniture,1,40.2,paid,2026-06-03
+11452,C003,Bluetooth Speaker,Audio,3,49.95,paid,2026-06-01
+11453,C099,Bluetooth Speaker,Audio,2,52.41,paid,2026-07-07
+11454,C026,Gaming Mouse Pad XL,Accessories,1,28.04,paid,2026-07-14
+11455,C110,USB-C Charger 65W,Power,1,37.78,paid,2026-06-17
+11456,C010,Gaming Mouse Pad XL,Accessories,3,30.1,paid,2026-07-14
+11457,C034,Gaming Mouse Pad XL,Accessories,3,30.43,paid,2026-06-17
+11458,C050,USB-C Hub,Accessories,2,32.78,cancelled,2026-06-04
+11459,C031,USB-C Hub,Accessories,6,34.27,placed,2026-07-14
+11460,C023,HDMI Cable,Cables,2,8.99,cancelled,2026-06-15
+11461,C056,USB-C Hub,Accessories,2,33.73,paid,2026-06-01
+11462,C071,Webcam HD,Accessories,1,58.16,placed,2026-06-15
+11463,C054,Desk Mat,Furniture,5,25.1,paid,2026-06-22
+11464,C050,Desk Mat,Furniture,2,22.95,paid,2026-06-28
+11465,C077,Webcam HD,Accessories,2,60.55,paid,2026-06-16
+11466,C066,Desk Mat,Furniture,5,23.94,paid,2026-07-04
+11467,C109,USB Flash Drive 64GB,Storage,3,13.05,paid,2026-06-07
+11468,C080,Ethernet Cable,Cables,1,6.55,placed,2026-06-25
+11469,C014,Ethernet Cable,Cables,3,6.75,paid,2026-06-04
+11470,C118,Desk Lamp,Furniture,2,37.26,placed,2026-06-07
+11471,C002,Ethernet Cable,Cables,1,6.54,paid,2026-06-07
+11472,C027,4K Monitor 27in,Displays,2,271.55,paid,2026-06-01
+11473,C031,USB-C Charger 65W,Power,3,39.04,paid,2026-06-07
+11474,C120,USB-C Charger 65W,Power,3,40.1,paid,2026-07-04
+11475,C006,Gaming Mouse Pad XL,Accessories,1,29.25,paid,2026-06-05
+11476,C045,Gaming Mouse Pad XL,Accessories,1,30.17,paid,2026-06-23
+11477,C031,Wireless Mouse,Accessories,2,19.95,paid,2026-06-09
+11478,C054,Webcam Ring Light,Accessories,1,32.51,paid,2026-07-12
+11479,C083,USB-C Hub,Accessories,4,33.85,paid,2026-06-10
+11480,C064,HDMI Cable,Cables,1,8.82,placed,2026-07-04
+11481,C083,Laptop Stand,Furniture,2,43.01,placed,2026-06-28
+11482,C067,Mechanical Keyboard,Accessories,1,86.29,placed,2026-06-22
+11483,C091,Mechanical Keyboard,Accessories,3,90.49,paid,2026-07-15
+11484,C090,Desk Mat,Furniture,2,24.84,paid,2026-06-20
+11485,C006,USB Flash Drive 64GB,Storage,1,12.29,placed,2026-07-02
+11486,C007,Noise Cancelling Headphones,Audio,2,134.42,paid,2026-06-30
+11487,C111,USB Flash Drive 64GB,Storage,3,12.17,cancelled,2026-06-25
+11488,C097,Monitor Arm,Furniture,4,78.21,paid,2026-06-01
+11489,C113,Monitor Arm,Furniture,2,77.88,paid,2026-06-29
+11490,C014,Ethernet Cable,Cables,5,6.59,placed,2026-06-02
+11491,C014,Portable SSD 1TB,Storage,1,105.71,cancelled,2026-06-12
+11492,C017,Bluetooth Speaker,Audio,1,51.73,placed,2026-06-12
+11493,C055,4K Monitor 27in,Displays,1,290.46,paid,2026-06-25
+11494,C048,Bluetooth Speaker,Audio,1,49.18,paid,2026-06-24
+11495,C065,Gaming Mouse Pad XL,Accessories,5,29.47,paid,2026-06-05
+11496,C083,USB-C Charger 65W,Power,5,38.1,paid,2026-06-13
+11497,C067,Wireless Mouse,Accessories,1,20.38,cancelled,2026-06-16
+11498,C081,Webcam Ring Light,Accessories,2,34.89,paid,2026-06-10
+11499,C071,USB-C Hub,Accessories,2,33.63,paid,2026-07-03
+11500,C091,HDMI Cable,Cables,1,8.73,cancelled,2026-07-10
+11501,C109,USB-C Hub,Accessories,1,33.35,paid,2026-06-24
+11502,C120,Webcam HD,Accessories,1,60.1,paid,2026-07-04
+11503,C099,Desk Mat,Furniture,2,24.52,paid,2026-06-26
+11504,C117,Mechanical Keyboard,Accessories,4,86.39,paid,2026-06-26
+11505,C012,Desk Mat,Furniture,4,23.53,paid,2026-06-24
+11506,C108,USB Flash Drive 64GB,Storage,1,12.56,paid,2026-06-29
+11507,C022,Monitor Arm,Furniture,1,76.87,paid,2026-06-22
+11508,C020,Ethernet Cable,Cables,2,6.47,paid,2026-06-21
+11509,C018,Ethernet Cable,Cables,1,6.42,paid,2026-07-12
+11510,C043,Laptop Sleeve,Accessories,1,21.69,paid,2026-07-05
+11511,C024,Ethernet Cable,Cables,5,6.69,placed,2026-06-05
+11512,C037,Bluetooth Speaker,Audio,1,47.68,cancelled,2026-06-22
+11513,C075,4K Monitor 27in,Displays,4,273.5,paid,2026-06-13
+11514,C086,4K Monitor 27in,Displays,3,292.91,paid,2026-06-17
+11515,C068,4K Monitor 27in,Displays,1,286.54,paid,2026-06-26
+11516,C101,USB-C Charger 65W,Power,2,39.39,paid,2026-06-26
+11517,C090,Webcam Ring Light,Accessories,3,33.07,paid,2026-07-04
+11518,C117,USB-C Hub,Accessories,2,35.27,placed,2026-06-21
+11519,C100,Wireless Mouse,Accessories,5,19.85,paid,2026-06-29
+11520,C089,HDMI Cable,Cables,1,9.31,paid,2026-06-09
+11521,C010,HDMI Cable,Cables,1,9.39,paid,2026-06-22
+11522,C120,HDMI Cable,Cables,3,8.92,cancelled,2026-07-05
+11523,C032,Webcam HD,Accessories,1,58.95,placed,2026-06-09
+11524,C025,Webcam HD,Accessories,6,62.85,cancelled,2026-07-09
+11525,C021,USB Flash Drive 64GB,Storage,1,13.1,placed,2026-07-05
+11526,C039,Monitor Arm,Furniture,1,76.54,paid,2026-07-11
+11527,C045,Monitor Arm,Furniture,1,75.79,paid,2026-06-03
+11528,C041,Ethernet Cable,Cables,1,6.19,paid,2026-06-14
+11529,C053,Laptop Sleeve,Accessories,2,21.54,placed,2026-06-24
+11530,C057,Laptop Sleeve,Accessories,4,21.28,paid,2026-06-11
+11531,C085,Ethernet Cable,Cables,2,6.26,placed,2026-06-25
+11532,C072,Desk Lamp,Furniture,1,37.56,cancelled,2026-07-13
+11533,C071,USB-C Charger 65W,Power,2,38.15,paid,2026-06-13
+11534,C068,Gaming Mouse Pad XL,Accessories,1,28.35,paid,2026-06-05
+11535,C087,Webcam Ring Light,Accessories,1,34.36,paid,2026-07-02
+11536,C078,NAS 4-Bay,Storage,1,447.33,paid,2026-07-12
+11537,C010,Wireless Mouse,Accessories,4,19.68,paid,2026-06-26
+11538,C006,NAS 4-Bay,Storage,1,445.19,cancelled,2026-06-28
+11539,C018,Laptop Stand,Furniture,3,44.48,paid,2026-06-07
+11540,C111,HDMI Cable,Cables,1,9.17,paid,2026-07-11
+11541,C034,HDMI Cable,Cables,1,9.14,cancelled,2026-06-14
+11542,C002,Webcam HD,Accessories,3,59.46,paid,2026-06-05
+11543,C028,HDMI Cable,Cables,3,8.99,paid,2026-06-11
+11544,C010,Desk Mat,Furniture,1,23.3,placed,2026-07-11
+11545,C028,USB Flash Drive 64GB,Storage,3,12.35,paid,2026-06-03
+11546,C031,Desk Mat,Furniture,3,23.4,paid,2026-07-13
+11547,C065,Laptop Sleeve,Accessories,1,21.97,cancelled,2026-06-16
+11548,C047,Ethernet Cable,Cables,4,6.27,paid,2026-06-02
+11549,C091,Monitor Arm,Furniture,1,76.45,paid,2026-06-11
+11550,C068,Laptop Sleeve,Accessories,1,22.38,paid,2026-06-29
+11551,C101,Desk Lamp,Furniture,3,37.74,paid,2026-06-14
+11552,C098,4K Monitor 27in,Displays,4,284.49,cancelled,2026-07-13
+11553,C075,Desk Lamp,Furniture,1,38.57,paid,2026-06-01
+11554,C094,Bluetooth Speaker,Audio,3,51.35,paid,2026-06-16
+11555,C086,USB-C Charger 65W,Power,2,37.89,paid,2026-06-13
+11556,C015,USB-C Charger 65W,Power,4,38.4,paid,2026-06-11
+11557,C120,Gaming Mouse Pad XL,Accessories,1,28.76,paid,2026-07-06
+11558,C012,NAS 4-Bay,Storage,5,454.6,paid,2026-06-08
+11559,C005,Wireless Mouse,Accessories,1,19.42,placed,2026-06-26
+11560,C015,Laptop Stand,Furniture,1,42.8,placed,2026-07-13
+11561,C012,HDMI Cable,Cables,1,9.12,paid,2026-06-27
+11562,C021,Mechanical Keyboard,Accessories,2,91.38,cancelled,2026-07-05
+11563,C042,Mechanical Keyboard,Accessories,1,86.79,cancelled,2026-07-15
+11564,C073,Noise Cancelling Headphones,Audio,6,131.29,paid,2026-06-22
+11565,C056,Desk Mat,Furniture,4,24.32,cancelled,2026-07-01
+11566,C080,Desk Mat,Furniture,2,23.6,paid,2026-06-25
+11567,C050,USB Flash Drive 64GB,Storage,3,12.5,paid,2026-06-02
+11568,C105,USB Flash Drive 64GB,Storage,3,12.26,paid,2026-07-10
+11569,C082,Monitor Arm,Furniture,1,75.52,paid,2026-06-10
+11570,C117,Desk Lamp,Furniture,1,37.85,paid,2026-06-29
+11571,C008,Desk Lamp,Furniture,1,37.57,placed,2026-07-04
+11572,C086,4K Monitor 27in,Displays,1,283.13,paid,2026-06-22
+11573,C014,4K Monitor 27in,Displays,2,271.81,paid,2026-07-14
+11574,C119,4K Monitor 27in,Displays,1,282.01,paid,2026-06-29
+11575,C118,4K Monitor 27in,Displays,2,266.85,placed,2026-07-11
+11576,C004,Gaming Mouse Pad XL,Accessories,1,30.27,paid,2026-07-06
+11577,C046,Webcam Ring Light,Accessories,1,33.1,paid,2026-06-20
+11578,C018,NAS 4-Bay,Storage,1,458.95,paid,2026-06-16
+11579,C054,USB-C Hub,Accessories,2,33.76,paid,2026-06-18
+11580,C046,HDMI Cable,Cables,6,8.61,paid,2026-06-11
+11581,C075,Mechanical Keyboard,Accessories,2,88.48,paid,2026-06-10
+11582,C040,Webcam HD,Accessories,1,57.11,paid,2026-07-09
+11583,C066,Mechanical Keyboard,Accessories,1,89.47,paid,2026-06-20
+11584,C079,Noise Cancelling Headphones,Audio,2,126.2,placed,2026-06-22
+11585,C068,Desk Mat,Furniture,1,24.52,placed,2026-06-01
+11586,C088,USB Flash Drive 64GB,Storage,5,12.49,cancelled,2026-06-24
+11587,C107,Laptop Sleeve,Accessories,2,21.98,placed,2026-06-27
+11588,C113,USB Flash Drive 64GB,Storage,1,13.12,paid,2026-06-13
+11589,C012,Portable SSD 1TB,Storage,3,113.98,cancelled,2026-06-23
+11590,C094,Desk Lamp,Furniture,1,39.53,cancelled,2026-06-25
+11591,C100,Bluetooth Speaker,Audio,1,51.17,paid,2026-07-11
+11592,C001,Portable SSD 1TB,Storage,2,111.15,paid,2026-06-30
+11593,C034,Bluetooth Speaker,Audio,2,48.76,paid,2026-06-01
+11594,C023,Bluetooth Speaker,Audio,2,51.34,paid,2026-07-08
+11595,C033,4K Monitor 27in,Displays,1,279.52,paid,2026-06-28
+11596,C047,Webcam Ring Light,Accessories,2,34.65,cancelled,2026-06-25
+11597,C066,NAS 4-Bay,Storage,3,459.5,placed,2026-06-07
+11598,C040,Wireless Mouse,Accessories,1,20.62,cancelled,2026-06-26
+11599,C065,USB-C Hub,Accessories,1,32.8,placed,2026-06-07
+11600,C067,Wireless Mouse,Accessories,2,20.54,cancelled,2026-06-19
+11601,C093,Mechanical Keyboard,Accessories,1,86.07,paid,2026-06-13
+11602,C083,Webcam HD,Accessories,5,58.08,paid,2026-06-14
+11603,C110,Mechanical Keyboard,Accessories,3,86.34,paid,2026-06-17
+11604,C075,Noise Cancelling Headphones,Audio,5,128.24,cancelled,2026-06-11
+11605,C093,Webcam HD,Accessories,1,58.75,placed,2026-06-22
+11606,C006,Desk Mat,Furniture,2,24.21,placed,2026-06-01
+11607,C012,Noise Cancelling Headphones,Audio,5,125.98,paid,2026-06-03
+11608,C001,USB Flash Drive 64GB,Storage,3,12.14,paid,2026-07-04
+11609,C005,Ethernet Cable,Cables,2,6.78,paid,2026-06-28
+11610,C011,Portable SSD 1TB,Storage,4,107.59,paid,2026-06-24
+11611,C020,Bluetooth Speaker,Audio,1,49.38,paid,2026-06-07
+11612,C051,Portable SSD 1TB,Storage,3,108.53,paid,2026-06-02
+11613,C056,Desk Lamp,Furniture,1,40.44,paid,2026-06-24
+11614,C049,Gaming Mouse Pad XL,Accessories,3,29.34,paid,2026-06-27
+11615,C046,USB-C Charger 65W,Power,2,37.54,placed,2026-07-11
+11616,C080,Webcam Ring Light,Accessories,5,35.27,paid,2026-07-14
+11617,C087,Wireless Mouse,Accessories,2,19.46,paid,2026-06-06
+11618,C077,Wireless Mouse,Accessories,5,19.85,cancelled,2026-07-15
+11619,C066,NAS 4-Bay,Storage,1,459.52,cancelled,2026-06-10
+11620,C080,Wireless Mouse,Accessories,3,19.25,cancelled,2026-07-06
+11621,C075,Mechanical Keyboard,Accessories,2,86.05,paid,2026-07-13
+11622,C117,HDMI Cable,Cables,1,8.76,cancelled,2026-06-06
+11623,C092,HDMI Cable,Cables,3,8.93,paid,2026-06-25
+11624,C119,Desk Mat,Furniture,1,23.33,cancelled,2026-06-08
+11625,C007,Desk Mat,Furniture,2,25.01,placed,2026-07-15
+11626,C032,USB Flash Drive 64GB,Storage,5,12.96,paid,2026-06-05
+11627,C037,Monitor Arm,Furniture,3,78.03,cancelled,2026-06-25
+11628,C004,Ethernet Cable,Cables,1,6.7,paid,2026-06-06
+11629,C016,Monitor Arm,Furniture,3,75.75,cancelled,2026-06-08
+11630,C035,Portable SSD 1TB,Storage,1,104.94,paid,2026-06-01
+11631,C042,Desk Lamp,Furniture,2,37.29,paid,2026-06-21
+11632,C033,Bluetooth Speaker,Audio,5,51.48,paid,2026-07-13
+11633,C061,Bluetooth Speaker,Audio,1,48.02,paid,2026-06-10
+11634,C068,USB-C Charger 65W,Power,2,40.83,paid,2026-07-09
+11635,C090,Gaming Mouse Pad XL,Accessories,3,27.97,placed,2026-07-09
+11636,C060,Webcam Ring Light,Accessories,6,33.35,paid,2026-07-07
+11637,C078,Wireless Mouse,Accessories,1,20.25,cancelled,2026-06-25
+11638,C112,Webcam Ring Light,Accessories,1,35.64,paid,2026-06-15
+11639,C105,NAS 4-Bay,Storage,3,468.0,cancelled,2026-06-26
+11640,C091,Laptop Stand,Furniture,3,47.18,placed,2026-07-06
+11641,C110,Mechanical Keyboard,Accessories,3,87.55,paid,2026-06-26
+11642,C019,Laptop Stand,Furniture,1,45.13,paid,2026-07-15
+11643,C032,Desk Mat,Furniture,1,23.03,paid,2026-06-04
+11644,C117,Desk Mat,Furniture,1,23.9,paid,2026-07-15
+11645,C009,USB Flash Drive 64GB,Storage,1,12.24,cancelled,2026-06-13
+11646,C009,Desk Mat,Furniture,4,23.67,cancelled,2026-06-10
+11647,C020,Laptop Sleeve,Accessories,2,22.99,placed,2026-06-07
+11648,C020,Laptop Sleeve,Accessories,1,23.04,placed,2026-07-03
+11649,C064,Ethernet Cable,Cables,5,6.56,cancelled,2026-06-26
+11650,C062,Ethernet Cable,Cables,1,6.2,paid,2026-07-15
+11651,C082,Portable SSD 1TB,Storage,1,110.67,cancelled,2026-07-13
+11652,C086,Portable SSD 1TB,Storage,4,112.03,paid,2026-06-18
+11653,C057,USB-C Charger 65W,Power,1,38.98,placed,2026-07-02
+11654,C095,4K Monitor 27in,Displays,2,265.69,paid,2026-06-18
+11655,C096,4K Monitor 27in,Displays,1,287.21,cancelled,2026-07-15
+11656,C093,NAS 4-Bay,Storage,1,439.95,placed,2026-07-05
+11657,C105,Webcam Ring Light,Accessories,3,33.68,paid,2026-07-05
+11658,C001,USB-C Hub,Accessories,4,33.0,cancelled,2026-07-12
+11659,C016,NAS 4-Bay,Storage,1,460.38,placed,2026-06-12
+11660,C001,USB-C Hub,Accessories,2,32.79,placed,2026-06-03
+11661,C113,Laptop Stand,Furniture,3,45.34,paid,2026-06-17
+11662,C014,Laptop Stand,Furniture,1,43.13,paid,2026-07-05
+11663,C002,Mechanical Keyboard,Accessories,5,88.32,paid,2026-06-20
+11664,C059,Mechanical Keyboard,Accessories,2,92.97,paid,2026-07-13
+11665,C036,USB Flash Drive 64GB,Storage,2,12.05,paid,2026-06-23
+11666,C025,Noise Cancelling Headphones,Audio,3,131.42,paid,2026-06-03
+11667,C043,USB Flash Drive 64GB,Storage,4,12.05,paid,2026-07-09
+11668,C083,Monitor Arm,Furniture,1,79.73,paid,2026-06-28
+11669,C085,Monitor Arm,Furniture,1,79.39,paid,2026-06-26
+11670,C078,Desk Lamp,Furniture,1,37.37,cancelled,2026-06-10
+11671,C098,Portable SSD 1TB,Storage,3,104.32,cancelled,2026-07-12
+11672,C106,Desk Lamp,Furniture,2,39.84,paid,2026-07-09
+11673,C002,Bluetooth Speaker,Audio,1,49.59,paid,2026-06-25
+11674,C096,Bluetooth Speaker,Audio,1,52.31,placed,2026-07-05
+11675,C107,4K Monitor 27in,Displays,2,284.13,cancelled,2026-06-06
+11676,C102,Webcam Ring Light,Accessories,3,35.39,paid,2026-06-18
+11677,C114,Gaming Mouse Pad XL,Accessories,6,27.83,paid,2026-06-07
+11678,C006,Webcam Ring Light,Accessories,3,32.9,paid,2026-07-02
+11679,C012,NAS 4-Bay,Storage,3,450.3,paid,2026-06-18
+11680,C049,Wireless Mouse,Accessories,1,20.78,paid,2026-06-12
+11681,C058,HDMI Cable,Cables,3,9.27,paid,2026-07-06
+11682,C015,Webcam HD,Accessories,1,59.85,cancelled,2026-07-03
+11683,C058,Mechanical Keyboard,Accessories,1,90.4,cancelled,2026-06-18
+11684,C052,Mechanical Keyboard,Accessories,2,92.72,cancelled,2026-06-16
+11685,C058,USB Flash Drive 64GB,Storage,1,12.76,paid,2026-07-03
+11686,C088,USB Flash Drive 64GB,Storage,2,12.22,paid,2026-06-20
+11687,C070,Noise Cancelling Headphones,Audio,2,134.77,placed,2026-07-11
+11688,C062,USB Flash Drive 64GB,Storage,1,11.97,paid,2026-07-07
+11689,C095,Monitor Arm,Furniture,1,75.72,placed,2026-06-28
+11690,C114,Ethernet Cable,Cables,2,6.49,paid,2026-07-15
+11691,C005,Ethernet Cable,Cables,2,6.44,placed,2026-06-28
+11692,C118,Bluetooth Speaker,Audio,3,48.71,cancelled,2026-07-09
+11693,C015,Desk Lamp,Furniture,5,39.42,paid,2026-06-15
+11694,C011,4K Monitor 27in,Displays,4,267.15,paid,2026-06-04
+11695,C113,Webcam Ring Light,Accessories,1,33.98,paid,2026-07-14
+11696,C120,Gaming Mouse Pad XL,Accessories,4,29.96,paid,2026-06-20
+11697,C047,Wireless Mouse,Accessories,1,19.58,cancelled,2026-07-07
+11698,C048,USB-C Hub,Accessories,1,33.53,paid,2026-06-03
+11699,C017,Laptop Stand,Furniture,4,46.77,paid,2026-06-01
+11700,C021,HDMI Cable,Cables,1,8.84,paid,2026-06-12
+11701,C059,Mechanical Keyboard,Accessories,1,87.71,paid,2026-06-06
+11702,C035,HDMI Cable,Cables,5,8.91,paid,2026-07-13
+11703,C061,Webcam HD,Accessories,1,58.35,paid,2026-06-28
+11704,C077,Webcam HD,Accessories,1,60.21,cancelled,2026-06-29
+11705,C056,Desk Mat,Furniture,3,23.14,paid,2026-06-13
+11706,C088,Desk Mat,Furniture,1,23.25,paid,2026-06-22
+11707,C100,Noise Cancelling Headphones,Audio,1,124.62,cancelled,2026-06-18
+11708,C120,USB Flash Drive 64GB,Storage,2,12.4,cancelled,2026-06-09
+11709,C109,Ethernet Cable,Cables,3,6.66,paid,2026-06-25
+11710,C092,Ethernet Cable,Cables,1,6.25,paid,2026-06-10
+11711,C113,Desk Lamp,Furniture,3,39.0,placed,2026-07-14
+11712,C105,Bluetooth Speaker,Audio,2,49.64,paid,2026-07-01
+11713,C019,4K Monitor 27in,Displays,1,272.92,paid,2026-07-10
+11714,C016,4K Monitor 27in,Displays,1,285.4,placed,2026-06-17
+11715,C036,USB-C Charger 65W,Power,2,40.16,cancelled,2026-06-07
+11716,C053,Gaming Mouse Pad XL,Accessories,4,28.1,cancelled,2026-06-10
+11717,C037,Webcam Ring Light,Accessories,2,32.71,paid,2026-06-10
+11718,C030,USB-C Hub,Accessories,1,32.84,paid,2026-06-27
+11719,C048,USB-C Hub,Accessories,6,35.19,paid,2026-06-28
+11720,C044,HDMI Cable,Cables,2,8.6,paid,2026-06-08
+11721,C093,HDMI Cable,Cables,5,8.87,paid,2026-06-16
+11722,C055,Mechanical Keyboard,Accessories,1,92.52,placed,2026-07-13
+11723,C100,Webcam HD,Accessories,2,58.26,placed,2026-06-28
+11724,C090,Webcam HD,Accessories,2,58.5,paid,2026-06-08
+11725,C005,Webcam HD,Accessories,3,61.0,paid,2026-06-22
+11726,C012,USB Flash Drive 64GB,Storage,1,12.8,paid,2026-07-04
+11727,C007,Monitor Arm,Furniture,1,76.93,paid,2026-06-06
+11728,C104,USB Flash Drive 64GB,Storage,3,12.04,placed,2026-07-08
+11729,C110,Laptop Sleeve,Accessories,2,21.32,placed,2026-07-05
+11730,C039,Portable SSD 1TB,Storage,2,106.84,paid,2026-07-05
+11731,C033,Portable SSD 1TB,Storage,1,104.03,cancelled,2026-06-17
+11732,C050,Bluetooth Speaker,Audio,2,51.96,placed,2026-06-28
+11733,C044,Desk Lamp,Furniture,2,38.93,placed,2026-06-11
+11734,C021,USB-C Charger 65W,Power,1,40.28,paid,2026-06-04
+11735,C069,USB-C Charger 65W,Power,1,40.45,paid,2026-07-03
+11736,C057,USB-C Charger 65W,Power,3,38.18,paid,2026-06-25
+11737,C040,Wireless Mouse,Accessories,1,20.2,paid,2026-07-07
+11738,C097,NAS 4-Bay,Storage,1,453.14,paid,2026-06-30
+11739,C099,USB-C Hub,Accessories,1,33.82,paid,2026-07-06
+11740,C076,Wireless Mouse,Accessories,1,19.33,paid,2026-06-03
+11741,C076,Laptop Stand,Furniture,1,46.99,paid,2026-06-04
+11742,C082,HDMI Cable,Cables,1,9.43,placed,2026-07-12
+11743,C102,Webcam HD,Accessories,6,60.79,placed,2026-07-06
+11744,C008,Desk Mat,Furniture,2,24.53,paid,2026-06-21
+11745,C118,Webcam HD,Accessories,1,60.75,paid,2026-06-18
+11746,C025,Noise Cancelling Headphones,Audio,1,125.85,paid,2026-06-07
+11747,C030,Laptop Sleeve,Accessories,1,22.98,cancelled,2026-07-09
+11748,C014,Monitor Arm,Furniture,1,81.5,paid,2026-07-08
+11749,C050,Portable SSD 1TB,Storage,1,105.25,paid,2026-06-24
+11750,C022,Ethernet Cable,Cables,1,6.76,paid,2026-06-12
+11751,C064,Portable SSD 1TB,Storage,2,105.61,paid,2026-07-12
+11752,C036,Bluetooth Speaker,Audio,1,47.6,paid,2026-07-14
+11753,C047,Bluetooth Speaker,Audio,1,47.84,paid,2026-07-12
+11754,C085,Gaming Mouse Pad XL,Accessories,2,27.84,placed,2026-07-09
+11755,C046,4K Monitor 27in,Displays,1,275.59,cancelled,2026-06-03
+11756,C062,Gaming Mouse Pad XL,Accessories,1,28.27,cancelled,2026-07-09
+11757,C110,Gaming Mouse Pad XL,Accessories,1,29.85,placed,2026-07-05
+11758,C075,Wireless Mouse,Accessories,1,20.7,paid,2026-07-07
+11759,C104,Laptop Stand,Furniture,1,46.42,paid,2026-06-16
+11760,C115,Wireless Mouse,Accessories,1,20.08,placed,2026-06-02
+11761,C120,USB-C Hub,Accessories,1,33.13,paid,2026-06-10
+11762,C002,Laptop Stand,Furniture,1,46.85,paid,2026-06-10
+11763,C025,Webcam HD,Accessories,1,60.92,paid,2026-07-14
+11764,C003,Mechanical Keyboard,Accessories,6,88.93,placed,2026-06-19
+11765,C019,Noise Cancelling Headphones,Audio,1,123.53,placed,2026-06-03
+11766,C041,Noise Cancelling Headphones,Audio,2,124.85,paid,2026-07-14
+11767,C029,Laptop Sleeve,Accessories,3,21.23,paid,2026-06-19
+11768,C048,Laptop Sleeve,Accessories,1,22.83,cancelled,2026-06-24
+11769,C028,Ethernet Cable,Cables,3,6.7,placed,2026-06-10
+11770,C077,Ethernet Cable,Cables,1,6.38,paid,2026-06-05
+11771,C055,Ethernet Cable,Cables,5,6.55,paid,2026-06-06
+11772,C069,Bluetooth Speaker,Audio,1,52.46,paid,2026-06-21
+11773,C078,USB-C Charger 65W,Power,3,39.2,paid,2026-07-11
+11774,C074,USB-C Charger 65W,Power,5,38.07,paid,2026-06-27
+11775,C100,Webcam Ring Light,Accessories,2,34.13,paid,2026-06-25
+11776,C109,USB-C Charger 65W,Power,2,39.82,cancelled,2026-06-15
+11777,C081,Gaming Mouse Pad XL,Accessories,1,28.23,paid,2026-07-06
+11778,C090,USB-C Hub,Accessories,5,36.08,paid,2026-06-24
+11779,C009,Wireless Mouse,Accessories,1,19.58,paid,2026-06-16
+11780,C109,USB-C Hub,Accessories,1,35.63,placed,2026-07-15
+11781,C015,Laptop Stand,Furniture,1,44.45,paid,2026-06-04
+11782,C033,Laptop Stand,Furniture,1,45.73,paid,2026-06-02
+11783,C006,Mechanical Keyboard,Accessories,1,87.8,placed,2026-07-07
+11784,C056,Noise Cancelling Headphones,Audio,1,124.48,paid,2026-07-04
+11785,C044,Noise Cancelling Headphones,Audio,3,128.62,cancelled,2026-07-15
+11786,C064,Desk Mat,Furniture,1,23.49,placed,2026-07-09
+11787,C057,USB Flash Drive 64GB,Storage,1,12.5,cancelled,2026-06-30
+11788,C082,Laptop Sleeve,Accessories,2,22.92,paid,2026-06-28
+11789,C068,Laptop Sleeve,Accessories,1,21.5,paid,2026-06-14
+11790,C062,Desk Lamp,Furniture,1,39.46,cancelled,2026-07-06
+11791,C078,Ethernet Cable,Cables,2,6.71,cancelled,2026-07-12
+11792,C088,4K Monitor 27in,Displays,1,288.13,cancelled,2026-06-28
+11793,C095,Bluetooth Speaker,Audio,1,48.84,paid,2026-06-22
+11794,C085,Bluetooth Speaker,Audio,1,48.69,placed,2026-06-14
+11795,C001,4K Monitor 27in,Displays,1,286.16,paid,2026-07-11
+11796,C009,USB-C Charger 65W,Power,1,38.47,paid,2026-06-03
+11797,C119,Wireless Mouse,Accessories,1,19.08,placed,2026-06-23
+11798,C007,Wireless Mouse,Accessories,2,20.91,paid,2026-06-23
+11799,C020,Wireless Mouse,Accessories,1,20.4,cancelled,2026-07-03
+11800,C002,Wireless Mouse,Accessories,3,19.99,paid,2026-06-25
+11801,C026,Mechanical Keyboard,Accessories,4,89.77,paid,2026-06-10
+11802,C060,Webcam HD,Accessories,2,57.46,paid,2026-06-14
+11803,C054,Mechanical Keyboard,Accessories,1,91.39,paid,2026-07-09
+11804,C047,Desk Mat,Furniture,1,23.87,paid,2026-07-10
+11805,C079,USB Flash Drive 64GB,Storage,3,11.93,paid,2026-06-16
+11806,C052,Noise Cancelling Headphones,Audio,2,135.41,paid,2026-07-11
+11807,C099,Laptop Sleeve,Accessories,1,21.11,paid,2026-07-06
+11808,C067,USB Flash Drive 64GB,Storage,2,12.5,paid,2026-06-11
+11809,C069,Monitor Arm,Furniture,1,77.26,placed,2026-06-12
+11810,C087,Desk Lamp,Furniture,2,38.06,paid,2026-07-12
+11811,C109,Portable SSD 1TB,Storage,6,113.79,placed,2026-06-24
+11812,C008,Bluetooth Speaker,Audio,4,49.49,paid,2026-06-29
+11813,C112,4K Monitor 27in,Displays,2,279.35,paid,2026-06-06
+11814,C022,Gaming Mouse Pad XL,Accessories,1,29.02,placed,2026-07-10
+11815,C021,4K Monitor 27in,Displays,1,285.73,placed,2026-06-10
+11816,C018,USB-C Charger 65W,Power,1,38.67,placed,2026-06-15
+11817,C022,Wireless Mouse,Accessories,3,20.74,paid,2026-06-30
+11818,C013,USB-C Hub,Accessories,1,33.15,paid,2026-06-28
+11819,C035,Wireless Mouse,Accessories,1,19.79,paid,2026-07-02
+11820,C038,USB-C Hub,Accessories,2,35.2,paid,2026-06-03
+11821,C041,Laptop Stand,Furniture,1,47.02,paid,2026-07-07
+11822,C038,Laptop Stand,Furniture,3,47.2,paid,2026-06-28
+11823,C043,Desk Mat,Furniture,1,23.31,cancelled,2026-06-28
+11824,C058,Desk Mat,Furniture,1,23.4,placed,2026-06-18
+11825,C084,USB Flash Drive 64GB,Storage,4,11.98,paid,2026-07-04
+11826,C066,Noise Cancelling Headphones,Audio,1,131.19,placed,2026-06-28
+11827,C082,Monitor Arm,Furniture,1,82.66,paid,2026-06-27
+11828,C087,Ethernet Cable,Cables,3,6.48,cancelled,2026-06-28
+11829,C084,Ethernet Cable,Cables,2,6.77,paid,2026-07-09
+11830,C010,Ethernet Cable,Cables,3,6.23,paid,2026-06-21
+11831,C107,Desk Lamp,Furniture,4,37.11,paid,2026-06-21
+11832,C001,Portable SSD 1TB,Storage,3,112.18,paid,2026-06-01
+11833,C032,USB-C Charger 65W,Power,4,41.25,paid,2026-07-11
+11834,C011,Bluetooth Speaker,Audio,3,47.67,paid,2026-07-15
+11835,C019,USB-C Charger 65W,Power,1,39.9,paid,2026-07-14
+11836,C032,USB-C Charger 65W,Power,1,38.99,paid,2026-07-03
+11837,C049,Gaming Mouse Pad XL,Accessories,2,29.58,paid,2026-06-27
+11838,C060,Wireless Mouse,Accessories,2,19.69,paid,2026-06-08
+11839,C069,Wireless Mouse,Accessories,1,19.91,paid,2026-06-11
+11840,C085,HDMI Cable,Cables,4,8.88,cancelled,2026-06-28
+11841,C054,HDMI Cable,Cables,5,9.17,placed,2026-06-07
+11842,C081,Laptop Stand,Furniture,2,45.67,placed,2026-07-02
+11843,C064,HDMI Cable,Cables,2,9.11,cancelled,2026-06-19
+11844,C104,Noise Cancelling Headphones,Audio,3,125.28,paid,2026-06-08
+11845,C098,Desk Mat,Furniture,5,24.86,paid,2026-06-27
+30002,C997,Negative Qty,Audio,-2,20.0,paid,2026-07-03
+11846,C097,Monitor Arm,Furniture,1,75.11,paid,2026-06-19
+11847,C020,Monitor Arm,Furniture,1,82.0,paid,2026-07-14
+11848,C099,Monitor Arm,Furniture,5,75.08,placed,2026-06-02
+11849,C017,Laptop Sleeve,Accessories,4,22.64,cancelled,2026-07-09
+11850,C018,Portable SSD 1TB,Storage,5,107.2,paid,2026-07-06
+11851,C001,Bluetooth Speaker,Audio,2,48.45,paid,2026-06-28
+11852,C051,Desk Lamp,Furniture,1,40.71,paid,2026-06-26
+11853,C018,4K Monitor 27in,Displays,2,279.48,cancelled,2026-06-09
+11854,C067,Bluetooth Speaker,Audio,3,50.65,cancelled,2026-06-17
+11855,C031,USB-C Charger 65W,Power,1,41.27,placed,2026-06-28
+11856,C034,USB-C Charger 65W,Power,2,40.01,paid,2026-07-05
+11857,C086,Gaming Mouse Pad XL,Accessories,1,29.21,paid,2026-06-30
+11858,C061,Wireless Mouse,Accessories,3,19.36,paid,2026-06-13
+11859,C078,Wireless Mouse,Accessories,4,20.44,paid,2026-07-13
+11860,C101,Wireless Mouse,Accessories,5,19.54,placed,2026-07-11
+11861,C075,USB-C Hub,Accessories,5,33.16,placed,2026-06-10
+11862,C079,Mechanical Keyboard,Accessories,1,86.88,paid,2026-06-24
+11863,C083,Mechanical Keyboard,Accessories,2,88.03,paid,2026-06-05
+11864,C012,Noise Cancelling Headphones,Audio,1,134.92,paid,2026-06-25
+11865,C106,Noise Cancelling Headphones,Audio,2,130.72,paid,2026-06-20
+11866,C023,Desk Mat,Furniture,3,24.97,paid,2026-06-03
+11867,C020,Noise Cancelling Headphones,Audio,6,135.14,paid,2026-07-09
+11868,C004,USB Flash Drive 64GB,Storage,3,12.07,paid,2026-07-09
+11869,C052,Monitor Arm,Furniture,2,79.28,paid,2026-06-14
+11870,C031,Portable SSD 1TB,Storage,1,104.8,paid,2026-06-15
+11871,C035,Ethernet Cable,Cables,5,6.65,paid,2026-07-01
+11872,C060,Desk Lamp,Furniture,1,40.77,cancelled,2026-06-19
+11873,C064,USB-C Charger 65W,Power,2,40.47,paid,2026-06-13
+11874,C084,USB-C Charger 65W,Power,3,38.21,paid,2026-06-26
+11875,C065,4K Monitor 27in,Displays,3,281.33,paid,2026-06-14
+11876,C091,NAS 4-Bay,Storage,2,446.01,cancelled,2026-06-18
+11877,C087,NAS 4-Bay,Storage,2,454.52,paid,2026-07-07
+11878,C071,Wireless Mouse,Accessories,2,19.74,paid,2026-06-11
+11879,C100,NAS 4-Bay,Storage,1,469.57,paid,2026-07-09
+11880,C101,Laptop Stand,Furniture,1,44.54,paid,2026-06-12
+11881,C111,HDMI Cable,Cables,1,8.76,paid,2026-06-10
+11882,C095,Mechanical Keyboard,Accessories,1,85.64,cancelled,2026-06-22
+11883,C116,Mechanical Keyboard,Accessories,3,88.69,paid,2026-06-05
+11884,C002,Noise Cancelling Headphones,Audio,1,126.21,placed,2026-07-06
+11885,C038,Noise Cancelling Headphones,Audio,5,131.79,placed,2026-07-07
+11886,C023,Monitor Arm,Furniture,2,80.44,paid,2026-06-13
+11887,C027,Noise Cancelling Headphones,Audio,2,132.91,paid,2026-06-08
+11888,C054,USB Flash Drive 64GB,Storage,2,12.44,paid,2026-06-16
+11889,C060,Monitor Arm,Furniture,2,77.3,placed,2026-06-30
+11890,C033,Portable SSD 1TB,Storage,5,104.98,paid,2026-07-04
+11891,C068,Ethernet Cable,Cables,1,6.39,placed,2026-06-27
+11892,C070,Bluetooth Speaker,Audio,3,48.86,placed,2026-07-06
+11893,C071,4K Monitor 27in,Displays,1,278.83,cancelled,2026-06-30
+11894,C066,Gaming Mouse Pad XL,Accessories,5,30.01,paid,2026-07-10
+11895,C066,4K Monitor 27in,Displays,1,265.87,paid,2026-06-07
+11896,C087,Webcam Ring Light,Accessories,3,35.23,paid,2026-06-06
+11897,C114,Webcam Ring Light,Accessories,4,34.76,placed,2026-07-15
+11898,C094,Webcam Ring Light,Accessories,3,33.18,placed,2026-06-20
+11899,C024,NAS 4-Bay,Storage,3,438.39,paid,2026-06-18
+11900,C108,USB-C Hub,Accessories,2,35.97,paid,2026-06-21
+11901,C014,Laptop Stand,Furniture,4,46.14,cancelled,2026-06-29
+11902,C025,Laptop Stand,Furniture,1,45.1,cancelled,2026-07-02
+11903,C016,Webcam HD,Accessories,3,58.92,placed,2026-06-17
+11904,C024,Desk Mat,Furniture,1,24.51,cancelled,2026-07-12
+11905,C047,Desk Mat,Furniture,1,24.47,placed,2026-06-14
+11906,C047,Desk Mat,Furniture,2,24.41,paid,2026-07-02
+11907,C078,Noise Cancelling Headphones,Audio,4,126.94,paid,2026-07-03
+11908,C066,Laptop Sleeve,Accessories,1,22.57,cancelled,2026-06-10
+11909,C067,Monitor Arm,Furniture,1,82.27,paid,2026-06-29
+11910,C068,Ethernet Cable,Cables,1,6.68,paid,2026-06-11
+11911,C064,Desk Lamp,Furniture,2,40.76,paid,2026-06-30
+11912,C094,Portable SSD 1TB,Storage,1,111.67,paid,2026-06-18
+11913,C094,Desk Lamp,Furniture,2,38.91,paid,2026-06-08
+11914,C104,Bluetooth Speaker,Audio,1,49.26,paid,2026-06-28
+11915,C092,Gaming Mouse Pad XL,Accessories,1,27.7,placed,2026-07-12
+11916,C111,NAS 4-Bay,Storage,2,459.42,paid,2026-06-26
+11917,C011,Webcam Ring Light,Accessories,2,34.32,paid,2026-06-28
+11918,C114,Webcam Ring Light,Accessories,2,34.62,paid,2026-06-08
+11919,C009,NAS 4-Bay,Storage,2,466.74,placed,2026-07-05
+11920,C045,Wireless Mouse,Accessories,4,19.54,cancelled,2026-06-26
+11921,C052,Mechanical Keyboard,Accessories,1,88.05,paid,2026-07-02
+11922,C055,HDMI Cable,Cables,1,8.69,paid,2026-07-09
+11923,C054,Webcam HD,Accessories,1,61.39,cancelled,2026-07-10
+11924,C073,Noise Cancelling Headphones,Audio,4,132.08,paid,2026-06-11
+11925,C057,Noise Cancelling Headphones,Audio,1,131.34,paid,2026-06-10
+11926,C044,Desk Mat,Furniture,2,24.4,paid,2026-06-17
+11927,C050,Noise Cancelling Headphones,Audio,3,124.75,paid,2026-06-23
+11928,C072,Ethernet Cable,Cables,2,6.55,paid,2026-06-08
+11929,C082,Monitor Arm,Furniture,2,81.52,paid,2026-07-04
+11930,C077,Ethernet Cable,Cables,3,6.67,paid,2026-06-22
+11931,C112,Bluetooth Speaker,Audio,1,49.94,paid,2026-07-13
+11932,C107,4K Monitor 27in,Displays,2,272.12,paid,2026-06-22
+11933,C018,USB-C Charger 65W,Power,3,37.97,cancelled,2026-06-02
+11934,C021,4K Monitor 27in,Displays,4,292.35,paid,2026-06-23
+11935,C030,Webcam Ring Light,Accessories,2,32.41,paid,2026-06-24
+11936,C017,Gaming Mouse Pad XL,Accessories,1,29.71,cancelled,2026-06-07
+11937,C028,NAS 4-Bay,Storage,3,465.93,paid,2026-06-12
+11938,C028,Wireless Mouse,Accessories,1,20.81,paid,2026-07-08
+11939,C026,Laptop Stand,Furniture,1,47.0,placed,2026-07-08
+11940,C071,Laptop Stand,Furniture,1,46.5,paid,2026-07-07
+11941,C059,HDMI Cable,Cables,5,8.8,cancelled,2026-06-10
+11942,C053,Webcam HD,Accessories,2,61.08,paid,2026-07-06
+11943,C060,Mechanical Keyboard,Accessories,1,87.25,placed,2026-06-30
+11944,C056,Mechanical Keyboard,Accessories,4,86.48,placed,2026-07-02
+11945,C056,Noise Cancelling Headphones,Audio,1,122.62,placed,2026-06-17
+11946,C095,Noise Cancelling Headphones,Audio,1,127.07,cancelled,2026-07-06
+11947,C079,USB Flash Drive 64GB,Storage,3,13.07,cancelled,2026-06-13
+11948,C091,Ethernet Cable,Cables,1,6.56,placed,2026-07-01
+11949,C108,Ethernet Cable,Cables,3,6.34,paid,2026-06-26
+11950,C009,Laptop Sleeve,Accessories,5,22.86,paid,2026-06-12
+11951,C015,Bluetooth Speaker,Audio,1,50.88,paid,2026-07-14
+11952,C117,Desk Lamp,Furniture,2,38.03,paid,2026-06-20
+11953,C021,Desk Lamp,Furniture,5,38.21,paid,2026-06-12
+11954,C005,Gaming Mouse Pad XL,Accessories,4,29.82,paid,2026-07-04
+11955,C049,Webcam Ring Light,Accessories,2,34.66,cancelled,2026-06-23
+11956,C039,NAS 4-Bay,Storage,2,442.45,paid,2026-06-02
+11957,C068,Gaming Mouse Pad XL,Accessories,2,30.33,paid,2026-07-10
+11958,C050,Wireless Mouse,Accessories,2,20.56,paid,2026-07-10
+11959,C042,USB-C Hub,Accessories,4,32.96,paid,2026-07-13
+11960,C074,Wireless Mouse,Accessories,3,19.92,paid,2026-06-04
+11961,C089,USB-C Hub,Accessories,4,32.96,placed,2026-06-22
+11962,C099,Laptop Stand,Furniture,2,46.45,paid,2026-06-04
+11963,C109,HDMI Cable,Cables,3,9.21,cancelled,2026-06-04
+11964,C100,Webcam HD,Accessories,2,60.09,paid,2026-06-15
+11965,C076,Desk Mat,Furniture,1,23.52,paid,2026-07-10
+11966,C001,Noise Cancelling Headphones,Audio,1,124.03,placed,2026-07-04
+11967,C091,Noise Cancelling Headphones,Audio,1,125.74,paid,2026-06-29
+11968,C002,Ethernet Cable,Cables,1,6.21,paid,2026-06-12
+11969,C023,Laptop Sleeve,Accessories,2,22.75,cancelled,2026-06-29
+11970,C002,Laptop Sleeve,Accessories,2,21.85,paid,2026-07-13
+11971,C032,Portable SSD 1TB,Storage,3,105.41,paid,2026-07-01
+11972,C042,4K Monitor 27in,Displays,3,273.14,paid,2026-06-24
+11973,C018,4K Monitor 27in,Displays,3,275.96,paid,2026-06-27
+11974,C026,Gaming Mouse Pad XL,Accessories,1,27.98,paid,2026-06-25
+11975,C067,4K Monitor 27in,Displays,1,281.25,cancelled,2026-07-10
+11976,C041,NAS 4-Bay,Storage,5,428.46,paid,2026-06-30
+11977,C072,NAS 4-Bay,Storage,1,426.96,paid,2026-06-14
+11978,C079,Wireless Mouse,Accessories,2,20.79,placed,2026-06-12
+11979,C075,Wireless Mouse,Accessories,3,19.69,paid,2026-06-09
+11980,C086,Laptop Stand,Furniture,3,46.28,placed,2026-07-12
+11981,C110,Mechanical Keyboard,Accessories,2,87.9,paid,2026-07-07
+11982,C112,Mechanical Keyboard,Accessories,1,85.7,paid,2026-07-08
+11983,C008,Desk Mat,Furniture,1,22.96,paid,2026-06-15
+11984,C012,Mechanical Keyboard,Accessories,2,90.47,paid,2026-06-21
+11985,C022,Desk Mat,Furniture,4,25.16,paid,2026-06-07
+11986,C009,Noise Cancelling Headphones,Audio,1,131.94,placed,2026-06-04
+11987,C114,Monitor Arm,Furniture,4,75.95,paid,2026-06-24
+11988,C041,USB Flash Drive 64GB,Storage,1,13.03,paid,2026-06-25
+11989,C016,Laptop Sleeve,Accessories,2,23.08,paid,2026-06-17
+11990,C023,Desk Lamp,Furniture,1,38.76,cancelled,2026-06-11
+11991,C030,Bluetooth Speaker,Audio,4,51.56,placed,2026-07-08
+11992,C038,Portable SSD 1TB,Storage,3,110.41,placed,2026-06-09
+11993,C066,Desk Lamp,Furniture,2,38.45,placed,2026-06-22
+11994,C085,4K Monitor 27in,Displays,5,284.09,cancelled,2026-07-04
+11995,C076,Webcam Ring Light,Accessories,1,32.95,paid,2026-06-23
+11996,C061,Webcam Ring Light,Accessories,2,34.4,placed,2026-06-29
+11997,C096,Wireless Mouse,Accessories,4,20.24,placed,2026-06-09
+11998,C070,Wireless Mouse,Accessories,2,19.19,paid,2026-07-05
+11999,C092,USB-C Hub,Accessories,4,32.85,paid,2026-06-25
+12000,C099,Laptop Stand,Furniture,4,43.06,placed,2026-07-05

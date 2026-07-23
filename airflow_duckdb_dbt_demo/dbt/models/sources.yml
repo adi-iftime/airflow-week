@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: bronze
+    description: Raw landing zone loaded by Airflow (Python + DuckDB).
+    schema: bronze
+    tables:
+      - name: orders_raw
+        description: Morning ShopNova order CSV landed as-is.
+        columns:
+          - name: order_id
+          - name: customer_id
+          - name: product
+          - name: category
+          - name: quantity
+          - name: unit_price
+          - name: status
+          - name: order_date

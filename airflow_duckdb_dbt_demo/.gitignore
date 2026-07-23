@@ -1,0 +1,36 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*~
+
+# Env
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Airflow runtime
+logs/
+airflow/logs/
+
+# DuckDB warehouse file (recreated by load task)
+warehouse/*.duckdb
+warehouse/*.duckdb.wal
+
+# Pipeline outputs
+output/*
+!output/.gitkeep
+data/incoming/*
+!data/incoming/.gitkeep
+data/archive/*
+!data/archive/.gitkeep
+
+# dbt artifacts
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+dbt/.user.yml

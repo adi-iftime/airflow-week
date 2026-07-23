@@ -1,0 +1,11 @@
+# Profiles used by Airflow (DBT_PROFILES_DIR=/opt/airflow/dbt).
+# SHOPNOVA_DUCKDB_PATH lets the same file work in Docker and on a laptop.
+
+shopnova:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('SHOPNOVA_DUCKDB_PATH', '/opt/airflow/warehouse/shopnova.duckdb') }}"
+      threads: 4
+      schema: main

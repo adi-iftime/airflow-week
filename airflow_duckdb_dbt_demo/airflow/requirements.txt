@@ -1,0 +1,5 @@
+# Extra Python packages installed into the Airflow containers at startup.
+# (Teaching demo only — production images should bake dependencies in.)
+duckdb==1.2.1
+dbt-duckdb==1.9.2
+astronomer-cosmos==1.9.2

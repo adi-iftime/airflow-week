@@ -1,1 +1,120 @@
-# airflow-week
+# Airflow Week
+
+Materials for working with Apache Airflow: hands-on exercises that build a pipeline from scratch, plus a full Airflow + DuckDB + dbt ELT demo.
+
+```
+airflow-week/
+├── README.md                      ← you are here
+├── airflow_exercises/             ← Airflow fundamentals (guided exercises)
+└── airflow_duckdb_dbt_demo/       ← end-to-end ELT demo (Airflow + DuckDB + dbt)
+```
+
+Start with **`airflow_exercises`** if you want to learn Airflow operators and patterns step by step. Use **`airflow_duckdb_dbt_demo`** when you want to see how Airflow orchestrates a real warehouse pipeline with DuckDB and dbt.
+
+Each folder has its own README with setup steps, walkthroughs, and commands. This page only maps the repository.
+
+---
+
+## Ports and stacks
+
+The two projects run **separate** Docker Compose stacks. Do not start both on the same machine without checking ports.
+
+| Project | Airflow UI | Default login |
+|---------|------------|---------------|
+| `airflow_exercises` | http://localhost:8081 | `admin` / `admin` |
+| `airflow_duckdb_dbt_demo` | http://localhost:8082 | `admin` / `admin` |
+
+The demo also exposes dbt docs on **http://localhost:8085** when you serve them from the scheduler container.
+
+---
+
+## `airflow_exercises/` — Airflow fundamentals
+
+Guided exercises that grow a single DAG (`orders_pipeline`) from a hello task into a full file-processing pipeline: extract/transform/load, parallel tasks, branching, retries, XCom, Bash, Params, TaskGroups, schedules, sensors, trigger rules, TaskFlow, and Variables / Connections.
+
+| Path | Role |
+|------|------|
+| `README.md` | Exercise walkthrough (work through it in order) |
+| `docker-compose.yml` | Airflow webserver, scheduler, Postgres metadata DB |
+| `.env.example` | Copy to `.env` before `docker compose up` |
+| `dags/orders_pipeline.py` | The DAG you edit for every exercise |
+| `data/source/` | Sample CSVs (`orders_day1.csv`, `orders_day2.csv`) — treat as read-only |
+| `data/incoming/` | Working copy of the file under process |
+| `data/processed/` | Cleaned CSV after transform (created by the pipeline) |
+| `data/reports/` | Daily summary CSV (created by the pipeline) |
+| `data/quarantine/` | Bad files when the branch path fires (created by the pipeline) |
+
+**Quick start**
+
+```bash
+cd airflow_exercises
+cp .env.example .env
+echo "AIRFLOW_UID=$(id -u)" >> .env   # macOS / Linux
+
+docker compose up airflow-init
+docker compose up -d
+```
+
+Then open http://localhost:8081 and follow `airflow_exercises/README.md`.
+
+---
+
+## `airflow_duckdb_dbt_demo/` — Airflow + DuckDB + dbt
+
+A complete ShopNova ELT demo: morning CSV → Bronze in DuckDB → dbt staging/marts → sales report. Airflow orchestrates; DuckDB stores the warehouse; dbt owns SQL transforms and tests.
+
+Two DAGs share the same data story:
+
+- **`shopnova_pipeline`** — classic `BashOperator` for `dbt run` / `dbt test`
+- **`shopnova_cosmos`** — Astronomer Cosmos expands each dbt model/test into its own Airflow task
+
+| Path | Role |
+|------|------|
+| `README.md` | Architecture, DAG comparison, live walkthrough, useful commands |
+| `docker-compose.yml` | Airflow stack + volume mounts for dags, scripts, dbt, data, warehouse, output |
+| `.env.example` | Copy to `.env` before `docker compose up` |
+| `airflow/dags/shopnova_pipeline.py` | Classic orchestration DAG |
+| `airflow/dags/shopnova_cosmos.py` | Cosmos DAG (per-model Airflow tasks) |
+| `airflow/requirements.txt` | Extra packages: `duckdb`, `dbt-duckdb`, `astronomer-cosmos` |
+| `scripts/load_orders.py` | CSV → `bronze.orders_raw` |
+| `scripts/report.py` | Marts → console report + `output/daily_sales.csv` |
+| `dbt/` | dbt project (`profiles.yml`, models, schema tests, singular tests) |
+| `dbt/models/staging/` | Cleaning / typing (`stg_orders`) |
+| `dbt/models/marts/` | Dimensions and fact (`dim_*`, `fct_daily_sales`) |
+| `data/sample_orders.csv` | ~2000 orders plus a few dirty rows for staging to filter |
+| `data/incoming/` / `data/archive/` | Load landing and archive paths used by the loader |
+| `warehouse/` | `shopnova.duckdb` appears after the first successful load |
+| `output/` | `daily_sales.csv` after the report task |
+
+**Quick start**
+
+```bash
+cd airflow_duckdb_dbt_demo
+cp .env.example .env
+echo "AIRFLOW_UID=$(id -u)" >> .env   # macOS / Linux
+
+docker compose up
+```
+
+Then open http://localhost:8082, trigger `shopnova_pipeline` or `shopnova_cosmos`, and use `airflow_duckdb_dbt_demo/README.md` for the full walkthrough.
+
+**Pipeline shape**
+
+```
+CSV → Airflow (load) → DuckDB bronze → dbt (staging → marts) → Airflow (report)
+```
+
+| Tool | Responsibility |
+|------|----------------|
+| Airflow | When steps run, retries, logs, UI |
+| DuckDB | File-based warehouse (`warehouse/shopnova.duckdb`) |
+| dbt | SQL transforms and data-quality tests |
+
+---
+
+## Suggested path
+
+1. **`airflow_exercises`** — learn DAG structure, operators, and Airflow UI patterns.
+2. **`airflow_duckdb_dbt_demo`** — see the same orchestration ideas applied to DuckDB + dbt ELT.
+
+Keep the two Compose stacks separate: stop one (`docker compose down`) before starting the other if you only want one Airflow UI at a time.
