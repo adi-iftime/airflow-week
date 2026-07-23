@@ -1,17 +1,18 @@
 # Airflow Week
 
-Materials for working with Apache Airflow: hands-on exercises that build a pipeline from scratch, plus a full Airflow + DuckDB + dbt ELT demo.
+Materials for working with Apache Airflow and the DuckDB + dbt stack: guided Airflow exercises, a full ELT demo, and a from-scratch dbt project.
 
 ```
 airflow-week/
-├── README.md                      ← you are here
-├── airflow_exercises/             ← Airflow fundamentals (guided exercises)
-└── airflow_duckdb_dbt_demo/       ← end-to-end ELT demo (Airflow + DuckDB + dbt)
+├── README.md                         ← you are here
+├── airflow_exercises/                ← Airflow fundamentals (guided exercises)
+├── airflow_duckdb_dbt_demo/          ← end-to-end ELT demo (Airflow + DuckDB + dbt)
+└── airflow_build_it_from_scratch/    ← build a dbt + DuckDB project from scratch
 ```
 
-Start with **`airflow_exercises`** if you want to learn Airflow operators and patterns step by step. Use **`airflow_duckdb_dbt_demo`** when you want to see how Airflow orchestrates a real warehouse pipeline with DuckDB and dbt.
+Start with **`airflow_exercises`** if you want to learn Airflow operators and patterns step by step. Use **`airflow_duckdb_dbt_demo`** when you want to see how Airflow orchestrates a real warehouse pipeline with DuckDB and dbt. Use **`airflow_build_it_from_scratch`** to learn dbt modeling on NYC taxi data (guide: `BUILD_FROM_SCRATCH.md`, project: `nyc_taxi/`).
 
-Each folder has its own README with setup steps, walkthroughs, and commands. This page only maps the repository.
+Each folder has its own guide with setup steps, walkthroughs, and commands. This page only maps the repository.
 
 ---
 
@@ -112,9 +113,38 @@ CSV → Airflow (load) → DuckDB bronze → dbt (staging → marts) → Airflow
 
 ---
 
+## `airflow_build_it_from_scratch/` — dbt + DuckDB from scratch
+
+Step-by-step guide (`BUILD_FROM_SCRATCH.md`) and a completed **`nyc_taxi`** project: NYC TLC green/yellow trips → staging → intermediate (union + zone enrichment) → `fct_trips` mart, with macros, `dbt_utils`, and custom tests.
+
+| Path | Role |
+|------|------|
+| `BUILD_FROM_SCRATCH.md` | Phase-by-phase build guide |
+| `nyc_taxi/` | Working dbt project |
+| `nyc_taxi/data/` | Green/yellow trip parquet files |
+| `nyc_taxi/seeds/taxi_zone_lookup.csv` | Zone reference seed |
+| `nyc_taxi/models/` | staging / intermediate / marts |
+
+**Quick start**
+
+```bash
+cd airflow_build_it_from_scratch
+python3 -m venv .venv
+source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install dbt-core dbt-duckdb
+cd nyc_taxi
+dbt deps && dbt build --exclude example
+```
+
+Profile `nyc_taxi` is expected in `~/.dbt/profiles.yml` (created by `dbt init`). Warehouse file: `nyc_taxi/dev.duckdb`.
+
+---
+
 ## Suggested path
 
 1. **`airflow_exercises`** — learn DAG structure, operators, and Airflow UI patterns.
-2. **`airflow_duckdb_dbt_demo`** — see the same orchestration ideas applied to DuckDB + dbt ELT.
+2. **`airflow_build_it_from_scratch`** — learn dbt layering on DuckDB with real-ish taxi data.
+3. **`airflow_duckdb_dbt_demo`** — see Airflow orchestrating DuckDB + dbt ELT end to end.
 
 Keep the two Compose stacks separate: stop one (`docker compose down`) before starting the other if you only want one Airflow UI at a time.
+

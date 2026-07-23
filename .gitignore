@@ -1,0 +1,67 @@
+# ---------------------------------------------------------------------------
+# Root .gitignore — consolidated from project subdirectory .gitignore files
+# ---------------------------------------------------------------------------
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# --- Env ---
+.env
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# --- Airflow runtime ---
+logs/
+airflow/logs/
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+webserver_pid
+webserver_config.py
+standalone_admin_password.txt
+
+# --- DuckDB warehouse files ---
+warehouse/*.duckdb
+warehouse/*.duckdb.wal
+*.duckdb
+*.duckdb.wal
+
+# --- dbt artifacts ---
+target/
+dbt_packages/
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+dbt/.user.yml
+.user.yml
+
+# --- Local dbt profiles (machine-specific paths) ---
+.dbt/
+
+# --- Pipeline outputs (airflow_exercises / demo patterns) ---
+output/*
+!output/.gitkeep
+data/incoming/*
+!data/incoming/.gitkeep
+data/archive/*
+!data/archive/.gitkeep
+data/processed/
+data/reports/
+data/quarantine/
+
+# --- Large / regenerable data ---
+# Demo landing data
+airflow_duckdb_dbt_demo/data/
+# TLC parquet downloads (re-download per project README)
+airflow_build_it_from_scratch/**/data/*.parquet
+*.parquet
