@@ -1,21 +1,17 @@
 # ShopNova — Airflow + DuckDB + dbt Demo
 
-A **fully working ELT demonstration** for a Data Engineering Summer Practice live session (**45–60 minutes**).
-
-This is **not** a student exercise sheet. It is a small production-style application you can run and walk through on stage.
+A working **ELT** example for a fictional e-commerce company (**ShopNova**). Morning order CSVs land in DuckDB, dbt cleans and models them, and Airflow orchestrates the whole run.
 
 | | |
 |---|---|
-| **Company** | ShopNova (fictional e-commerce) |
 | **Stack** | Airflow 2.11 · DuckDB · dbt-duckdb · Astronomer Cosmos |
 | **UI** | http://localhost:8082 (`admin` / `admin`) |
 | **DAGs** | `shopnova_pipeline` (classic) · `shopnova_cosmos` (Cosmos) |
-| **Data** | ~2000 orders (+ dirty rows for teaching) |
-| **Talk length** | 45–60 minutes |
+| **Data** | ~2000 orders (plus a few dirty rows on purpose) |
 
 ---
 
-## What you will demonstrate
+## Pipeline overview
 
 ```
                  CSV
@@ -37,15 +33,19 @@ This is **not** a student exercise sheet. It is a small production-style applica
          Airflow Reporting
 ```
 
-**Responsibilities (say this out loud):**
-
-| Tool | Role in this demo |
-|------|-------------------|
+| Tool | Role |
+|------|------|
 | **Airflow** | Orchestrates the pipeline (when steps run, retries, logs, UI) |
 | **DuckDB** | Stores Bronze + analytical tables in one file warehouse |
 | **dbt** | Owns SQL transforms and data-quality tests |
 
 Business logic is **not** in Airflow Python. Loading and reporting are thin Python scripts; cleaning and aggregations live in **dbt SQL**.
+
+**Mental model:**
+
+- Airflow answers **when** and **in what order**
+- DuckDB answers **where** the data lives
+- dbt answers **how** the data should look
 
 ---
 
@@ -56,7 +56,7 @@ Apache Airflow is a workflow orchestrator. You define a **DAG** (Directed Acycli
 In this project Airflow does **not** calculate revenue or filter bad rows. It only calls:
 
 1. a Python loader  
-2. `dbt run` / `dbt test`  
+2. `dbt run` / `dbt test` (or Cosmos, which expands those into many tasks)  
 3. a Python reporter  
 
 ---
@@ -69,7 +69,7 @@ DuckDB is an embedded analytical database (think “SQLite for analytics”). On
 - `staging.stg_orders` — cleaned view (dbt)
 - `marts.dim_*` / `marts.fct_*` — analytical tables (dbt)
 
-No separate database server is required for the warehouse.
+No separate database server is required for the ShopNova warehouse.
 
 ---
 
@@ -78,20 +78,6 @@ No separate database server is required for the warehouse.
 **dbt** (data build tool) turns SQL `SELECT` statements into managed models (views/tables), with tests, docs, and lineage.
 
 Here we use the **`dbt-duckdb`** adapter so dbt builds models **inside** the same DuckDB file Airflow loaded.
-
----
-
-## Why they work well together
-
-| Concern | Owner |
-|---------|--------|
-| Ordering, retries, visibility | Airflow |
-| Cheap local analytical storage | DuckDB |
-| Versioned SQL transforms + tests | dbt |
-
-Airflow answers “**when** and **in what order**”.  
-dbt answers “**how** the data should look”.  
-DuckDB answers “**where** the data lives”.
 
 ---
 
@@ -127,21 +113,21 @@ docker compose down
 ```
 airflow_duckdb_dbt_demo/
 ├── README.md
-├── docker-compose.yml
-├── .env.example
+├── docker-compose.yml              # how the local Airflow platform is wired
+├── .env.example                    # template for ports / admin user / AIRFLOW_UID
 ├── airflow/
 │   ├── dags/
-│   │   ├── shopnova_pipeline.py    # classic: BashOperator dbt run/test
-│   │   └── shopnova_cosmos.py      # Cosmos: one Airflow task per dbt model/test
+│   │   ├── shopnova_pipeline.py    # classic DAG (BashOperator for dbt)
+│   │   └── shopnova_cosmos.py      # Cosmos DAG (one Airflow task per dbt model/test)
 │   └── requirements.txt            # duckdb, dbt-duckdb, astronomer-cosmos
 ├── scripts/
 │   ├── load_orders.py              # CSV → bronze.orders_raw
 │   └── report.py                   # marts → console + output CSV
 ├── dbt/
-│   ├── dbt_project.yml
-│   ├── profiles.yml
-│   ├── models/sources.yml
-│   ├── models/schema.yml           # schema tests
+│   ├── dbt_project.yml             # dbt project name + model config
+│   ├── profiles.yml                # DuckDB connection (used inside Docker)
+│   ├── models/sources.yml          # declares bronze.orders_raw as a source
+│   ├── models/schema.yml           # column tests (unique, not_null, …)
 │   ├── models/staging/stg_orders.sql
 │   ├── models/marts/...
 │   ├── macros/generate_schema_name.sql
@@ -153,9 +139,108 @@ airflow_duckdb_dbt_demo/
 
 ---
 
+## Understanding `docker-compose.yml`
+
+Compose does **not** transform orders. It starts the processes Airflow needs and mounts your project folders into those containers so DAG code, scripts, dbt, CSV, and the DuckDB file are shared with the host.
+
+### Services
+
+| Service | What it is | Why it exists |
+|---------|------------|---------------|
+| `postgres` | Postgres database | Airflow’s **metadata** store (DAG runs, task state, users). This is **not** the ShopNova warehouse. |
+| `airflow-init` | One-shot setup container | Migrates the metadata DB and creates the `admin` user on first boot. |
+| `airflow-webserver` | Airflow UI | Serves http://localhost:8082 where you trigger DAGs and read logs. |
+| `airflow-scheduler` | Airflow scheduler / worker | Parses DAGs and executes tasks (with `LocalExecutor` in this demo). |
+
+### Volume mounts (host → container)
+
+Editing files on your laptop is enough — Compose bind-mounts them; you do not rebuild the image for code changes.
+
+| Host path | Container path | Meaning |
+|-----------|----------------|---------|
+| `./airflow/dags` | `/opt/airflow/dags` | DAG Python files Airflow discovers |
+| `./scripts` | `/opt/airflow/scripts` | `load_orders.py` / `report.py` (`PYTHONPATH` points here) |
+| `./dbt` | `/opt/airflow/dbt` | Full dbt project + `profiles.yml` |
+| `./data` | `/opt/airflow/data` | Sample CSV and archive/incoming folders |
+| `./warehouse` | `/opt/airflow/warehouse` | Shared DuckDB file (`shopnova.duckdb`) |
+| `./output` | `/opt/airflow/output` | Report CSV written by the pipeline |
+| `./logs` | `/opt/airflow/logs` | Airflow task/scheduler logs |
+
+Because `warehouse/` is mounted, the same DuckDB file is visible both inside containers and on the host after a run.
+
+### Important environment variables
+
+| Variable | Meaning |
+|----------|---------|
+| `SHOPNOVA_DUCKDB_PATH` | Absolute path to the DuckDB warehouse **inside** the container |
+| `SHOPNOVA_SAMPLE_CSV` / `SHOPNOVA_DATA_DIR` / `SHOPNOVA_OUTPUT_DIR` | Paths used by the load/report scripts |
+| `DBT_PROFILES_DIR` | Where dbt looks for `profiles.yml` (`/opt/airflow/dbt`) |
+| `PYTHONPATH` | Lets DAG files `import load_orders` / `import report` from `/opt/airflow/scripts` |
+| `_PIP_ADDITIONAL_REQUIREMENTS` | Extra packages installed at container start: `duckdb`, `dbt-duckdb`, `astronomer-cosmos` |
+| `AIRFLOW_WEBSERVER_HOST_PORT` | Host port for the UI (default **8082**) |
+
+### Ports
+
+| Port | Purpose |
+|------|---------|
+| **8082** | Airflow web UI |
+| **8085** | Optional dbt docs (`dbt docs serve` from the scheduler) |
+
+### `.env` / `.env.example`
+
+Copy `.env.example` to `.env` before `docker compose up`. Typical contents:
+
+- admin username/password for the UI  
+- `AIRFLOW_WEBSERVER_HOST_PORT`  
+- `AIRFLOW_UID` (so mounted folders are writable on macOS/Linux)
+
+---
+
+## Key project files (what they mean)
+
+### Airflow
+
+| File | Purpose |
+|------|---------|
+| `airflow/dags/shopnova_pipeline.py` | Classic DAG: defines the task graph and calls load → validate → `dbt run` → `dbt test` → report |
+| `airflow/dags/shopnova_cosmos.py` | Same story, but dbt models/tests become individual Airflow tasks via Cosmos |
+| `airflow/requirements.txt` | Documents the same extra packages Compose installs via `_PIP_ADDITIONAL_REQUIREMENTS` |
+
+### Python scripts (I/O only)
+
+| File | Purpose |
+|------|---------|
+| `scripts/load_orders.py` | Copies the sample CSV, creates `bronze.orders_raw` with DuckDB `read_csv_auto`, archives the file. Also defines `validate_raw_data` (table exists, required columns, row count > 0) — **not** business cleaning. |
+| `scripts/report.py` | Reads mart tables, prints a sales summary, writes `output/daily_sales.csv` |
+
+### dbt
+
+| File | Purpose |
+|------|---------|
+| `dbt/dbt_project.yml` | Project name (`shopnova`), paths, and model defaults |
+| `dbt/profiles.yml` | DuckDB connection; `path` uses `SHOPNOVA_DUCKDB_PATH` so Docker and local agree on the warehouse file |
+| `dbt/models/sources.yml` | Declares `source('bronze', 'orders_raw')` — dbt reads what Airflow loaded; it does not ingest the CSV itself |
+| `dbt/models/staging/stg_orders.sql` | Casts types, computes `revenue`, drops invalid rows/statuses |
+| `dbt/models/marts/dim_*.sql` | Product and customer dimensions with lifetime metrics |
+| `dbt/models/marts/fct_daily_sales.sql` | Daily grain fact: orders, revenue, quantity, average order value |
+| `dbt/models/schema.yml` | Generic tests (`unique`, `not_null`, `accepted_values`, …) |
+| `dbt/tests/assert_positive_quantity.sql` | Singular test: quantity must be > 0 |
+| `dbt/macros/generate_schema_name.sql` | Keeps custom schemas (`staging`, `marts`) instead of prefixing them with the target name |
+
+### Data and outputs
+
+| Path | Purpose |
+|------|---------|
+| `data/sample_orders.csv` | Input dataset (~2000 rows + intentional dirty rows) |
+| `data/incoming/` / `data/archive/` | Staging/archive locations used by the loader |
+| `warehouse/shopnova.duckdb` | Created/updated when the load task runs (gitignored) |
+| `output/daily_sales.csv` | Written by the report task |
+
+---
+
 ## The Airflow DAGs
 
-This project ships **two independent DAGs** that share the same CSV → DuckDB Bronze → dbt models → report story.
+Two independent DAGs share the same CSV → DuckDB Bronze → dbt → report story.
 
 ### Classic DAG — `shopnova_pipeline`
 
@@ -172,12 +257,14 @@ start
 | Task | Operator | What it does |
 |------|----------|--------------|
 | `start` | EmptyOperator | Pipeline entry marker |
-| `load_orders` | PythonOperator | Copies CSV → loads `bronze.orders_raw` → archives file |
-| `validate_raw_data` | PythonOperator | Fail-fast: table exists, columns present, row count > 0 |
-| `dbt_run` | BashOperator | `dbt run` (staging + dims + fact) as **one** opaque step |
-| `dbt_test` | BashOperator | `dbt test` as **one** opaque step |
-| `generate_report` | PythonOperator | Queries marts, prints report, writes `output/daily_sales.csv` |
+| `load_orders` | PythonOperator | CSV → `bronze.orders_raw` → archive |
+| `validate_raw_data` | PythonOperator | Fail fast if Bronze is missing/empty/incomplete |
+| `dbt_run` | BashOperator | Runs all models as **one** step |
+| `dbt_test` | BashOperator | Runs all tests as **one** step |
+| `generate_report` | PythonOperator | Queries marts → console + `output/daily_sales.csv` |
 | `finish` | EmptyOperator | Pipeline exit marker |
+
+In the Graph view you only see two dbt-related boxes. You know dbt ran; you do **not** see per-model progress inside Airflow.
 
 ### Cosmos DAG — `shopnova_cosmos`
 
@@ -193,51 +280,46 @@ start
   → finish
 ```
 
-Same load + report Python as the classic DAG. **Only the dbt execution mechanism changes:** Cosmos parses the existing dbt project and turns each model (and, with `TestBehavior.AFTER_EACH`, related tests) into native Airflow tasks so the Graph View shows dbt lineage.
+Same load + report Python. **Only the dbt execution mechanism changes:** Cosmos parses the dbt project and turns each model (and related tests, with `TestBehavior.AFTER_EACH`) into native Airflow tasks, so the Graph view shows dbt lineage.
 
-> There is no separate `int_*` layer in this project’s SQL — lineage is `stg_*` → `dim_*` / `fct_*` (marts). Cosmos will display whatever models exist under `dbt/models/`.
+`max_active_tasks=1` keeps DuckDB writes serialized (one writer at a time).
 
-Open the **Graph** view for each DAG during the talk and contrast the two shapes.
+There is no separate `int_*` layer here — lineage is `stg_*` → `dim_*` / `fct_*`.
 
----
-
-## Classic DAG vs Cosmos DAG (teaching)
-
-### Classic DAG
-Airflow calls:
-
-- `dbt run`
-- `dbt test`
-
-via `BashOperator`. The UI shows **two** dbt-related boxes. You see that dbt ran; you do **not** see model-level progress, retries, or lineage inside Airflow.
-
-**Common in industry when:**
-
-- Teams want a thin orchestrator and already monitor dbt elsewhere (CI, dbt Cloud, docs).  
-- The dbt project is small or treated as a single deployable unit.  
-- Simplicity matters more than per-model observability in Airflow.
-
-### Cosmos DAG
-Airflow **imports the dbt graph** and displays **every model and test** as its own task. Dependencies between models become Airflow dependencies automatically.
-
-**Common in industry when:**
-
-- Data platform teams want Airflow to be the system of record for **retries, alerting, and SLAs per model**.  
-- Large dbt projects need selective refreshes and clearer failure isolation.  
-- Teaching / onboarding — the Graph View makes ELT lineage obvious.
+### Classic vs Cosmos
 
 | | Classic (`shopnova_pipeline`) | Cosmos (`shopnova_cosmos`) |
 |--|-------------------------------|----------------------------|
 | dbt visibility in Airflow | Low (2 Bash tasks) | High (task per model/test) |
 | Setup complexity | Lower | Higher (Cosmos configs) |
-| Same dbt SQL? | Yes | Yes (reused) |
+| Same dbt SQL? | Yes | Yes |
 | Same DuckDB file? | Yes | Yes |
+
+**When classic is enough:** thin orchestrator, dbt monitored elsewhere, small project.  
+**When Cosmos helps:** retries/alerts/SLAs per model, clearer failure isolation, lineage visible in Airflow.
 
 ---
 
-## DuckDB contents
+## Running a DAG and what changes
 
-After a successful run:
+After `docker compose up`:
+
+1. Open http://localhost:8082 and log in (`admin` / `admin`).
+2. Open **`shopnova_pipeline`** (or **`shopnova_cosmos`**).
+3. Unpause if needed, then **Trigger**.
+4. Use the **Graph** view and task **Logs**.
+
+| When this task runs… | Tool in play | Data change |
+|----------------------|--------------|-------------|
+| `load_orders` | DuckDB via Python | Creates/replaces `bronze.orders_raw` |
+| `validate_raw_data` | DuckDB read | No rewrite; may fail the DAG |
+| `dbt_run` / Cosmos models | dbt → DuckDB | Builds/replaces staging + marts |
+| `dbt_test` / Cosmos tests | dbt | Pass/fail only |
+| `generate_report` | DuckDB read + file write | Writes `output/daily_sales.csv` |
+
+---
+
+## DuckDB contents after a successful run
 
 | Schema | Object | Produced by |
 |--------|--------|-------------|
@@ -247,7 +329,17 @@ After a successful run:
 | `marts` | `dim_customers` | dbt |
 | `marts` | `fct_daily_sales` | dbt |
 
-File on disk: `warehouse/shopnova.duckdb` (gitignored; recreated each demo if deleted).
+File on disk: `warehouse/shopnova.duckdb` (gitignored; recreated if deleted).
+
+Optional host check:
+
+```bash
+python -c "import duckdb; c=duckdb.connect('warehouse/shopnova.duckdb'); print(c.execute('SELECT COUNT(*) FROM bronze.orders_raw').fetchone()); print(c.execute('SELECT COUNT(*) FROM staging.stg_orders').fetchone())"
+```
+
+Expect Bronze count **>** staging count (dirty rows removed in `stg_orders`).
+
+Use `SHOW ALL TABLES` when exploring — models live under `bronze` / `staging` / `marts`, not only `main`.
 
 ---
 
@@ -273,7 +365,7 @@ bronze.orders_raw
 - Calculates `revenue = quantity * unit_price`  
 - Removes null ids, `quantity <= 0`, and statuses outside `placed|paid|cancelled`  
 
-The sample CSV intentionally includes a few dirty rows among ~**2000** clean orders so staging filters something visible during the demo.
+The sample CSV includes a few dirty rows among ~**2000** clean orders so staging has something visible to filter.
 
 ### `dim_products`
 
@@ -285,12 +377,7 @@ One row per `customer_id`, with lifetime metrics and first/last order dates.
 
 ### `fct_daily_sales`
 
-Grain = `order_date`. Metrics:
-
-- `total_orders`  
-- `total_revenue`  
-- `total_quantity_sold`  
-- `average_order_value`  
+Grain = `order_date`. Metrics: `total_orders`, `total_revenue`, `total_quantity_sold`, `average_order_value`.
 
 ---
 
@@ -303,13 +390,13 @@ Defined in `dbt/models/schema.yml` and `dbt/tests/`:
 - singular test **quantity > 0**  
 - uniqueness on dimension/fact keys  
 
-Airflow runs them via the `dbt_test` task.
+In the classic DAG, Airflow runs them via the `dbt_test` task. In Cosmos, tests appear next to their models.
 
 ---
 
 ## Report output
 
-Task `generate_report` prints something like:
+Task `generate_report` prints a summary like:
 
 ```
 ==================================================
@@ -356,254 +443,22 @@ docker compose exec airflow-scheduler bash -lc \
   'cd /opt/airflow/dbt && dbt docs serve --project-dir . --profiles-dir . --port 8085 --host 0.0.0.0'
 ```
 
-Then open **http://localhost:8085** on your computer  
-(Airflow UI stays on **8082**; docs listen on **8085** inside the scheduler, mapped `8085:8085`).
+Then open **http://localhost:8085** (Airflow stays on **8082**).
 
-If the browser still spins: stop any old `docs serve` (`Ctrl+C`), recreate the stack (`docker compose up -d --force-recreate airflow-scheduler`), generate docs again, then serve.
+If the browser spins: stop any old `docs serve` (`Ctrl+C`), recreate the scheduler (`docker compose up -d --force-recreate airflow-scheduler`), generate docs again, then serve.
 
-### Inspect DuckDB on the host (optional)
+### Inspect DuckDB on the host
 
 ```bash
-# Prefer SHOW ALL TABLES — models live in bronze/staging/marts, not main
 python -c "import duckdb; print(duckdb.connect('warehouse/shopnova.duckdb').execute('SHOW ALL TABLES').fetchall())"
 ```
 
 ---
 
-## Live presentation guide (45–60 min)
-
-Use this as your speaking script. Goal: students leave knowing **where Airflow, DuckDB, and dbt appear in the files**, and **what changes at each pipeline step**.
-
-### Agenda
-
-| Block | Minutes | Focus |
-|-------|---------|--------|
-| 1. Story + big picture | 5 | Why ELT needs three tools |
-| 2. `docker-compose.yml` | 7–8 | How the platform is wired |
-| 3. Sample / dirty data | 5 | What arrives each morning |
-| 4. Airflow DAG file | 7–8 | Orchestration only |
-| 5. Live run | 8–10 | Graph + task logs |
-| 6. Load + validate scripts | 6–7 | DuckDB Bronze (Python) |
-| 7. dbt models + tests | 10–12 | SQL transforms & quality |
-| 8. Report + wrap-up | 5–8 | Marts → insight; Q&A |
-
----
-
-### Block 1 — Story + big picture (5 min)
-
-**Say:**
-
-> ShopNova receives a large morning orders CSV (~2000 rows). We want a trustworthy daily sales report — not a fragile notebook.
-
-**Repeat the mantra:**
-
-> Airflow = **when** · DuckDB = **where** · dbt = **how** (SQL)
-
-Show the architecture diagram from earlier in this README.
-
-**On the whiteboard / slide:**
-
-| Step | Tool | What changes |
-|------|------|----------------|
-| Land CSV | Airflow + Python | File → `bronze.orders_raw` in DuckDB |
-| Clean / model | dbt | Bronze → `staging` → `marts` tables |
-| Test | dbt (via Airflow) | Fail the run if bad assumptions |
-| Report | Airflow + Python | Read marts → console + `output/` |
-
----
-
-### Block 2 — Walk `docker-compose.yml` (7–8 min)
-
-Open **`docker-compose.yml`** in the IDE (fullscreen font).
-
-**Point to and explain:**
-
-1. **`postgres`** — Airflow’s own metadata DB (DAG runs, users). *Not* the ShopNova warehouse.  
-2. **`airflow-webserver` / `airflow-scheduler`** — UI + brain that executes the DAG.  
-3. **`airflow-init`** — first-time DB migrate + admin user.  
-4. **Volume mounts** — this is how code/data reach the containers:
-
-| Host path | Container path | Why it matters |
-|-----------|----------------|----------------|
-| `./airflow/dags` | `/opt/airflow/dags` | DAG code |
-| `./scripts` | `/opt/airflow/scripts` | load / report Python |
-| `./dbt` | `/opt/airflow/dbt` | dbt project |
-| `./data` | `/opt/airflow/data` | CSV |
-| `./warehouse` | `/opt/airflow/warehouse` | **DuckDB file** |
-| `./output` | `/opt/airflow/output` | report CSV |
-
-5. **Env vars** — `SHOPNOVA_DUCKDB_PATH`, `DBT_PROFILES_DIR`, `_PIP_ADDITIONAL_REQUIREMENTS` (`duckdb`, `dbt-duckdb`).  
-6. **Ports** — Airflow UI **8082**; dbt docs **8085**.
-
-**Teaching line:**
-
-> Compose does not transform orders. It assembles the machines that run Airflow and give them access to the same DuckDB file and dbt project.
-
----
-
-### Block 3 — Sample data (5 min)
-
-Open **`data/sample_orders.csv`** (scroll: many rows).
-
-**Say:**
-
-- ~**2000** realistic orders across ~6 weeks and many customers/products.  
-- A few **dirty rows** are planted (empty `order_id`, `quantity <= 0`, bad `status`, …).  
-- Bronze will keep them; **staging will drop them** — that is intentional for teaching.
-
-Optionally peek at one dirty row so students see the “before.”
-
----
-
-### Block 4 — Walk the DAG file (7–8 min)
-
-Open **`airflow/dags/shopnova_pipeline.py`**.
-
-**Walk top to bottom:**
-
-1. Imports: `EmptyOperator`, `PythonOperator`, `BashOperator` only.  
-2. Imports from `load_orders` / `report` — thin orchestration.  
-3. Task graph:
-
-```text
-start → load_orders → validate_raw_data → dbt_run → dbt_test → generate_report → finish
-```
-
-4. **`dbt_run` / `dbt_test`** are `BashOperator`s calling CLI — Airflow does not embed SQL.  
-5. `schedule=None` — we trigger live for the demo.
-
-**Ask the room:** “Where is revenue calculated?”  
-**Answer:** Not here — in `stg_orders.sql`.
-
----
-
-### Block 5 — Live run (8–10 min)
-
-```bash
-docker compose up
-```
-
-1. Open http://localhost:8082 → **`shopnova_pipeline`**.  
-2. Show **Graph** (empty/previous state).  
-3. **Trigger**.  
-4. Narrate as boxes turn green — name the tool each time:
-
-| When this task runs… | Tool in play | Data change |
-|----------------------|--------------|-------------|
-| `load_orders` | **DuckDB** via Python | Creates/replaces `bronze.orders_raw` |
-| `validate_raw_data` | **DuckDB** read | No change; may fail the DAG |
-| `dbt_run` | **dbt** → DuckDB | Builds/replaces staging + marts |
-| `dbt_test` | **dbt** | No table rewrite; pass/fail |
-| `generate_report` | **DuckDB** read + file write | Writes `output/daily_sales.csv` |
-
-5. Open **`generate_report` → Log`** and read the sales report numbers (larger dataset → more impressive totals).
-
----
-
-### Block 6 — Load + validate scripts (6–7 min)
-
-Open **`scripts/load_orders.py`**.
-
-**Highlight:**
-
-- `CREATE SCHEMA bronze` / `CREATE OR REPLACE TABLE bronze.orders_raw`  
-- `read_csv_auto` — landing raw types  
-- Archive move to `data/archive/`  
-- **`validate_raw_data`** — columns + non-empty only (not business rules)
-
-**Say:**
-
-> This is the only Python that writes business data. It stops at Bronze. Cleaning is dbt’s job.
-
-Optional live check on the host after the run:
-
-```bash
-python -c "import duckdb; c=duckdb.connect('warehouse/shopnova.duckdb'); print(c.execute('SELECT COUNT(*) FROM bronze.orders_raw').fetchone()); print(c.execute('SELECT COUNT(*) FROM staging.stg_orders').fetchone())"
-```
-
-Expect Bronze count **>** staging count (dirty rows removed).
-
----
-
-### Block 7 — dbt models + tests (10–12 min)
-
-Open files in this order (leave each on screen ~1–2 min):
-
-#### 1) `dbt/profiles.yml`
-- Points dbt at the **same** DuckDB file Airflow uses (`SHOPNOVA_DUCKDB_PATH`).  
-- **Tool:** dbt + DuckDB connection config.
-
-#### 2) `dbt/models/sources.yml`
-- Declares `source('bronze', 'orders_raw')`.  
-- dbt does not load the CSV; it **reads** what Airflow loaded.
-
-#### 3) `dbt/models/staging/stg_orders.sql`
-- Casts types, builds `revenue`, filters invalid rows/statuses.  
-- **Change:** dirty Bronze rows disappear from the analytical path.
-
-#### 4) `dbt/models/marts/dim_products.sql` + `dim_customers.sql`
-- Dimensions from staging (group by product/customer).  
-- **Change:** reusable entity tables for metrics / future joins.
-
-#### 5) `dbt/models/marts/fct_daily_sales.sql`
-- Daily grain: orders, revenue, quantity, AOV; joins dims for lineage.  
-- **Change:** report-ready fact table.
-
-#### 6) `dbt/models/schema.yml` + `dbt/tests/assert_positive_quantity.sql`
-- unique / not_null / accepted_values / quantity > 0.  
-- Executed by Airflow task `dbt_test`.
-
-**Say after the walk:**
-
-> Airflow’s `dbt_run` is just “please execute these SQL files in dependency order.” The intelligence is in the models and tests.
-
-Optional: start **dbt docs** on http://localhost:8085 and show lineage graph.
-
----
-
-### Block 8 — Report script + close (5–8 min)
-
-Open **`scripts/report.py`**.
-
-- Reads **`marts.fct_daily_sales`** / **`marts.dim_products`** only.  
-- Prints the banner report; writes **`output/daily_sales.csv`**.  
-- No cleaning logic.
-
-**Closing lines:**
-
-1. Compose = platform  
-2. DAG = order of operations  
-3. DuckDB file = system of record for the demo warehouse  
-4. dbt = transforms + tests  
-5. Same pattern scales to Snowflake/BigQuery + managed Airflow  
-
-Invite questions using the Q&A bullets below.
-
----
-
-### Presenter cheat-sheet (print this)
-
-| File | Tool(s) | What students should remember |
-|------|---------|-------------------------------|
-| `docker-compose.yml` | Docker / Airflow | Mounts + ports; Postgres ≠ DuckDB |
-| `data/sample_orders.csv` | Source data | Large CSV + dirty rows |
-| `airflow/dags/shopnova_pipeline.py` | Airflow | Orchestration graph only |
-| `scripts/load_orders.py` | Airflow + DuckDB | Land Bronze |
-| `scripts/report.py` | Airflow + DuckDB | Read marts |
-| `dbt/profiles.yml` | dbt → DuckDB | Same warehouse path |
-| `dbt/models/sources.yml` | dbt | Bronze as source |
-| `stg_orders.sql` | dbt | Clean + revenue |
-| `dim_*.sql` / `fct_*.sql` | dbt | Analytical model |
-| `schema.yml` / `tests/` | dbt | Quality gates |
-
----
-
-## Design choices (for Q&A)
-
-- **BashOperator for dbt** — beginner-friendly; easy to show the exact CLI.  
-- **Cosmos DAG alongside** — same SQL, richer Graph View; `max_active_tasks=1` avoids DuckDB multi-writer conflicts.  
-- **No Cosmos / TaskFlow / sensors on the classic DAG** — keeps that graph readable on stage.  
-- **Python only for I/O** — load + report.  
-- **Port 8082 / 8085** — Airflow UI vs dbt docs.  
-- **~2000 rows + dirty rows** — visible volume; staging filters something during the talk.  
-- **`SHOW ALL TABLES`** — tables live in `bronze` / `staging` / `marts`, not `main`.  
+## Design choices
+
+- **BashOperator for dbt** on the classic DAG — easy to see the exact CLI.  
+- **Cosmos DAG alongside** — same SQL, richer Graph view; `max_active_tasks=1` avoids DuckDB multi-writer conflicts.  
+- **Python only for I/O** — load + report; transforms stay in dbt.  
+- **Ports 8082 / 8085** — Airflow UI vs dbt docs.  
+- **~2000 rows + dirty rows** — enough volume to look real; staging demonstrably filters bad data.  
