@@ -14,10 +14,34 @@ orchestration lives in a DAG:
    own task in the Airflow Graph view
 
 Work **inside** `duckdb_dbt_airflow_from_scratch/` for every command below.
+All paths in this guide are relative to that folder (the project root).
 
 ```powershell
 cd duckdb_dbt_airflow_from_scratch
 ```
+
+### Files you will create (checklist)
+
+None of these exist yet — create each one when the phase says so:
+
+| When | Action | Path (from project root) |
+|------|--------|--------------------------|
+| Phase 2 | Create folder | `airflow/` |
+| Phase 2 | Create folder | `airflow/dags/` |
+| Phase 2 | Create folder | `scripts/` |
+| Phase 2 | Create folder | `warehouse/` (optional `warehouse/.gitkeep`) |
+| Phase 3 | **Create file** | `.env.example` |
+| Phase 3 | **Create file** (copy) | `.env` ← copy of `.env.example` |
+| Phase 3 | **Create file** | `airflow/requirements.txt` |
+| Phase 4 | **Create file** | `profiles.yml` |
+| Phase 4 | **Edit file** | `models/staging/_sources.yml` |
+| Phase 5 | **Create file** | `scripts/load_trips.py` |
+| Phase 6 | **Create file** | `docker-compose.yml` |
+| Phase 7 | **Create file** | `airflow/dags/nyc_taxi_pipeline.py` |
+| Phase 9 | **Create file** | `airflow/dags/nyc_taxi_cosmos.py` |
+
+Already present from the dbt project (do **not** recreate): `dbt_project.yml`,
+`models/`, `macros/`, `seeds/`, `data/*.parquet`, `packages.yml`.
 
 ---
 
@@ -86,24 +110,34 @@ You will update sources in Phase 4, after the loader exists.
 
 ## Phase 2 — Project layout for Airflow
 
-Create these folders/files next to your existing dbt project:
+**Create these folders** in the project root
+(`duckdb_dbt_airflow_from_scratch/`):
+
+| Create | Location |
+|--------|----------|
+| Folder | `airflow/` |
+| Folder | `airflow/dags/` |
+| Folder | `scripts/` |
+| Folder | `warehouse/` |
+
+Target layout (⭐ = you create later in this guide; everything else already exists):
 
 ```
-duckdb_dbt_airflow_from_scratch/
-├── docker-compose.yml          ← new
-├── .env.example                ← new
-├── .env                        ← copy from .env.example (gitignored)
-├── profiles.yml                ← new (used inside Docker)
-├── airflow/
-│   ├── dags/
-│   │   └── nyc_taxi_pipeline.py
-│   └── requirements.txt
-├── scripts/
-│   └── load_trips.py
-├── warehouse/                  ← DuckDB file lands here
-│   └── .gitkeep
-├── data/                       ← already have parquet files
-├── models/                     ← already have
+duckdb_dbt_airflow_from_scratch/          ← you are here (cd into this)
+├── docker-compose.yml                    ⭐ Phase 6
+├── .env.example                          ⭐ Phase 3
+├── .env                                  ⭐ Phase 3 (copy of .env.example)
+├── profiles.yml                          ⭐ Phase 4
+├── airflow/                              ⭐ Phase 2
+│   ├── dags/                             ⭐ Phase 2
+│   │   ├── nyc_taxi_pipeline.py          ⭐ Phase 7
+│   │   └── nyc_taxi_cosmos.py            ⭐ Phase 9
+│   └── requirements.txt                  ⭐ Phase 3
+├── scripts/                              ⭐ Phase 2
+│   └── load_trips.py                     ⭐ Phase 5
+├── warehouse/                            ⭐ Phase 2 (DuckDB file appears after first run)
+├── data/                                 ← already have parquet files
+├── models/                               ← already have (edit _sources.yml in Phase 4)
 ├── macros/
 ├── seeds/
 └── dbt_project.yml
@@ -122,11 +156,19 @@ On macOS / Linux:
 mkdir -p airflow/dags scripts warehouse
 ```
 
+Optional: create an empty `warehouse/.gitkeep` so the empty folder can be
+committed if you use git.
+
 ---
 
 ## Phase 3 — Environment and dependencies
 
-### `.env.example`
+### Create `.env.example`
+
+**Create this file at:** `duckdb_dbt_airflow_from_scratch/.env.example`  
+(project root — same folder as `dbt_project.yml` and `docker-compose.yml`)
+
+This file is the template you commit. Put exactly:
 
 ```env
 AIRFLOW_UID=50000
@@ -138,20 +180,30 @@ _AIRFLOW_WWW_USER_PASSWORD=admin
 AIRFLOW_WEBSERVER_HOST_PORT=8083
 ```
 
-### `.env`
+### Create `.env` (from the example)
+
+**Create this file at:** `duckdb_dbt_airflow_from_scratch/.env`  
+Do **not** invent values by hand — copy `.env.example`, then adjust `AIRFLOW_UID` on macOS/Linux.
+
+Windows (PowerShell), from the project root:
 
 ```powershell
 copy .env.example .env
 ```
 
-On macOS / Linux, also set your user id so volume mounts are writable:
+macOS / Linux:
 
 ```bash
 cp .env.example .env
 echo "AIRFLOW_UID=$(id -u)" >> .env
 ```
 
-### `airflow/requirements.txt`
+`.env` is local-only (gitignored). Docker Compose reads it automatically when
+you run `docker compose up`.
+
+### Create `airflow/requirements.txt`
+
+**Create this file at:** `duckdb_dbt_airflow_from_scratch/airflow/requirements.txt`
 
 ```text
 duckdb==1.2.1
@@ -160,16 +212,18 @@ astronomer-cosmos==1.9.2
 ```
 
 These packages are installed into the Airflow containers at startup via
-`_PIP_ADDITIONAL_REQUIREMENTS` (see docker-compose).
+`_PIP_ADDITIONAL_REQUIREMENTS` (see `docker-compose.yml` in Phase 6).
 
 ---
 
 ## Phase 4 — Point dbt at a shared DuckDB warehouse
 
-### Project-local `profiles.yml`
+### Create `profiles.yml`
 
-Create `profiles.yml` **in the project root** (next to `dbt_project.yml`). Airflow
-will use this file via `--profiles-dir .` / `DBT_PROFILES_DIR`.
+**Create this file at:** `duckdb_dbt_airflow_from_scratch/profiles.yml`  
+(project root, **next to** `dbt_project.yml` — not under `~/.dbt/`)
+
+Airflow will use this file via `--profiles-dir .` / `DBT_PROFILES_DIR`.
 
 ```yaml
 duckdb_dbt_airflow_from_scratch:
@@ -185,9 +239,13 @@ duckdb_dbt_airflow_from_scratch:
 The profile name must match `profile:` in `dbt_project.yml`
 (`duckdb_dbt_airflow_from_scratch`).
 
-### Update `models/staging/_sources.yml`
+### Edit `models/staging/_sources.yml`
 
-Replace the parquet `external_location` entries with Bronze tables:
+**Edit this existing file at:**
+`duckdb_dbt_airflow_from_scratch/models/staging/_sources.yml`
+
+Replace the parquet `external_location` entries with Bronze tables (overwrite
+the file contents with):
 
 ```yaml
 sources:
@@ -206,7 +264,10 @@ they already use `{{ source('nyc_taxi', 'green_tripdata') }}` and
 
 ## Phase 5 — Load parquet into DuckDB (Python)
 
-Create `scripts/load_trips.py`:
+### Create `scripts/load_trips.py`
+
+**Create this file at:** `duckdb_dbt_airflow_from_scratch/scripts/load_trips.py`  
+(`scripts/` was created in Phase 2)
 
 ```python
 """
@@ -313,7 +374,10 @@ def validate_bronze() -> None:
 
 ## Phase 6 — Docker Compose (Airflow platform)
 
-Create `docker-compose.yml` in the project root:
+### Create `docker-compose.yml`
+
+**Create this file at:** `duckdb_dbt_airflow_from_scratch/docker-compose.yml`  
+(project root — same folder as `.env.example` and `dbt_project.yml`)
 
 ```yaml
 # NYC Taxi: Airflow + DuckDB + dbt
@@ -444,7 +508,11 @@ the taxi warehouse — that is DuckDB.
 
 ## Phase 7 — Classic Airflow DAG (`BashOperator` for dbt)
 
-Create `airflow/dags/nyc_taxi_pipeline.py`:
+### Create `airflow/dags/nyc_taxi_pipeline.py`
+
+**Create this file at:**
+`duckdb_dbt_airflow_from_scratch/airflow/dags/nyc_taxi_pipeline.py`  
+(`airflow/dags/` was created in Phase 2)
 
 ```python
 """
@@ -538,6 +606,17 @@ You know dbt ran; you do **not** see each model as a separate Airflow task.
 
 ## Phase 8 — Bring the stack up and run the DAG
 
+Before you start, confirm these files exist in the project root / paths above:
+
+- `.env.example` and `.env`
+- `docker-compose.yml`
+- `profiles.yml`
+- `airflow/requirements.txt`
+- `scripts/load_trips.py`
+- `airflow/dags/nyc_taxi_pipeline.py`
+
+From the project root (`duckdb_dbt_airflow_from_scratch/`):
+
 ```powershell
 docker compose up
 ```
@@ -577,7 +656,11 @@ With `BashOperator`, Airflow only sees `dbt run` / `dbt test`.
 **Astronomer Cosmos** parses your dbt project and creates **one Airflow task per
 dbt model (and optionally per test)**, so the Graph view mirrors dbt lineage.
 
-Create `airflow/dags/nyc_taxi_cosmos.py`:
+### Create `airflow/dags/nyc_taxi_cosmos.py`
+
+**Create this file at:**
+`duckdb_dbt_airflow_from_scratch/airflow/dags/nyc_taxi_cosmos.py`  
+(same folder as `nyc_taxi_pipeline.py` from Phase 7)
 
 ```python
 """
@@ -715,28 +798,31 @@ tests — instead of a single `dbt_run` box.
 
 ## Final layout checklist
 
+After every phase, the project root should look like this
+(⭐ = created during this guide):
+
 ```
 duckdb_dbt_airflow_from_scratch/
 ├── README.md
-├── docker-compose.yml
-├── .env.example
-├── .env
-├── profiles.yml
+├── docker-compose.yml              ⭐
+├── .env.example                    ⭐
+├── .env                            ⭐ (local copy; gitignored)
+├── profiles.yml                    ⭐
 ├── dbt_project.yml
 ├── packages.yml
-├── airflow/
-│   ├── dags/
-│   │   ├── nyc_taxi_pipeline.py
-│   │   └── nyc_taxi_cosmos.py
-│   └── requirements.txt
-├── scripts/
-│   └── load_trips.py
+├── airflow/                        ⭐
+│   ├── dags/                       ⭐
+│   │   ├── nyc_taxi_pipeline.py    ⭐
+│   │   └── nyc_taxi_cosmos.py      ⭐
+│   └── requirements.txt            ⭐
+├── scripts/                        ⭐
+│   └── load_trips.py               ⭐
 ├── data/
 │   ├── green_tripdata_2026-*.parquet
 │   └── yellow_tripdata_2026-*.parquet
-├── warehouse/                  # nyc_taxi.duckdb after first load
+├── warehouse/                      ⭐ (nyc_taxi.duckdb appears after first load)
 ├── models/
-│   ├── staging/
+│   ├── staging/                    (_sources.yml edited in Phase 4)
 │   ├── intermediate/
 │   └── marts/
 ├── macros/
