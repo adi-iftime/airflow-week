@@ -28,9 +28,10 @@ ShopNova needs a place where pipelines can run. You will not install Airflow on 
 
 From the `airflow_exercises` folder:
 
-```bash
 cp .env.example .env
-echo "AIRFLOW_UID=$(id -u)" >> .env   # macOS / Linux — important for file permissions
+(if .env doesn't exist, create it and copy it manually)
+
+```bash
 
 docker compose up airflow-init
 docker compose up -d
